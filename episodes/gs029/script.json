@@ -1,0 +1,119 @@
+{
+ "id": "gs029",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Run Claude Code From Scripts",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude Code runs in scripts, not just chat.",
+    "Automate Claude with a single command."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Run Claude Code",
+    "line2": "From Scripts",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Type: claude dash p, then your prompt.",
+    "It runs one task and prints the answer."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "claude dash p 'Summarize this error log.'",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "One-shot Claude answers",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Pipe a file in for analysis.",
+    "Use cat log dot txt, pipe, claude dash p with your question."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "cat log dot txt | claude dash p 'What failed?'",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Now Claude fits into scripts and scheduled jobs.",
+    "No chat window, just instant results."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Why Use claude -p?",
+    "items": [
+     {
+      "t": "Works in scripts",
+      "beat": 0
+     },
+     {
+      "t": "Fits scheduled tasks",
+      "beat": 0
+     },
+     {
+      "t": "No chat window needed",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Run Claude Code from scripts with claude -p",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

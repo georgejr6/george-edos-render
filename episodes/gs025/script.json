@@ -1,0 +1,109 @@
+{
+ "id": "gs025",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Edit Images In ChatGPT",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "ChatGPT can change images you create.",
+    "Just describe what to keep and what to edit."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Edit Images",
+    "line2": "With Your Prompts",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Describe the image you want to generate first.",
+    "Be specific about the key details."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "user",
+      "t": "A cat sitting on a red mat under a tree.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "After ChatGPT shows the image, ask for a change.",
+    "Tell it exactly what to update and what to keep."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Make the mat blue. Keep the cat and tree the same.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "ChatGPT creates a new image with your changes.",
+    "You decide what stays and what changes every time."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What You Get",
+    "items": [
+     {
+      "t": "Image edits from plain prompts",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Control over every detail",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Edit images by asking in ChatGPT",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

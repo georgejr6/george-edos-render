@@ -1,5 +1,5 @@
 {
- "next": 25,
+ "next": 30,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -20,8 +20,15 @@
   "Grok voice mode|how-to",
   "Connect tools to Claude Code with MCP|how-to",
   "Temporary chat in ChatGPT|how-to",
-  "Hooks in Claude Code|how-to"
+  "Hooks in Claude Code|how-to",
+  "Edit images by asking in ChatGPT|how-to",
+  "Customize Grok's replies|how-to",
+  "Resume a Claude Code session|how-to",
+  "Install Codex CLI|how-to",
+  "Run Claude Code from scripts with claude -p|how-to"
  ],
  "rot": 1,
- "fails": {}
+ "fails": {
+  "Subagents in Claude Code|how-to": 1
+ }
 }

@@ -1,0 +1,136 @@
+{
+ "id": "gs028",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Install Codex CLI Fast",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Write code using OpenAI right from your terminal.",
+    "Install Codex CLI and describe changes to your project.",
+    "No more switching between coding and browser tools."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Install Codex CLI",
+    "line2": "Right In Terminal",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open your terminal window.",
+    "Type: npm install -g @openai/codex and press enter.",
+    "This downloads Codex CLI globally with one command."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "npm install -g @openai/codex",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Navigate to your project folder with cd.",
+    "For example, type: cd my-app.",
+    "Running Codex inside a project lets it access your codebase."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "cd my-app",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Start Codex by typing: codex.",
+    "When prompted, describe the code change you want clearly.",
+    "For example: Add a login route to my app."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "codex",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "codex",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Add a login route to my app.",
+      "beat": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Codex handles your coding requests right from the terminal.",
+    "You save time and never leave your workflow."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What You Get",
+    "items": [
+     {
+      "t": "Code changes from natural language",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No context switching needed",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Install Codex CLI",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

@@ -1,0 +1,617 @@
+{
+ "id": "gs027",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Resuming a Claude code session saves you time.",
+     "file": "gs027/vo/a_b1_eba0024391_p105.mp3",
+     "dur": 3.105,
+     "words": [
+      {
+       "w": "Resuming",
+       "t": 0.0,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.62
+      },
+      {
+       "w": "cloud",
+       "t": 0.62,
+       "e": 0.92
+      },
+      {
+       "w": "code",
+       "t": 0.92,
+       "e": 1.32
+      },
+      {
+       "w": "session",
+       "t": 1.32,
+       "e": 1.62
+      },
+      {
+       "w": "saves",
+       "t": 1.62,
+       "e": 2.16
+      },
+      {
+       "w": "you",
+       "t": 2.16,
+       "e": 2.4
+      },
+      {
+       "w": "time.",
+       "t": 2.4,
+       "e": 2.64
+      }
+     ]
+    },
+    {
+     "text": "No need to re-explain what you were working on.",
+     "file": "gs027/vo/a_b2_612b6a2304_p105.mp3",
+     "dur": 3.055,
+     "words": [
+      {
+       "w": "No",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "need",
+       "t": 0.22,
+       "e": 0.52
+      },
+      {
+       "w": "to",
+       "t": 0.52,
+       "e": 0.82
+      },
+      {
+       "w": "re",
+       "t": 0.82,
+       "e": 1.02
+      },
+      {
+       "w": "-explain",
+       "t": 1.02,
+       "e": 1.54
+      },
+      {
+       "w": "what",
+       "t": 1.54,
+       "e": 1.94
+      },
+      {
+       "w": "you",
+       "t": 1.94,
+       "e": 2.1
+      },
+      {
+       "w": "were",
+       "t": 2.1,
+       "e": 2.2
+      },
+      {
+       "w": "working",
+       "t": 2.2,
+       "e": 2.42
+      },
+      {
+       "w": "on.",
+       "t": 2.42,
+       "e": 2.62
+      }
+     ]
+    },
+    {
+     "text": "Here\u2019s how to reopen your previous Claude conversation.",
+     "file": "gs027/vo/a_b3_4749932e46_p105.mp3",
+     "dur": 3.159,
+     "words": [
+      {
+       "w": "Here's",
+       "t": 0.0,
+       "e": 0.32
+      },
+      {
+       "w": "how",
+       "t": 0.32,
+       "e": 0.5
+      },
+      {
+       "w": "to",
+       "t": 0.5,
+       "e": 0.68
+      },
+      {
+       "w": "reopen",
+       "t": 0.68,
+       "e": 1.02
+      },
+      {
+       "w": "your",
+       "t": 1.02,
+       "e": 1.32
+      },
+      {
+       "w": "previous",
+       "t": 1.32,
+       "e": 1.68
+      },
+      {
+       "w": "cloud",
+       "t": 1.68,
+       "e": 2.02
+      },
+      {
+       "w": "conversation.",
+       "t": 2.02,
+       "e": 2.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Open your terminal.",
+     "file": "gs027/vo/b_b1_b87fa03841_p105.mp3",
+     "dur": 1.083,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "your",
+       "t": 0.2,
+       "e": 0.34
+      },
+      {
+       "w": "terminal.",
+       "t": 0.34,
+       "e": 0.64
+      }
+     ]
+    },
+    {
+     "text": "Type: claude --continue and press enter.",
+     "file": "gs027/vo/b_b2_8ca3e0801e_p105.mp3",
+     "dur": 4.086,
+     "words": [
+      {
+       "w": "Type,",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "Claude,",
+       "t": 0.56,
+       "e": 1.02
+      },
+      {
+       "w": "Dash",
+       "t": 1.54,
+       "e": 1.8
+      },
+      {
+       "w": "Continue,",
+       "t": 1.8,
+       "e": 2.24
+      },
+      {
+       "w": "and",
+       "t": 2.76,
+       "e": 3.12
+      },
+      {
+       "w": "press",
+       "t": 3.12,
+       "e": 3.3
+      },
+      {
+       "w": "Enter.",
+       "t": 3.3,
+       "e": 3.62
+      }
+     ]
+    },
+    {
+     "text": "This command reopens your most recent Claude conversation in the current folder.",
+     "file": "gs027/vo/b_b3_801b6acfb2_p105.mp3",
+     "dur": 4.546,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "command",
+       "t": 0.14,
+       "e": 0.42
+      },
+      {
+       "w": "reopens",
+       "t": 0.42,
+       "e": 1.26
+      },
+      {
+       "w": "your",
+       "t": 1.26,
+       "e": 1.5
+      },
+      {
+       "w": "most",
+       "t": 1.5,
+       "e": 1.68
+      },
+      {
+       "w": "recent",
+       "t": 1.68,
+       "e": 2.04
+      },
+      {
+       "w": "cloud",
+       "t": 2.04,
+       "e": 2.34
+      },
+      {
+       "w": "conversation",
+       "t": 2.34,
+       "e": 2.92
+      },
+      {
+       "w": "in",
+       "t": 2.92,
+       "e": 3.5
+      },
+      {
+       "w": "the",
+       "t": 3.5,
+       "e": 3.6
+      },
+      {
+       "w": "current",
+       "t": 3.6,
+       "e": 3.8
+      },
+      {
+       "w": "folder.",
+       "t": 3.8,
+       "e": 4.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "To pick from past sessions, type: claude --resume.",
+     "file": "gs027/vo/c_b1_36d4f800bc_p105.mp3",
+     "dur": 4.815,
+     "words": [
+      {
+       "w": "To",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "pick",
+       "t": 0.06,
+       "e": 0.2
+      },
+      {
+       "w": "from",
+       "t": 0.2,
+       "e": 0.4
+      },
+      {
+       "w": "past",
+       "t": 0.4,
+       "e": 0.62
+      },
+      {
+       "w": "sessions,",
+       "t": 0.62,
+       "e": 0.96
+      },
+      {
+       "w": "type",
+       "t": 1.44,
+       "e": 1.58
+      },
+      {
+       "w": "claud",
+       "t": 1.58,
+       "e": 2.16
+      },
+      {
+       "w": "-claud",
+       "t": 2.16,
+       "e": 3.24
+      },
+      {
+       "w": "-resume.",
+       "t": 3.24,
+       "e": 4.34
+      }
+     ]
+    },
+    {
+     "text": "A list of previous Claude sessions appears.",
+     "file": "gs027/vo/c_b2_039d6e53ac_p105.mp3",
+     "dur": 2.638,
+     "words": [
+      {
+       "w": "A",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "list",
+       "t": 0.06,
+       "e": 0.26
+      },
+      {
+       "w": "of",
+       "t": 0.26,
+       "e": 0.44
+      },
+      {
+       "w": "previous",
+       "t": 0.44,
+       "e": 0.72
+      },
+      {
+       "w": "Claude",
+       "t": 0.72,
+       "e": 1.1
+      },
+      {
+       "w": "sessions",
+       "t": 1.1,
+       "e": 1.42
+      },
+      {
+       "w": "appears.",
+       "t": 1.42,
+       "e": 2.06
+      }
+     ]
+    },
+    {
+     "text": "Choose the session you want to continue.",
+     "file": "gs027/vo/c_b3_4eb76a3857_p105.mp3",
+     "dur": 1.972,
+     "words": [
+      {
+       "w": "Choose",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "the",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "session",
+       "t": 0.4,
+       "e": 0.64
+      },
+      {
+       "w": "you",
+       "t": 0.64,
+       "e": 0.86
+      },
+      {
+       "w": "want",
+       "t": 0.86,
+       "e": 1.02
+      },
+      {
+       "w": "to",
+       "t": 1.02,
+       "e": 1.16
+      },
+      {
+       "w": "continue.",
+       "t": 1.16,
+       "e": 1.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Your previous context comes back automatically.",
+     "file": "gs027/vo/d_b1_33d3a6dd0b_p105.mp3",
+     "dur": 3.145,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "previous",
+       "t": 0.2,
+       "e": 0.6
+      },
+      {
+       "w": "context",
+       "t": 0.6,
+       "e": 1.12
+      },
+      {
+       "w": "comes",
+       "t": 1.12,
+       "e": 1.5
+      },
+      {
+       "w": "back",
+       "t": 1.5,
+       "e": 1.82
+      },
+      {
+       "w": "automatically.",
+       "t": 1.82,
+       "e": 2.4
+      }
+     ]
+    },
+    {
+     "text": "You don\u2019t have to explain your task again.",
+     "file": "gs027/vo/d_b2_a0e3b4e0d2_p105.mp3",
+     "dur": 2.472,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "don't",
+       "t": 0.12,
+       "e": 0.44
+      },
+      {
+       "w": "have",
+       "t": 0.44,
+       "e": 0.6
+      },
+      {
+       "w": "to",
+       "t": 0.6,
+       "e": 0.76
+      },
+      {
+       "w": "explain",
+       "t": 0.76,
+       "e": 1.06
+      },
+      {
+       "w": "your",
+       "t": 1.06,
+       "e": 1.42
+      },
+      {
+       "w": "task",
+       "t": 1.42,
+       "e": 1.7
+      },
+      {
+       "w": "again.",
+       "t": 1.7,
+       "e": 2.02
+      }
+     ]
+    },
+    {
+     "text": "Continue your coding session without interruptions.",
+     "file": "gs027/vo/d_b3_49d6833efe_p105.mp3",
+     "dur": 2.77,
+     "words": [
+      {
+       "w": "Continue",
+       "t": 0.0,
+       "e": 0.38
+      },
+      {
+       "w": "your",
+       "t": 0.38,
+       "e": 0.58
+      },
+      {
+       "w": "coding",
+       "t": 0.58,
+       "e": 0.84
+      },
+      {
+       "w": "session",
+       "t": 0.84,
+       "e": 1.2
+      },
+      {
+       "w": "without",
+       "t": 1.2,
+       "e": 1.64
+      },
+      {
+       "w": "interruptions.",
+       "t": 1.64,
+       "e": 2.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs027/vo/end_b1_8acd70267c_p105.mp3",
+     "dur": 3.099,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.28
+      },
+      {
+       "w": "for",
+       "t": 0.28,
+       "e": 0.78
+      },
+      {
+       "w": "a",
+       "t": 0.78,
+       "e": 0.9
+      },
+      {
+       "w": "new",
+       "t": 0.9,
+       "e": 1.06
+      },
+      {
+       "w": "claw",
+       "t": 1.06,
+       "e": 1.32
+      },
+      {
+       "w": "tutorial",
+       "t": 1.32,
+       "e": 1.6
+      },
+      {
+       "w": "every",
+       "t": 1.6,
+       "e": 2.4
+      },
+      {
+       "w": "day.",
+       "t": 2.4,
+       "e": 2.64
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "gs027",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Resume Claude Code Session",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Resuming a Claude code session saves you time.",
+    "No need to re-explain what you were working on.",
+    "Here’s how to reopen your previous Claude conversation."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Resume Coding",
+    "line2": "With Claude",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open your terminal.",
+    "Type: claude --continue and press enter.",
+    "This command reopens your most recent Claude conversation in the current folder."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "claude --continue",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "To pick from past sessions, type: claude --resume.",
+    "A list of previous Claude sessions appears.",
+    "Choose the session you want to continue."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "claude --resume",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Your previous context comes back automatically.",
+    "You don’t have to explain your task again.",
+    "Continue your coding session without interruptions."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What Happens Next",
+    "items": [
+     {
+      "t": "Earlier context returns",
+      "beat": 0
+     },
+     {
+      "t": "No repeated explanations",
+      "beat": 1
+     },
+     {
+      "t": "Continue where you left off",
+      "beat": 2,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Resume a Claude Code session",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

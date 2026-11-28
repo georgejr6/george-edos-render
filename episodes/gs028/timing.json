@@ -1,0 +1,731 @@
+{
+ "id": "gs028",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Write code using OpenAI right from your terminal.",
+     "file": "gs028/vo/a_b1_47cbb78c7f_p105.mp3",
+     "dur": 3.123,
+     "words": [
+      {
+       "w": "Write",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "code",
+       "t": 0.16,
+       "e": 0.44
+      },
+      {
+       "w": "using",
+       "t": 0.44,
+       "e": 0.84
+      },
+      {
+       "w": "OpenAI",
+       "t": 0.84,
+       "e": 1.38
+      },
+      {
+       "w": "right",
+       "t": 1.38,
+       "e": 1.96
+      },
+      {
+       "w": "from",
+       "t": 1.96,
+       "e": 2.16
+      },
+      {
+       "w": "your",
+       "t": 2.16,
+       "e": 2.26
+      },
+      {
+       "w": "terminal.",
+       "t": 2.26,
+       "e": 2.5
+      }
+     ]
+    },
+    {
+     "text": "Install Codex CLI and describe changes to your project.",
+     "file": "gs028/vo/a_b2_facaf3f051_p105.mp3",
+     "dur": 4.014,
+     "words": [
+      {
+       "w": "Install",
+       "t": 0.0,
+       "e": 0.32
+      },
+      {
+       "w": "codec",
+       "t": 0.32,
+       "e": 0.7
+      },
+      {
+       "w": "CLI",
+       "t": 0.7,
+       "e": 1.4
+      },
+      {
+       "w": "and",
+       "t": 1.4,
+       "e": 1.96
+      },
+      {
+       "w": "describe",
+       "t": 1.96,
+       "e": 2.28
+      },
+      {
+       "w": "changes",
+       "t": 2.28,
+       "e": 2.8
+      },
+      {
+       "w": "to",
+       "t": 2.8,
+       "e": 3.1
+      },
+      {
+       "w": "your",
+       "t": 3.1,
+       "e": 3.2
+      },
+      {
+       "w": "project.",
+       "t": 3.2,
+       "e": 3.5
+      }
+     ]
+    },
+    {
+     "text": "No more switching between coding and browser tools.",
+     "file": "gs028/vo/a_b3_0e0b2bda81_p105.mp3",
+     "dur": 2.918,
+     "words": [
+      {
+       "w": "No",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "more",
+       "t": 0.14,
+       "e": 0.32
+      },
+      {
+       "w": "switching",
+       "t": 0.32,
+       "e": 0.68
+      },
+      {
+       "w": "between",
+       "t": 0.68,
+       "e": 1.14
+      },
+      {
+       "w": "coding",
+       "t": 1.14,
+       "e": 1.46
+      },
+      {
+       "w": "and",
+       "t": 1.46,
+       "e": 1.82
+      },
+      {
+       "w": "browser",
+       "t": 1.82,
+       "e": 1.98
+      },
+      {
+       "w": "tools.",
+       "t": 1.98,
+       "e": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Open your terminal window.",
+     "file": "gs028/vo/b_b1_6ed0318432_p105.mp3",
+     "dur": 1.984,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.28
+      },
+      {
+       "w": "your",
+       "t": 0.28,
+       "e": 0.68
+      },
+      {
+       "w": "terminal",
+       "t": 0.68,
+       "e": 1.04
+      },
+      {
+       "w": "window.",
+       "t": 1.04,
+       "e": 1.48
+      }
+     ]
+    },
+    {
+     "text": "Type: npm install -g @openai/codex and press enter.",
+     "file": "gs028/vo/b_b2_f43b9e41f4_p105.mp3",
+     "dur": 6.192,
+     "words": [
+      {
+       "w": "Type",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "npm",
+       "t": 0.26,
+       "e": 0.92
+      },
+      {
+       "w": "install",
+       "t": 0.92,
+       "e": 1.74
+      },
+      {
+       "w": "-g",
+       "t": 1.74,
+       "e": 2.56
+      },
+      {
+       "w": "at",
+       "t": 2.56,
+       "e": 3.22
+      },
+      {
+       "w": "openAI",
+       "t": 3.22,
+       "e": 3.74
+      },
+      {
+       "w": "-codex",
+       "t": 3.74,
+       "e": 4.64
+      },
+      {
+       "w": "and",
+       "t": 4.64,
+       "e": 5.14
+      },
+      {
+       "w": "press",
+       "t": 5.14,
+       "e": 5.34
+      },
+      {
+       "w": "enter.",
+       "t": 5.34,
+       "e": 5.74
+      }
+     ]
+    },
+    {
+     "text": "This downloads Codex CLI globally with one command.",
+     "file": "gs028/vo/b_b3_f4c10e1ab4_p105.mp3",
+     "dur": 3.827,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "downloads",
+       "t": 0.16,
+       "e": 0.5
+      },
+      {
+       "w": "codec",
+       "t": 0.5,
+       "e": 0.88
+      },
+      {
+       "w": "CLI",
+       "t": 0.88,
+       "e": 1.36
+      },
+      {
+       "w": "globally",
+       "t": 1.36,
+       "e": 2.06
+      },
+      {
+       "w": "with",
+       "t": 2.06,
+       "e": 2.68
+      },
+      {
+       "w": "one",
+       "t": 2.68,
+       "e": 2.98
+      },
+      {
+       "w": "command.",
+       "t": 2.98,
+       "e": 3.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Navigate to your project folder with cd.",
+     "file": "gs028/vo/c_b1_5809c2258a_p105.mp3",
+     "dur": 3.237,
+     "words": [
+      {
+       "w": "Navigate",
+       "t": 0.0,
+       "e": 0.54
+      },
+      {
+       "w": "to",
+       "t": 0.54,
+       "e": 0.88
+      },
+      {
+       "w": "your",
+       "t": 0.88,
+       "e": 1.0
+      },
+      {
+       "w": "project",
+       "t": 1.0,
+       "e": 1.32
+      },
+      {
+       "w": "folder",
+       "t": 1.32,
+       "e": 1.68
+      },
+      {
+       "w": "with",
+       "t": 1.68,
+       "e": 2.34
+      },
+      {
+       "w": "CD.",
+       "t": 2.34,
+       "e": 2.6
+      }
+     ]
+    },
+    {
+     "text": "For example, type: cd my-app.",
+     "file": "gs028/vo/c_b2_1346922876_p105.mp3",
+     "dur": 3.008,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "example,",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "type",
+       "t": 0.8,
+       "e": 1.0
+      },
+      {
+       "w": "CD",
+       "t": 1.0,
+       "e": 1.74
+      },
+      {
+       "w": "my",
+       "t": 1.74,
+       "e": 2.28
+      },
+      {
+       "w": "app.",
+       "t": 2.28,
+       "e": 2.6
+      }
+     ]
+    },
+    {
+     "text": "Running Codex inside a project lets it access your codebase.",
+     "file": "gs028/vo/c_b3_90494a6d09_p105.mp3",
+     "dur": 3.469,
+     "words": [
+      {
+       "w": "Running",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "codecs",
+       "t": 0.2,
+       "e": 0.74
+      },
+      {
+       "w": "inside",
+       "t": 0.74,
+       "e": 0.96
+      },
+      {
+       "w": "a",
+       "t": 0.96,
+       "e": 1.22
+      },
+      {
+       "w": "project",
+       "t": 1.22,
+       "e": 1.56
+      },
+      {
+       "w": "lets",
+       "t": 1.56,
+       "e": 1.96
+      },
+      {
+       "w": "it",
+       "t": 1.96,
+       "e": 2.12
+      },
+      {
+       "w": "access",
+       "t": 2.12,
+       "e": 2.38
+      },
+      {
+       "w": "your",
+       "t": 2.38,
+       "e": 2.62
+      },
+      {
+       "w": "codebase.",
+       "t": 2.62,
+       "e": 2.98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Start Codex by typing: codex.",
+     "file": "gs028/vo/d_b1_d55de57c8c_p105.mp3",
+     "dur": 2.68,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "Codex",
+       "t": 0.22,
+       "e": 0.58
+      },
+      {
+       "w": "by",
+       "t": 0.58,
+       "e": 1.12
+      },
+      {
+       "w": "typing",
+       "t": 1.12,
+       "e": 1.4
+      },
+      {
+       "w": "codex.",
+       "t": 1.4,
+       "e": 2.18
+      }
+     ]
+    },
+    {
+     "text": "When prompted, describe the code change you want clearly.",
+     "file": "gs028/vo/d_b2_97937cd488_p105.mp3",
+     "dur": 3.32,
+     "words": [
+      {
+       "w": "When",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "prompted,",
+       "t": 0.1,
+       "e": 0.44
+      },
+      {
+       "w": "describe",
+       "t": 0.84,
+       "e": 1.1
+      },
+      {
+       "w": "the",
+       "t": 1.1,
+       "e": 1.38
+      },
+      {
+       "w": "code",
+       "t": 1.38,
+       "e": 1.54
+      },
+      {
+       "w": "change",
+       "t": 1.54,
+       "e": 1.78
+      },
+      {
+       "w": "you",
+       "t": 1.78,
+       "e": 2.04
+      },
+      {
+       "w": "want,",
+       "t": 2.04,
+       "e": 2.22
+      },
+      {
+       "w": "clearly.",
+       "t": 2.52,
+       "e": 2.74
+      }
+     ]
+    },
+    {
+     "text": "For example: Add a login route to my app.",
+     "file": "gs028/vo/d_b3_4fa599cf58_p105.mp3",
+     "dur": 3.332,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "example,",
+       "t": 0.08,
+       "e": 0.4
+      },
+      {
+       "w": "add",
+       "t": 0.9,
+       "e": 1.26
+      },
+      {
+       "w": "a",
+       "t": 1.26,
+       "e": 1.44
+      },
+      {
+       "w": "login",
+       "t": 1.44,
+       "e": 1.8
+      },
+      {
+       "w": "route",
+       "t": 1.8,
+       "e": 2.12
+      },
+      {
+       "w": "to",
+       "t": 2.12,
+       "e": 2.62
+      },
+      {
+       "w": "my",
+       "t": 2.62,
+       "e": 2.74
+      },
+      {
+       "w": "app.",
+       "t": 2.74,
+       "e": 2.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Codex handles your coding requests right from the terminal.",
+     "file": "gs028/vo/e_b1_bcdcaacab9_p105.mp3",
+     "dur": 3.206,
+     "words": [
+      {
+       "w": "Codex",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "handles",
+       "t": 0.22,
+       "e": 0.76
+      },
+      {
+       "w": "your",
+       "t": 0.76,
+       "e": 1.0
+      },
+      {
+       "w": "coding",
+       "t": 1.0,
+       "e": 1.22
+      },
+      {
+       "w": "requests",
+       "t": 1.22,
+       "e": 1.62
+      },
+      {
+       "w": "right",
+       "t": 1.62,
+       "e": 2.2
+      },
+      {
+       "w": "from",
+       "t": 2.2,
+       "e": 2.4
+      },
+      {
+       "w": "the",
+       "t": 2.4,
+       "e": 2.48
+      },
+      {
+       "w": "terminal.",
+       "t": 2.48,
+       "e": 2.74
+      }
+     ]
+    },
+    {
+     "text": "You save time and never leave your workflow.",
+     "file": "gs028/vo/e_b2_a33d594670_p105.mp3",
+     "dur": 2.794,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "save",
+       "t": 0.12,
+       "e": 0.38
+      },
+      {
+       "w": "time",
+       "t": 0.38,
+       "e": 0.8
+      },
+      {
+       "w": "and",
+       "t": 0.8,
+       "e": 1.32
+      },
+      {
+       "w": "never",
+       "t": 1.32,
+       "e": 1.54
+      },
+      {
+       "w": "leave",
+       "t": 1.54,
+       "e": 1.86
+      },
+      {
+       "w": "your",
+       "t": 1.86,
+       "e": 2.0
+      },
+      {
+       "w": "workflow.",
+       "t": 2.0,
+       "e": 2.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs028/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.762,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.5
+      },
+      {
+       "w": "new",
+       "t": 0.5,
+       "e": 0.66
+      },
+      {
+       "w": "AI",
+       "t": 0.66,
+       "e": 0.92
+      },
+      {
+       "w": "tutorial",
+       "t": 0.92,
+       "e": 1.3
+      },
+      {
+       "w": "every",
+       "t": 1.3,
+       "e": 1.84
+      },
+      {
+       "w": "day.",
+       "t": 1.84,
+       "e": 2.06
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
