@@ -1,0 +1,122 @@
+{
+ "id": "gs030",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Set Up Codex With AGENTS.md",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Codex reads instructions from AGENTS dot M D.",
+    "This file controls build, test, and code style rules."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CODEX TIP",
+    "line1": "Use AGENTS.md",
+    "line2": "To Guide Codex",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Create a file named AGENTS dot M D in your repository.",
+    "Codex will read this file for every task in this repo."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "touch AGENTS.md",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Add your build commands, test commands, and code style rules to AGENTS dot M D.",
+    "For example, type build colon npm run build, test colon npm test, style colon eslint dot."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "AGENTS.md",
+    "lines": [
+     {
+      "k": "file",
+      "t": "build: npm run build",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "test: npm test",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "style: eslint .",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Codex now follows the rules in AGENTS dot M D for every task in this repo.",
+    "Your build, test, and style steps are enforced by Codex every time."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Rules Codex Follows",
+    "items": [
+     {
+      "t": "Build commands",
+      "beat": 0
+     },
+     {
+      "t": "Test commands",
+      "beat": 0
+     },
+     {
+      "t": "Code style rules",
+      "beat": 0
+     }
+    ],
+    "ok": true
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "AGENTS.md for Codex",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

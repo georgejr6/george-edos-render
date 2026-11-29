@@ -1,0 +1,133 @@
+{
+ "id": "gs031",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "grok",
+ "title": "Use Grok Private Chat Safely",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Private chat in Grok is not saved to your chat history.",
+    "Use it when you have a one-off question you do not want kept.",
+    "This option is for sensitive or temporary topics."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "GROK TIP",
+    "line1": "Private Chat",
+    "line2": "Not Saved",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "not saved",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "not saved"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open Grok to begin.",
+    "Find and select the private chat option before you type anything.",
+    "Choose this for questions you do not want stored in your history."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Start a Private Chat",
+    "items": [
+     {
+      "t": "Open Grok",
+      "beat": 0
+     },
+     {
+      "t": "Select private chat option",
+      "beat": 1
+     },
+     {
+      "t": "Use for one-off questions",
+      "beat": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Type your question inside the private chat window.",
+    "For example, ask about salary negotiation or contract terms.",
+    "Private chat is suitable for any message that should not stay in history."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "grok",
+    "lines": [
+     {
+      "k": "user",
+      "t": "How do I negotiate salary?",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "What should I ask about contract terms?",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Private chat messages are never saved to your history.",
+    "One-off or sensitive questions will not appear in your list of chats.",
+    "This keeps your temporary queries out of your Grok records."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What Happens Next",
+    "items": [
+     {
+      "t": "No record in chat history",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "One-off questions not saved",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Sensitive queries not stored",
+      "beat": 2,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Grok tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Private chat in Grok",
+ "angle": "how-to",
+ "writer": "gpt-4.1"
+}

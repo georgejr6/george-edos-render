@@ -1,0 +1,431 @@
+{
+ "id": "gs033",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Run Codex tasks without the interactive screen.",
+     "file": "gs033/vo/a_b1_16f84ea64e_p105.mp3",
+     "dur": 3.175,
+     "words": [
+      {
+       "w": "Run",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "codecs",
+       "t": 0.2,
+       "e": 0.76
+      },
+      {
+       "w": "tasks",
+       "t": 0.76,
+       "e": 1.12
+      },
+      {
+       "w": "without",
+       "t": 1.12,
+       "e": 1.58
+      },
+      {
+       "w": "the",
+       "t": 1.58,
+       "e": 1.92
+      },
+      {
+       "w": "interactive",
+       "t": 1.92,
+       "e": 2.24
+      },
+      {
+       "w": "screen.",
+       "t": 2.24,
+       "e": 2.64
+      }
+     ]
+    },
+    {
+     "text": "Use codex exec to automate your scripts.",
+     "file": "gs033/vo/a_b2_54e6d31d34_p105.mp3",
+     "dur": 2.607,
+     "words": [
+      {
+       "w": "Use",
+       "t": 0.0,
+       "e": 0.28
+      },
+      {
+       "w": "CodexExact",
+       "t": 0.28,
+       "e": 1.08
+      },
+      {
+       "w": "to",
+       "t": 1.08,
+       "e": 1.24
+      },
+      {
+       "w": "automate",
+       "t": 1.24,
+       "e": 1.5
+      },
+      {
+       "w": "your",
+       "t": 1.5,
+       "e": 1.82
+      },
+      {
+       "w": "scripts.",
+       "t": 1.82,
+       "e": 2.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Open your terminal.",
+     "file": "gs033/vo/b_b1_b87fa03841_p105.mp3",
+     "dur": 1.351,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "your",
+       "t": 0.22,
+       "e": 0.44
+      },
+      {
+       "w": "terminal.",
+       "t": 0.44,
+       "e": 0.84
+      }
+     ]
+    },
+    {
+     "text": "Type codex exec followed by your task.",
+     "file": "gs033/vo/b_b2_54a49bc119_p105.mp3",
+     "dur": 3.162,
+     "words": [
+      {
+       "w": "Type",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "codecs",
+       "t": 0.16,
+       "e": 0.96
+      },
+      {
+       "w": "exec,",
+       "t": 0.96,
+       "e": 1.26
+      },
+      {
+       "w": "followed",
+       "t": 1.64,
+       "e": 2.02
+      },
+      {
+       "w": "by",
+       "t": 2.02,
+       "e": 2.24
+      },
+      {
+       "w": "your",
+       "t": 2.24,
+       "e": 2.38
+      },
+      {
+       "w": "task.",
+       "t": 2.38,
+       "e": 2.64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Codex prints its progress as it works.",
+     "file": "gs033/vo/c_b1_28b0b2f4ef_p105.mp3",
+     "dur": 2.43,
+     "words": [
+      {
+       "w": "Codex",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "prints",
+       "t": 0.2,
+       "e": 0.62
+      },
+      {
+       "w": "its",
+       "t": 0.62,
+       "e": 0.86
+      },
+      {
+       "w": "progress",
+       "t": 0.86,
+       "e": 1.14
+      },
+      {
+       "w": "as",
+       "t": 1.14,
+       "e": 1.54
+      },
+      {
+       "w": "it",
+       "t": 1.54,
+       "e": 1.66
+      },
+      {
+       "w": "works.",
+       "t": 1.66,
+       "e": 1.88
+      }
+     ]
+    },
+    {
+     "text": "No need for manual input.",
+     "file": "gs033/vo/c_b2_44d93ea263_p105.mp3",
+     "dur": 1.948,
+     "words": [
+      {
+       "w": "No",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "need",
+       "t": 0.2,
+       "e": 0.44
+      },
+      {
+       "w": "for",
+       "t": 0.44,
+       "e": 0.68
+      },
+      {
+       "w": "manual",
+       "t": 0.68,
+       "e": 0.98
+      },
+      {
+       "w": "input.",
+       "t": 0.98,
+       "e": 1.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Codex exec is built for scripts and automation.",
+     "file": "gs033/vo/d_b1_28f37ce0de_p105.mp3",
+     "dur": 3.208,
+     "words": [
+      {
+       "w": "Kodak's",
+       "t": 0.0,
+       "e": 0.4
+      },
+      {
+       "w": "exec",
+       "t": 0.4,
+       "e": 0.7
+      },
+      {
+       "w": "is",
+       "t": 0.7,
+       "e": 1.2
+      },
+      {
+       "w": "built",
+       "t": 1.2,
+       "e": 1.46
+      },
+      {
+       "w": "for",
+       "t": 1.46,
+       "e": 1.66
+      },
+      {
+       "w": "scripts",
+       "t": 1.66,
+       "e": 1.9
+      },
+      {
+       "w": "and",
+       "t": 1.9,
+       "e": 2.3
+      },
+      {
+       "w": "automation.",
+       "t": 2.3,
+       "e": 2.6
+      }
+     ]
+    },
+    {
+     "text": "Your task finishes automatically when done.",
+     "file": "gs033/vo/d_b2_972f160dae_p105.mp3",
+     "dur": 2.778,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "task",
+       "t": 0.12,
+       "e": 0.4
+      },
+      {
+       "w": "finishes",
+       "t": 0.4,
+       "e": 0.92
+      },
+      {
+       "w": "automatically",
+       "t": 0.92,
+       "e": 1.52
+      },
+      {
+       "w": "when",
+       "t": 1.52,
+       "e": 2.06
+      },
+      {
+       "w": "done.",
+       "t": 2.06,
+       "e": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Automate your Codex tasks with a single command.",
+     "file": "gs033/vo/e_b1_d1bc90e5ef_p105.mp3",
+     "dur": 2.435,
+     "words": [
+      {
+       "w": "Automate",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "your",
+       "t": 0.3,
+       "e": 0.44
+      },
+      {
+       "w": "codecs",
+       "t": 0.44,
+       "e": 0.84
+      },
+      {
+       "w": "tasks",
+       "t": 0.84,
+       "e": 1.02
+      },
+      {
+       "w": "with",
+       "t": 1.02,
+       "e": 1.36
+      },
+      {
+       "w": "a",
+       "t": 1.36,
+       "e": 1.42
+      },
+      {
+       "w": "single",
+       "t": 1.42,
+       "e": 1.62
+      },
+      {
+       "w": "command.",
+       "t": 1.62,
+       "e": 1.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs033/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.687,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.42
+      },
+      {
+       "w": "a",
+       "t": 0.42,
+       "e": 0.52
+      },
+      {
+       "w": "new",
+       "t": 0.52,
+       "e": 0.68
+      },
+      {
+       "w": "AI",
+       "t": 0.68,
+       "e": 0.98
+      },
+      {
+       "w": "tutorial",
+       "t": 0.98,
+       "e": 1.4
+      },
+      {
+       "w": "every",
+       "t": 1.4,
+       "e": 1.98
+      },
+      {
+       "w": "day.",
+       "t": 1.98,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

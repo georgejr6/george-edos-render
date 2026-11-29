@@ -1,0 +1,114 @@
+{
+ "id": "gs032",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Create Subagents In Claude Code",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude gets overwhelmed by big coding projects.",
+    "You can split work using subagents."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Subagents",
+    "line2": "For Code Tasks",
+    "sub": ""
+   },
+   "red": [
+    "overwhelmed"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Create a markdown file for your subagent.",
+    "Put it in dot claude slash agents."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "nano .claude/agents/",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Write instructions for your subagent in the file.",
+    "Give it a focused job, like reviewing code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": ".claude/agents/",
+    "lines": [
+     {
+      "k": "file",
+      "t": "Instructions for reviewing code only.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Claude now hands focused jobs to this subagent.",
+    "It uses its own context window for each job."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Subagent Benefits",
+    "items": [
+     {
+      "t": "Focused instructions",
+      "beat": 0
+     },
+     {
+      "t": "Own context window",
+      "beat": 1
+     },
+     {
+      "t": "Handles jobs like code review",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Subagents in Claude Code",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

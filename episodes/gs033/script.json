@@ -1,0 +1,129 @@
+{
+ "id": "gs033",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Run Codex Exec For Scripts",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Run Codex tasks without the interactive screen.",
+    "Use codex exec to automate your scripts."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Codex Exec",
+    "line2": "For Scripts",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open your terminal.",
+    "Type codex exec followed by your task."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "codex exec build-report",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Codex prints its progress as it works.",
+    "No need for manual input."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "codex",
+    "lines": [
+     {
+      "k": "out",
+      "t": "Running task: build-report",
+      "beat": 0
+     },
+     {
+      "k": "out",
+      "t": "Task complete.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Codex exec is built for scripts and automation.",
+    "Your task finishes automatically when done."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Codex Exec Benefits",
+    "items": [
+     {
+      "t": "No interactive screen",
+      "beat": 0
+     },
+     {
+      "t": "Automates your workflow",
+      "beat": 0
+     },
+     {
+      "t": "Prints progress",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Automate your Codex tasks with a single command."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Full Automation",
+    "line2": "With Codex Exec",
+    "sub": ""
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "codex exec for scripts",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

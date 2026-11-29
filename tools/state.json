@@ -1,5 +1,5 @@
 {
- "next": 30,
+ "next": 35,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -25,7 +25,12 @@
   "Customize Grok's replies|how-to",
   "Resume a Claude Code session|how-to",
   "Install Codex CLI|how-to",
-  "Run Claude Code from scripts with claude -p|how-to"
+  "Run Claude Code from scripts with claude -p|how-to",
+  "AGENTS.md for Codex|how-to",
+  "Private chat in Grok|how-to",
+  "Subagents in Claude Code|how-to",
+  "codex exec for scripts|how-to",
+  "Stop permission prompts in Claude Code|how-to"
  ],
  "rot": 1,
  "fails": {
