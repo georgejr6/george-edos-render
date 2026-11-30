@@ -1,0 +1,797 @@
+{
+ "id": "gs037",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Claude can go off track fast.",
+     "file": "gs037/vo/a_b1_0dc79dc589_p105.mp3",
+     "dur": 2.844,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.38
+      },
+      {
+       "w": "can",
+       "t": 0.38,
+       "e": 0.9
+      },
+      {
+       "w": "go",
+       "t": 0.9,
+       "e": 1.1
+      },
+      {
+       "w": "off",
+       "t": 1.1,
+       "e": 1.4
+      },
+      {
+       "w": "track",
+       "t": 1.4,
+       "e": 1.68
+      },
+      {
+       "w": "fast.",
+       "t": 1.68,
+       "e": 2.26
+      }
+     ]
+    },
+    {
+     "text": "You do not have to wait for it to finish a long, wrong answer.",
+     "file": "gs037/vo/a_b2_489a2bb612_p105.mp3",
+     "dur": 3.15,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "do",
+       "t": 0.06,
+       "e": 0.22
+      },
+      {
+       "w": "not",
+       "t": 0.22,
+       "e": 0.48
+      },
+      {
+       "w": "have",
+       "t": 0.48,
+       "e": 0.66
+      },
+      {
+       "w": "to",
+       "t": 0.66,
+       "e": 0.8
+      },
+      {
+       "w": "wait",
+       "t": 0.8,
+       "e": 0.98
+      },
+      {
+       "w": "for",
+       "t": 0.98,
+       "e": 1.16
+      },
+      {
+       "w": "it",
+       "t": 1.16,
+       "e": 1.28
+      },
+      {
+       "w": "to",
+       "t": 1.28,
+       "e": 1.4
+      },
+      {
+       "w": "finish",
+       "t": 1.4,
+       "e": 1.58
+      },
+      {
+       "w": "a",
+       "t": 1.58,
+       "e": 1.78
+      },
+      {
+       "w": "long,",
+       "t": 1.78,
+       "e": 2.0
+      },
+      {
+       "w": "wrong",
+       "t": 2.02,
+       "e": 2.24
+      },
+      {
+       "w": "answer.",
+       "t": 2.24,
+       "e": 2.68
+      }
+     ]
+    },
+    {
+     "text": "Use one key to interrupt and fix mistakes as soon as you spot them.",
+     "file": "gs037/vo/a_b3_31b6f9899d_p105.mp3",
+     "dur": 4.136,
+     "words": [
+      {
+       "w": "Use",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "one",
+       "t": 0.22,
+       "e": 0.52
+      },
+      {
+       "w": "key",
+       "t": 0.52,
+       "e": 0.8
+      },
+      {
+       "w": "to",
+       "t": 0.8,
+       "e": 1.04
+      },
+      {
+       "w": "interrupt",
+       "t": 1.04,
+       "e": 1.44
+      },
+      {
+       "w": "and",
+       "t": 1.44,
+       "e": 1.7
+      },
+      {
+       "w": "fix",
+       "t": 1.7,
+       "e": 1.94
+      },
+      {
+       "w": "mistakes",
+       "t": 1.94,
+       "e": 2.36
+      },
+      {
+       "w": "as",
+       "t": 2.36,
+       "e": 2.86
+      },
+      {
+       "w": "soon",
+       "t": 2.86,
+       "e": 3.1
+      },
+      {
+       "w": "as",
+       "t": 3.1,
+       "e": 3.24
+      },
+      {
+       "w": "you",
+       "t": 3.24,
+       "e": 3.34
+      },
+      {
+       "w": "spot",
+       "t": 3.34,
+       "e": 3.52
+      },
+      {
+       "w": "them.",
+       "t": 3.52,
+       "e": 3.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Press Escape once when Claude is generating code or text.",
+     "file": "gs037/vo/b_b1_42efdcc4f2_p105.mp3",
+     "dur": 3.694,
+     "words": [
+      {
+       "w": "Press",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "Escape",
+       "t": 0.14,
+       "e": 0.52
+      },
+      {
+       "w": "once,",
+       "t": 0.52,
+       "e": 0.88
+      },
+      {
+       "w": "when",
+       "t": 1.36,
+       "e": 1.48
+      },
+      {
+       "w": "cloud",
+       "t": 1.48,
+       "e": 1.66
+      },
+      {
+       "w": "is",
+       "t": 1.66,
+       "e": 1.92
+      },
+      {
+       "w": "generating",
+       "t": 1.92,
+       "e": 2.2
+      },
+      {
+       "w": "code",
+       "t": 2.2,
+       "e": 2.58
+      },
+      {
+       "w": "or",
+       "t": 2.58,
+       "e": 2.9
+      },
+      {
+       "w": "text.",
+       "t": 2.9,
+       "e": 3.16
+      }
+     ]
+    },
+    {
+     "text": "This immediately stops Claude in the middle of its output.",
+     "file": "gs037/vo/b_b2_4820ddb340_p105.mp3",
+     "dur": 3.33,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "immediately",
+       "t": 0.22,
+       "e": 0.8
+      },
+      {
+       "w": "stops",
+       "t": 0.8,
+       "e": 1.26
+      },
+      {
+       "w": "Claude",
+       "t": 1.26,
+       "e": 1.66
+      },
+      {
+       "w": "in",
+       "t": 1.66,
+       "e": 2.12
+      },
+      {
+       "w": "the",
+       "t": 2.12,
+       "e": 2.22
+      },
+      {
+       "w": "middle",
+       "t": 2.22,
+       "e": 2.4
+      },
+      {
+       "w": "of",
+       "t": 2.4,
+       "e": 2.56
+      },
+      {
+       "w": "its",
+       "t": 2.56,
+       "e": 2.64
+      },
+      {
+       "w": "output.",
+       "t": 2.64,
+       "e": 2.88
+      }
+     ]
+    },
+    {
+     "text": "You save time by not waiting for a result you know is going nowhere.",
+     "file": "gs037/vo/b_b3_8433cbbe32_p105.mp3",
+     "dur": 3.885,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "save",
+       "t": 0.1,
+       "e": 0.3
+      },
+      {
+       "w": "time",
+       "t": 0.3,
+       "e": 0.6
+      },
+      {
+       "w": "by",
+       "t": 0.6,
+       "e": 0.9
+      },
+      {
+       "w": "not",
+       "t": 0.9,
+       "e": 1.14
+      },
+      {
+       "w": "waiting",
+       "t": 1.14,
+       "e": 1.42
+      },
+      {
+       "w": "for",
+       "t": 1.42,
+       "e": 1.7
+      },
+      {
+       "w": "a",
+       "t": 1.7,
+       "e": 1.82
+      },
+      {
+       "w": "result,",
+       "t": 1.82,
+       "e": 2.06
+      },
+      {
+       "w": "you",
+       "t": 2.4,
+       "e": 2.44
+      },
+      {
+       "w": "know",
+       "t": 2.44,
+       "e": 2.66
+      },
+      {
+       "w": "is",
+       "t": 2.66,
+       "e": 2.86
+      },
+      {
+       "w": "going",
+       "t": 2.86,
+       "e": 3.04
+      },
+      {
+       "w": "nowhere.",
+       "t": 3.04,
+       "e": 3.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "To go back and change your previous message, press Escape twice in a row.",
+     "file": "gs037/vo/c_b1_525a68000a_p105.mp3",
+     "dur": 4.44,
+     "words": [
+      {
+       "w": "To",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "go",
+       "t": 0.06,
+       "e": 0.22
+      },
+      {
+       "w": "back",
+       "t": 0.22,
+       "e": 0.46
+      },
+      {
+       "w": "and",
+       "t": 0.46,
+       "e": 0.74
+      },
+      {
+       "w": "change",
+       "t": 0.74,
+       "e": 0.96
+      },
+      {
+       "w": "your",
+       "t": 0.96,
+       "e": 1.24
+      },
+      {
+       "w": "previous",
+       "t": 1.24,
+       "e": 1.4
+      },
+      {
+       "w": "message,",
+       "t": 1.4,
+       "e": 1.98
+      },
+      {
+       "w": "press",
+       "t": 2.32,
+       "e": 2.54
+      },
+      {
+       "w": "escape",
+       "t": 2.54,
+       "e": 2.94
+      },
+      {
+       "w": "twice",
+       "t": 2.94,
+       "e": 3.38
+      },
+      {
+       "w": "in",
+       "t": 3.38,
+       "e": 3.76
+      },
+      {
+       "w": "a",
+       "t": 3.76,
+       "e": 3.82
+      },
+      {
+       "w": "row.",
+       "t": 3.82,
+       "e": 3.98
+      }
+     ]
+    },
+    {
+     "text": "Claude will open your earlier message for editing.",
+     "file": "gs037/vo/c_b2_87fe5e703d_p105.mp3",
+     "dur": 2.701,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "will",
+       "t": 0.24,
+       "e": 0.44
+      },
+      {
+       "w": "open",
+       "t": 0.44,
+       "e": 0.78
+      },
+      {
+       "w": "your",
+       "t": 0.78,
+       "e": 1.0
+      },
+      {
+       "w": "earlier",
+       "t": 1.0,
+       "e": 1.28
+      },
+      {
+       "w": "message",
+       "t": 1.28,
+       "e": 1.64
+      },
+      {
+       "w": "for",
+       "t": 1.64,
+       "e": 1.94
+      },
+      {
+       "w": "editing.",
+       "t": 1.94,
+       "e": 2.2
+      }
+     ]
+    },
+    {
+     "text": "Fix your question or correct your instructions right away.",
+     "file": "gs037/vo/c_b3_2136f734f5_p105.mp3",
+     "dur": 3.372,
+     "words": [
+      {
+       "w": "Fix",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "your",
+       "t": 0.2,
+       "e": 0.46
+      },
+      {
+       "w": "question",
+       "t": 0.46,
+       "e": 0.94
+      },
+      {
+       "w": "or",
+       "t": 0.94,
+       "e": 1.4
+      },
+      {
+       "w": "correct",
+       "t": 1.4,
+       "e": 1.68
+      },
+      {
+       "w": "your",
+       "t": 1.68,
+       "e": 1.92
+      },
+      {
+       "w": "instructions",
+       "t": 1.92,
+       "e": 2.12
+      },
+      {
+       "w": "right",
+       "t": 2.12,
+       "e": 2.66
+      },
+      {
+       "w": "away.",
+       "t": 2.66,
+       "e": 2.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Now you control Claude's direction before it makes bigger mistakes.",
+     "file": "gs037/vo/d_b1_34d34d3921_p105.mp3",
+     "dur": 4.057,
+     "words": [
+      {
+       "w": "Now",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "you",
+       "t": 0.26,
+       "e": 0.54
+      },
+      {
+       "w": "control",
+       "t": 0.54,
+       "e": 0.88
+      },
+      {
+       "w": "Claude's",
+       "t": 0.88,
+       "e": 1.42
+      },
+      {
+       "w": "direction",
+       "t": 1.42,
+       "e": 1.8
+      },
+      {
+       "w": "before",
+       "t": 1.8,
+       "e": 2.34
+      },
+      {
+       "w": "it",
+       "t": 2.34,
+       "e": 2.6
+      },
+      {
+       "w": "makes",
+       "t": 2.6,
+       "e": 2.78
+      },
+      {
+       "w": "bigger",
+       "t": 2.78,
+       "e": 3.12
+      },
+      {
+       "w": "mistakes.",
+       "t": 3.12,
+       "e": 3.48
+      }
+     ]
+    },
+    {
+     "text": "You get faster, more accurate results by correcting early.",
+     "file": "gs037/vo/d_b2_8ffa84286a_p105.mp3",
+     "dur": 3.624,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "get",
+       "t": 0.12,
+       "e": 0.3
+      },
+      {
+       "w": "faster,",
+       "t": 0.3,
+       "e": 0.66
+      },
+      {
+       "w": "more",
+       "t": 1.02,
+       "e": 1.22
+      },
+      {
+       "w": "accurate",
+       "t": 1.22,
+       "e": 1.56
+      },
+      {
+       "w": "results",
+       "t": 1.56,
+       "e": 1.94
+      },
+      {
+       "w": "by",
+       "t": 1.94,
+       "e": 2.42
+      },
+      {
+       "w": "correcting",
+       "t": 2.42,
+       "e": 2.74
+      },
+      {
+       "w": "early.",
+       "t": 2.74,
+       "e": 3.08
+      }
+     ]
+    },
+    {
+     "text": "Interrupt and rewind to keep your session on track.",
+     "file": "gs037/vo/d_b3_bcec273a02_p105.mp3",
+     "dur": 3.483,
+     "words": [
+      {
+       "w": "interrupt",
+       "t": 0.0,
+       "e": 0.42
+      },
+      {
+       "w": "and",
+       "t": 0.42,
+       "e": 0.86
+      },
+      {
+       "w": "rewind",
+       "t": 0.86,
+       "e": 1.4
+      },
+      {
+       "w": "to",
+       "t": 1.4,
+       "e": 1.84
+      },
+      {
+       "w": "keep",
+       "t": 1.84,
+       "e": 2.04
+      },
+      {
+       "w": "your",
+       "t": 2.04,
+       "e": 2.2
+      },
+      {
+       "w": "session",
+       "t": 2.2,
+       "e": 2.4
+      },
+      {
+       "w": "on",
+       "t": 2.4,
+       "e": 2.76
+      },
+      {
+       "w": "track.",
+       "t": 2.76,
+       "e": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs037/vo/end_b1_8acd70267c_p105.mp3",
+     "dur": 2.736,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "for",
+       "t": 0.26,
+       "e": 0.5
+      },
+      {
+       "w": "a",
+       "t": 0.5,
+       "e": 0.62
+      },
+      {
+       "w": "new",
+       "t": 0.62,
+       "e": 0.78
+      },
+      {
+       "w": "claw",
+       "t": 0.78,
+       "e": 1.08
+      },
+      {
+       "w": "tutorial",
+       "t": 1.08,
+       "e": 1.38
+      },
+      {
+       "w": "every",
+       "t": 1.38,
+       "e": 2.04
+      },
+      {
+       "w": "day.",
+       "t": 2.04,
+       "e": 2.28
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

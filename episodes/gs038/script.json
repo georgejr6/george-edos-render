@@ -1,0 +1,123 @@
+{
+ "id": "gs038",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Use Codex in VS Code",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "You can chat with Codex right inside VS Code.",
+    "Get code suggestions and edits without leaving your editor."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CODEX TIP",
+    "line1": "Chat With Codex",
+    "line2": "In VS Code",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Install the Codex extension in VS Code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "Search for 'Codex' in Extensions.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Open a code file.",
+    "Start a chat with Codex next to your code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "codex",
+    "lines": [
+     {
+      "k": "user",
+      "t": "How can I refactor this function?",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Codex reads your open files.",
+    "It can propose code edits based on your chat."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What Codex Can Do",
+    "items": [
+     {
+      "t": "Read open files",
+      "beat": 0
+     },
+     {
+      "t": "Suggest code changes",
+      "beat": 1
+     },
+     {
+      "t": "Propose edits in place",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Now you get instant help and edits from Codex, right in your editor."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CODEX TIP",
+    "line1": "Edit Code",
+    "line2": "Without Leaving VS Code",
+    "sub": ""
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Codex in VS Code",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

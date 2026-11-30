@@ -1,0 +1,114 @@
+{
+ "id": "gs035",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Assign Codex GitHub Tasks",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Codex can handle GitHub tasks in the cloud.",
+    "You describe a task and review the pull request."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Codex Does",
+    "line2": "GitHub Tasks",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Connect your GitHub account to ChatGPT.",
+    "Select the repository for your task."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Get Codex Ready",
+    "items": [
+     {
+      "t": "Connect GitHub",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Pick repository",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Describe your task in the chat.",
+    "For example: Add a dark mode toggle."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "codex",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Add a dark mode toggle.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Codex works in its own environment.",
+    "It opens a pull request for you to review."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What Happens Next",
+    "items": [
+     {
+      "t": "Codex runs task remotely",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Pull request created",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Codex cloud tasks and GitHub",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

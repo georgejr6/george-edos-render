@@ -1,0 +1,643 @@
+{
+ "id": "gs039",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Claude wastes time searching for the right file.",
+     "file": "gs039/vo/a_b1_cbe5cccaa8_p105.mp3",
+     "dur": 3.311,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "wastes",
+       "t": 0.26,
+       "e": 0.58
+      },
+      {
+       "w": "time,",
+       "t": 0.58,
+       "e": 1.16
+      },
+      {
+       "w": "searching",
+       "t": 1.56,
+       "e": 1.8
+      },
+      {
+       "w": "for",
+       "t": 1.8,
+       "e": 2.14
+      },
+      {
+       "w": "the",
+       "t": 2.14,
+       "e": 2.24
+      },
+      {
+       "w": "right",
+       "t": 2.24,
+       "e": 2.46
+      },
+      {
+       "w": "file.",
+       "t": 2.46,
+       "e": 2.8
+      }
+     ]
+    },
+    {
+     "text": "Pointing at files directly saves time.",
+     "file": "gs039/vo/a_b2_ad40236a4c_p105.mp3",
+     "dur": 2.703,
+     "words": [
+      {
+       "w": "pointing",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "at",
+       "t": 0.18,
+       "e": 0.44
+      },
+      {
+       "w": "files",
+       "t": 0.44,
+       "e": 0.62
+      },
+      {
+       "w": "directly",
+       "t": 0.62,
+       "e": 1.16
+      },
+      {
+       "w": "saves",
+       "t": 1.16,
+       "e": 1.84
+      },
+      {
+       "w": "time.",
+       "t": 1.84,
+       "e": 2.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "In Claude Code, type @ followed by the file path.",
+     "file": "gs039/vo/b_b1_ed69567383_p105.mp3",
+     "dur": 3.895,
+     "words": [
+      {
+       "w": "In",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "Claude",
+       "t": 0.2,
+       "e": 0.66
+      },
+      {
+       "w": "Code,",
+       "t": 0.66,
+       "e": 1.08
+      },
+      {
+       "w": "type",
+       "t": 1.48,
+       "e": 1.72
+      },
+      {
+       "w": "at,",
+       "t": 1.72,
+       "e": 2.04
+      },
+      {
+       "w": "followed",
+       "t": 2.42,
+       "e": 2.66
+      },
+      {
+       "w": "by",
+       "t": 2.66,
+       "e": 2.92
+      },
+      {
+       "w": "the",
+       "t": 2.92,
+       "e": 3.02
+      },
+      {
+       "w": "file",
+       "t": 3.02,
+       "e": 3.22
+      },
+      {
+       "w": "path.",
+       "t": 3.22,
+       "e": 3.5
+      }
+     ]
+    },
+    {
+     "text": "For example, type @src/utils/helpers.js to specify a file.",
+     "file": "gs039/vo/b_b2_3b895e31a5_p105.mp3",
+     "dur": 5.677,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "example,",
+       "t": 0.06,
+       "e": 0.32
+      },
+      {
+       "w": "type",
+       "t": 0.98,
+       "e": 1.28
+      },
+      {
+       "w": "at",
+       "t": 1.28,
+       "e": 1.68
+      },
+      {
+       "w": "SRCUtilsHelpers",
+       "t": 1.68,
+       "e": 3.34
+      },
+      {
+       "w": ".js",
+       "t": 3.34,
+       "e": 3.98
+      },
+      {
+       "w": "to",
+       "t": 3.98,
+       "e": 4.5
+      },
+      {
+       "w": "specify",
+       "t": 4.5,
+       "e": 4.66
+      },
+      {
+       "w": "a",
+       "t": 4.66,
+       "e": 5.0
+      },
+      {
+       "w": "file.",
+       "t": 5.0,
+       "e": 5.22
+      }
+     ]
+    },
+    {
+     "text": "This tells Claude exactly which file to read before answering.",
+     "file": "gs039/vo/b_b3_556c7b06df_p105.mp3",
+     "dur": 4.337,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "tells",
+       "t": 0.24,
+       "e": 0.7
+      },
+      {
+       "w": "Claude",
+       "t": 0.7,
+       "e": 1.04
+      },
+      {
+       "w": "exactly",
+       "t": 1.04,
+       "e": 1.62
+      },
+      {
+       "w": "which",
+       "t": 1.62,
+       "e": 2.12
+      },
+      {
+       "w": "file",
+       "t": 2.12,
+       "e": 2.36
+      },
+      {
+       "w": "to",
+       "t": 2.36,
+       "e": 2.58
+      },
+      {
+       "w": "read",
+       "t": 2.58,
+       "e": 2.82
+      },
+      {
+       "w": "before",
+       "t": 2.82,
+       "e": 3.3
+      },
+      {
+       "w": "answering.",
+       "t": 3.3,
+       "e": 3.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Claude reads the file you point to before it answers.",
+     "file": "gs039/vo/c_b1_faf3cd7706_p105.mp3",
+     "dur": 3.211,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "reads",
+       "t": 0.22,
+       "e": 0.56
+      },
+      {
+       "w": "the",
+       "t": 0.56,
+       "e": 0.82
+      },
+      {
+       "w": "file",
+       "t": 0.82,
+       "e": 1.0
+      },
+      {
+       "w": "you",
+       "t": 1.0,
+       "e": 1.26
+      },
+      {
+       "w": "point",
+       "t": 1.26,
+       "e": 1.44
+      },
+      {
+       "w": "to,",
+       "t": 1.44,
+       "e": 1.66
+      },
+      {
+       "w": "before",
+       "t": 2.02,
+       "e": 2.28
+      },
+      {
+       "w": "it",
+       "t": 2.28,
+       "e": 2.44
+      },
+      {
+       "w": "answers.",
+       "t": 2.44,
+       "e": 2.66
+      }
+     ]
+    },
+    {
+     "text": "Using @ with the file path means Claude doesn\u2019t have to search for it.",
+     "file": "gs039/vo/c_b2_85445acaff_p105.mp3",
+     "dur": 4.386,
+     "words": [
+      {
+       "w": "Using",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "at",
+       "t": 0.3,
+       "e": 0.66
+      },
+      {
+       "w": "with",
+       "t": 0.66,
+       "e": 1.14
+      },
+      {
+       "w": "the",
+       "t": 1.14,
+       "e": 1.28
+      },
+      {
+       "w": "file",
+       "t": 1.28,
+       "e": 1.48
+      },
+      {
+       "w": "path",
+       "t": 1.48,
+       "e": 1.88
+      },
+      {
+       "w": "means",
+       "t": 1.88,
+       "e": 2.48
+      },
+      {
+       "w": "claw",
+       "t": 2.48,
+       "e": 2.78
+      },
+      {
+       "w": "doesn't",
+       "t": 2.78,
+       "e": 3.28
+      },
+      {
+       "w": "have",
+       "t": 3.28,
+       "e": 3.38
+      },
+      {
+       "w": "to",
+       "t": 3.38,
+       "e": 3.48
+      },
+      {
+       "w": "search",
+       "t": 3.48,
+       "e": 3.68
+      },
+      {
+       "w": "for",
+       "t": 3.68,
+       "e": 3.88
+      },
+      {
+       "w": "it.",
+       "t": 3.88,
+       "e": 4.04
+      }
+     ]
+    },
+    {
+     "text": "This method is direct and saves time.",
+     "file": "gs039/vo/c_b3_4b4c95f5d4_p105.mp3",
+     "dur": 3.038,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "method",
+       "t": 0.2,
+       "e": 0.56
+      },
+      {
+       "w": "is",
+       "t": 0.56,
+       "e": 0.86
+      },
+      {
+       "w": "direct",
+       "t": 0.86,
+       "e": 1.22
+      },
+      {
+       "w": "and",
+       "t": 1.22,
+       "e": 1.74
+      },
+      {
+       "w": "saves",
+       "t": 1.74,
+       "e": 2.06
+      },
+      {
+       "w": "time.",
+       "t": 2.06,
+       "e": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Pointing at the exact file saves time compared with letting Claude search.",
+     "file": "gs039/vo/d_b1_d977481274_p105.mp3",
+     "dur": 4.209,
+     "words": [
+      {
+       "w": "Pointing",
+       "t": 0.0,
+       "e": 0.32
+      },
+      {
+       "w": "at",
+       "t": 0.32,
+       "e": 0.42
+      },
+      {
+       "w": "the",
+       "t": 0.42,
+       "e": 0.54
+      },
+      {
+       "w": "exact",
+       "t": 0.54,
+       "e": 0.72
+      },
+      {
+       "w": "file",
+       "t": 0.72,
+       "e": 1.24
+      },
+      {
+       "w": "saves",
+       "t": 1.24,
+       "e": 1.8
+      },
+      {
+       "w": "time",
+       "t": 1.8,
+       "e": 2.18
+      },
+      {
+       "w": "compared",
+       "t": 2.18,
+       "e": 2.54
+      },
+      {
+       "w": "with",
+       "t": 2.54,
+       "e": 2.84
+      },
+      {
+       "w": "letting",
+       "t": 2.84,
+       "e": 3.02
+      },
+      {
+       "w": "Claude",
+       "t": 3.02,
+       "e": 3.3
+      },
+      {
+       "w": "search.",
+       "t": 3.3,
+       "e": 3.72
+      }
+     ]
+    },
+    {
+     "text": "You control which file Claude reads by adding @ plus the path.",
+     "file": "gs039/vo/d_b2_9dcf0104c5_p105.mp3",
+     "dur": 4.8,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "control",
+       "t": 0.14,
+       "e": 0.5
+      },
+      {
+       "w": "which",
+       "t": 0.5,
+       "e": 1.12
+      },
+      {
+       "w": "file",
+       "t": 1.12,
+       "e": 1.46
+      },
+      {
+       "w": "Claude",
+       "t": 1.46,
+       "e": 1.88
+      },
+      {
+       "w": "reads",
+       "t": 1.88,
+       "e": 2.18
+      },
+      {
+       "w": "by",
+       "t": 2.18,
+       "e": 2.76
+      },
+      {
+       "w": "adding",
+       "t": 2.76,
+       "e": 3.04
+      },
+      {
+       "w": "at",
+       "t": 3.04,
+       "e": 3.42
+      },
+      {
+       "w": "plus",
+       "t": 3.42,
+       "e": 3.92
+      },
+      {
+       "w": "the",
+       "t": 3.92,
+       "e": 4.12
+      },
+      {
+       "w": "path.",
+       "t": 4.12,
+       "e": 4.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs039/vo/end_b1_8acd70267c_p105.mp3",
+     "dur": 2.586,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.62
+      },
+      {
+       "w": "cloud",
+       "t": 0.62,
+       "e": 0.86
+      },
+      {
+       "w": "tutorial,",
+       "t": 0.86,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.76,
+       "e": 1.9
+      },
+      {
+       "w": "day.",
+       "t": 1.9,
+       "e": 2.12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

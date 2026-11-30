@@ -1,0 +1,109 @@
+{
+ "id": "gs036",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "grok",
+ "title": "Use Grok API With OpenAI SDK",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "You can run Grok models using the OpenAI SDK.",
+    "No need to rewrite your entire codebase.",
+    "Just update two settings to make it work."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "GROK TIP",
+    "line1": "Use Grok API",
+    "line2": "With OpenAI SDK",
+    "sub": ""
+   },
+   "red": [
+    "two settings"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "First, set the base URL to https://api.x.ai/v1.",
+    "Open your configuration and paste the new API endpoint."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "base_url = 'https://api.x.ai/v1'",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Second, use your xAI API key for authentication.",
+    "Replace your old OpenAI key with your new xAI key."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "api_key = 'sk-...your-xai-key...'",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "You can now call Grok models in your existing code.",
+    "Just use your normal OpenAI SDK functions, like ChatCompletion.create.",
+    "Only these two settings need changing to switch to Grok."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "codex",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "openai.ChatCompletion.create(...)",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Grok tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Use the Grok API with the OpenAI SDK",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

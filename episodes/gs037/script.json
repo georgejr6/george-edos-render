@@ -1,0 +1,152 @@
+{
+ "id": "gs037",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Interrupt And Rewind Claude Code",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude can go off track fast.",
+    "You do not have to wait for it to finish a long, wrong answer.",
+    "Use one key to interrupt and fix mistakes as soon as you spot them."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Interrupt And",
+    "line2": "Rewind Claude Code",
+    "sub": ""
+   },
+   "red": [
+    "off track"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Press Escape once when Claude is generating code or text.",
+    "This immediately stops Claude in the middle of its output.",
+    "You save time by not waiting for a result you know is going nowhere."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "(Claude is typing a code answer...)",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "Press Escape",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Escape once",
+     "beat": 0,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "To go back and change your previous message, press Escape twice in a row.",
+    "Claude will open your earlier message for editing.",
+    "Fix your question or correct your instructions right away."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Press Escape twice",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Edit earlier prompt here",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Escape twice",
+     "beat": 0,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Now you control Claude's direction before it makes bigger mistakes.",
+    "You get faster, more accurate results by correcting early.",
+    "Interrupt and rewind to keep your session on track."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What You Get",
+    "items": [
+     {
+      "t": "Stop unhelpful answers quickly",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Edit mistakes before they grow",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Guide Claude with less waiting",
+      "beat": 2,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Correct fast",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Interrupt and rewind Claude Code",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

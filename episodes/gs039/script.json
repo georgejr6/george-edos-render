@@ -1,0 +1,126 @@
+{
+ "id": "gs039",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Add Files In Claude Code",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude wastes time searching for the right file.",
+    "Pointing at files directly saves time."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Add Files",
+    "line2": "With @ In Code",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "slow searches",
+     "beat": 0,
+     "tone": "red"
+    },
+    {
+     "text": "skip the search",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "wastes time"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "In Claude Code, type @ followed by the file path.",
+    "For example, type @src/utils/helpers.js to specify a file.",
+    "This tells Claude exactly which file to read before answering."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "@src/utils/helpers.js",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Claude reads the file you point to before it answers.",
+    "Using @ with the file path means Claude doesn’t have to search for it.",
+    "This method is direct and saves time."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "@src/utils/helpers.js",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Pointing at the exact file saves time compared with letting Claude search.",
+    "You control which file Claude reads by adding @ plus the path."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Why Use @filename",
+    "items": [
+     {
+      "t": "Faster than searching",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Points Claude at your file",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Add files to context with @ in Claude Code",
+ "angle": "how-to",
+ "writer": "gpt-4.1",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
