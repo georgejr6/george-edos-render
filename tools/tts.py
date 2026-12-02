@@ -37,21 +37,36 @@ def duration(path):
 
 
 def edge_synth(text, path, voice=None):
-    """Free fallback (owner rule: never stop): Microsoft neural voice via edge-tts. 12-02: OpenAI out of credits + ElevenLabs pool under its floor."""
+    """Free fallback (owner rule: never stop): Microsoft neural voice via edge-tts. 12-02: OpenAI out of credits + ElevenLabs pool under its floor.
+    The service drops connections when hit fast from one IP -> retry with backoff, and pace every call."""
     import asyncio, edge_tts
     tmp = path + ".tmp"
-    asyncio.run(edge_tts.Communicate(text, voice or os.environ.get("GE_EDGE_VOICE", "en-US-AndrewMultilingualNeural"), rate="+6%").save(tmp))
-    if os.path.getsize(tmp) < 1024:
-        raise RuntimeError(f"edge-tts returned too little audio for: {text[:60]}")
-    os.replace(tmp, path)
+    last = None
+    for attempt in range(5):
+        try:
+            time.sleep(1.5)
+            asyncio.run(edge_tts.Communicate(text, voice or os.environ.get("GE_EDGE_VOICE", "en-US-AndrewMultilingualNeural"), rate="+6%").save(tmp))
+            if os.path.getsize(tmp) >= 1024:
+                os.replace(tmp, path)
+                return
+            last = RuntimeError("too little audio")
+        except Exception as e:  # noqa: BLE001
+            last = e
+        time.sleep((4, 10, 20, 40, 60)[attempt])
+    raise RuntimeError(f"edge-tts failed for: {text[:60]} ({last})")
+
+
+_OPENAI_DEAD = [False]
 
 
 def synth(key, v, text, path):
-    try:
-        return _openai_synth(key, v, text, path)
-    except Exception as e:  # noqa: BLE001  quota / auth / outage -> free voice, never skip the Short
-        print(f"openai tts failed ({str(e)[:80]}), using edge-tts", flush=True)
-        return edge_synth(text, path)
+    if not _OPENAI_DEAD[0]:
+        try:
+            return _openai_synth(key, v, text, path)
+        except Exception as e:  # noqa: BLE001  quota / auth / outage -> free voice for the rest of the run, never skip the Short
+            _OPENAI_DEAD[0] = True
+            print(f"openai tts failed ({str(e)[:80]}), using edge-tts from now on", flush=True)
+    return edge_synth(text, path)
 
 
 def _openai_synth(key, v, text, path):
@@ -66,7 +81,7 @@ def _openai_synth(key, v, text, path):
                 data = r.read()
             break
         except urllib.error.HTTPError as e:
-            if e.code != 429 and e.code < 500 or attempt == 3:
+            if e.code != 429 and e.code < 500 or attempt == 3 or (e.code == 429 and b"quota" in (e.read() or b"")):
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError):
             if attempt == 3:
