@@ -1,0 +1,504 @@
+{
+ "id": "gs058",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Your Amazon Ergo API calls might miss the real text.",
+     "file": "gs058/vo/a_b1_86843ac81f_p105.mp3",
+     "dur": 3.349,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "Amazon",
+       "t": 0.06,
+       "e": 0.3
+      },
+      {
+       "w": "Ergo",
+       "t": 0.3,
+       "e": 0.7
+      },
+      {
+       "w": "API",
+       "t": 0.7,
+       "e": 1.06
+      },
+      {
+       "w": "calls",
+       "t": 1.06,
+       "e": 1.54
+      },
+      {
+       "w": "might",
+       "t": 1.54,
+       "e": 1.92
+      },
+      {
+       "w": "miss",
+       "t": 1.92,
+       "e": 2.18
+      },
+      {
+       "w": "the",
+       "t": 2.18,
+       "e": 2.36
+      },
+      {
+       "w": "real",
+       "t": 2.36,
+       "e": 2.5
+      },
+      {
+       "w": "text.",
+       "t": 2.5,
+       "e": 2.84
+      }
+     ]
+    },
+    {
+     "text": "Ergo's reply can start with a reasoning block.",
+     "file": "gs058/vo/a_b2_bac28946c2_p105.mp3",
+     "dur": 2.486,
+     "words": [
+      {
+       "w": "Urgo's",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "reply",
+       "t": 0.26,
+       "e": 0.5
+      },
+      {
+       "w": "can",
+       "t": 0.5,
+       "e": 0.78
+      },
+      {
+       "w": "start",
+       "t": 0.78,
+       "e": 1.08
+      },
+      {
+       "w": "with",
+       "t": 1.08,
+       "e": 1.3
+      },
+      {
+       "w": "a",
+       "t": 1.3,
+       "e": 1.38
+      },
+      {
+       "w": "reasoning",
+       "t": 1.38,
+       "e": 1.66
+      },
+      {
+       "w": "block.",
+       "t": 1.66,
+       "e": 1.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Call Bedrock runtime using the boto3 converse method.",
+     "file": "gs058/vo/b_b1_c768ee6f72_p105.mp3",
+     "dur": 3.915,
+     "words": [
+      {
+       "w": "Call",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.12,
+       "e": 0.54
+      },
+      {
+       "w": "Runtime",
+       "t": 0.54,
+       "e": 0.96
+      },
+      {
+       "w": "using",
+       "t": 0.96,
+       "e": 1.68
+      },
+      {
+       "w": "the",
+       "t": 1.68,
+       "e": 1.82
+      },
+      {
+       "w": "Bodo",
+       "t": 1.82,
+       "e": 2.08
+      },
+      {
+       "w": "3",
+       "t": 2.08,
+       "e": 2.64
+      },
+      {
+       "w": "-Converse",
+       "t": 2.64,
+       "e": 3.18
+      },
+      {
+       "w": "method.",
+       "t": 3.18,
+       "e": 3.5
+      }
+     ]
+    },
+    {
+     "text": "Set model ID to global dot amazon dot ergo-1 dot 0.",
+     "file": "gs058/vo/b_b2_ba1bef80dc_p105.mp3",
+     "dur": 4.366,
+     "words": [
+      {
+       "w": "Set",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "Model",
+       "t": 0.16,
+       "e": 0.36
+      },
+      {
+       "w": "ID",
+       "t": 0.36,
+       "e": 0.74
+      },
+      {
+       "w": "to",
+       "t": 0.74,
+       "e": 1.08
+      },
+      {
+       "w": "Global",
+       "t": 1.08,
+       "e": 1.36
+      },
+      {
+       "w": ".Amazon",
+       "t": 1.36,
+       "e": 1.98
+      },
+      {
+       "w": ".erg0",
+       "t": 1.98,
+       "e": 2.92
+      },
+      {
+       "w": "1",
+       "t": 2.92,
+       "e": 3.38
+      },
+      {
+       "w": ".0",
+       "t": 3.38,
+       "e": 3.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Do not assume the first block is text.",
+     "file": "gs058/vo/c_b1_bd7feb14f1_p105.mp3",
+     "dur": 1.991,
+     "words": [
+      {
+       "w": "Do",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "not",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "assume",
+       "t": 0.14,
+       "e": 0.36
+      },
+      {
+       "w": "the",
+       "t": 0.36,
+       "e": 0.5
+      },
+      {
+       "w": "first",
+       "t": 0.5,
+       "e": 0.72
+      },
+      {
+       "w": "block",
+       "t": 0.72,
+       "e": 0.96
+      },
+      {
+       "w": "is",
+       "t": 0.96,
+       "e": 1.16
+      },
+      {
+       "w": "text.",
+       "t": 1.16,
+       "e": 1.46
+      }
+     ]
+    },
+    {
+     "text": "Instead, read the text block directly from the response.",
+     "file": "gs058/vo/c_b2_17a3b8655e_p105.mp3",
+     "dur": 3.423,
+     "words": [
+      {
+       "w": "Instead,",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "read",
+       "t": 0.68,
+       "e": 0.9
+      },
+      {
+       "w": "the",
+       "t": 0.9,
+       "e": 1.02
+      },
+      {
+       "w": "text",
+       "t": 1.02,
+       "e": 1.22
+      },
+      {
+       "w": "block",
+       "t": 1.22,
+       "e": 1.52
+      },
+      {
+       "w": "directly",
+       "t": 1.52,
+       "e": 2.08
+      },
+      {
+       "w": "from",
+       "t": 2.08,
+       "e": 2.38
+      },
+      {
+       "w": "the",
+       "t": 2.38,
+       "e": 2.48
+      },
+      {
+       "w": "response.",
+       "t": 2.48,
+       "e": 2.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Filter for the text block in the response.",
+     "file": "gs058/vo/d_b1_42cb1004f0_p105.mp3",
+     "dur": 2.066,
+     "words": [
+      {
+       "w": "Filter",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "for",
+       "t": 0.16,
+       "e": 0.3
+      },
+      {
+       "w": "the",
+       "t": 0.3,
+       "e": 0.38
+      },
+      {
+       "w": "text",
+       "t": 0.38,
+       "e": 0.54
+      },
+      {
+       "w": "block",
+       "t": 0.54,
+       "e": 0.84
+      },
+      {
+       "w": "in",
+       "t": 0.84,
+       "e": 1.1
+      },
+      {
+       "w": "the",
+       "t": 1.1,
+       "e": 1.16
+      },
+      {
+       "w": "response.",
+       "t": 1.16,
+       "e": 1.42
+      }
+     ]
+    },
+    {
+     "text": "You get the clean text answer past any initial reasoning block.",
+     "file": "gs058/vo/d_b2_f0c78d6a65_p105.mp3",
+     "dur": 3.599,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "the",
+       "t": 0.14,
+       "e": 0.24
+      },
+      {
+       "w": "claim",
+       "t": 0.24,
+       "e": 0.44
+      },
+      {
+       "w": "text",
+       "t": 0.44,
+       "e": 0.7
+      },
+      {
+       "w": "and",
+       "t": 0.7,
+       "e": 1.02
+      },
+      {
+       "w": "it's",
+       "t": 1.02,
+       "e": 1.16
+      },
+      {
+       "w": "surpassed",
+       "t": 1.16,
+       "e": 1.5
+      },
+      {
+       "w": "any",
+       "t": 1.5,
+       "e": 1.94
+      },
+      {
+       "w": "initial",
+       "t": 1.94,
+       "e": 2.4
+      },
+      {
+       "w": "reasoning",
+       "t": 2.4,
+       "e": 2.8
+      },
+      {
+       "w": "block.",
+       "t": 2.8,
+       "e": 3.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs058/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.92
+      },
+      {
+       "w": "Ergo",
+       "t": 0.92,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.76
+      },
+      {
+       "w": "every",
+       "t": 1.76,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

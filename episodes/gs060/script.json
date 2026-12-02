@@ -1,0 +1,152 @@
+{
+ "id": "gs060",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo in Coding Tools",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon Ergo works directly with Claude Code, Codex, and Kiro.",
+    "It is a one point one trillion parameter open weight model."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO",
+    "line1": "Run Ergo In",
+    "line2": "Your Coding Tools",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "1.1T open weights",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "To run Ergo locally, serve the open weights through v L L M or S G Lang.",
+    "Downloadable weights are huge, starting at six hundred twenty-six gigabytes in M X F P four."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Serving Options",
+    "items": [
+     {
+      "t": "vLLM serving engine",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "SGLang serving engine",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "626 GB in MXFP4",
+      "beat": 1
+     },
+     {
+      "t": "1.17 TB in MXFP8",
+      "beat": 1
+     }
+    ]
+   },
+   "red": [
+    "six",
+    "hundred",
+    "twenty-six",
+    "gigabytes"
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Skip local hosting entirely by using Ergo on Amazon Bedrock or in Kiro.",
+    "Bedrock costs one dollar per million input tokens and three cents per million cached tokens."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Review this implementation using Amazon Ergo",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Run tests and verify the output",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "$1 / M input tokens",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Amazon advises test-and-verify loops instead of trusting a single generation pass.",
+    "You get a one million token context window and up to one hundred twenty-eight thousand output tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Specs",
+    "items": [
+     {
+      "t": "1M token context",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "128,000 output tokens",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Text-only: no mockups",
+      "beat": 0,
+      "x": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Use Amazon Ergo in Claude Code, Codex or Kiro",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

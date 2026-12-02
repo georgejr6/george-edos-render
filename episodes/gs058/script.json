@@ -1,0 +1,141 @@
+{
+ "id": "gs058",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Parse Amazon Ergo Model Responses",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Amazon Ergo API calls might miss the real text.",
+    "Ergo's reply can start with a reasoning block."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO TIP",
+    "line1": "READ ERGO",
+    "line2": "REPLY BLOCKS",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Reasoning blocks",
+     "beat": 1,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Call Bedrock runtime using the boto3 converse method.",
+    "Set model ID to global dot amazon dot ergo-1 dot 0."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "response = client.converse(",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "    modelId='global.amazon.ergo-1.0',",
+      "beat": 1
+     },
+     {
+      "k": "cmd",
+      "t": "    messages=messages)",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Do not assume the first block is text.",
+    "Instead, read the text block directly from the response."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Handling Blocks",
+    "items": [
+     {
+      "t": "Assume first block is text",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "Read text block directly",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Filter for the text block in the response.",
+    "You get the clean text answer past any initial reasoning block."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "for block in response_blocks:",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "    if is_text_block(block):",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "        answer = get_text(block)",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Read Amazon Ergo's answer past the reasoning block",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

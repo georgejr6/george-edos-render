@@ -1,5 +1,5 @@
 {
- "next": 57,
+ "next": 62,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -38,7 +38,12 @@
   "Add files to context with @ in Claude Code|how-to",
   "What Amazon Ergo is and why it matters|how-to",
   "Run Amazon Ergo on Bedrock in minutes|how-to",
-  "Download Amazon Ergo from Hugging Face|how-to"
+  "Download Amazon Ergo from Hugging Face|how-to",
+  "Call Amazon Ergo with the right model ID|how-to",
+  "Read Amazon Ergo's answer past the reasoning block|how-to",
+  "What Amazon Ergo costs on Bedrock|how-to",
+  "Use Amazon Ergo in Claude Code, Codex or Kiro|how-to",
+  "Amazon Ergo vs Kimi K3.1 Pro on coding|how-to"
  ],
  "rot": 1,
  "fails": {

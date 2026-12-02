@@ -1,0 +1,132 @@
+{
+ "id": "gs059",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Calculate Amazon Ergo Bedrock Costs",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Bedrock bills Amazon Ergo across three distinct token rates.",
+    "Knowing the exact tiers prevents unexpected cross-Region charges."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "Amazon Ergo",
+    "line2": "Pricing Breakdown",
+    "sub": ""
+   },
+   "red": [
+    "unexpected"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Standard input costs one dollar per million tokens.",
+    "Cached input drops sharply to three cents per million tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Input Rates",
+    "items": [
+     {
+      "t": "Standard: $1 / 1M tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Cached: $0.03 / 1M tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Output tokens cost three dollars per million.",
+    "Ergo can output up to one hundred twenty-eight thousand tokens per call."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Output Limits & Cost",
+    "items": [
+     {
+      "t": "Output: $3 / 1M tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Max output: 128k tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Call Ergo with boto3 using a cross-Region inference profile.",
+    "Set modelId to global dot amazon dot ergo-1 dot 0 to avoid model errors."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "response = client.converse(",
+      "beat": 1
+     },
+     {
+      "k": "cmd",
+      "t": "    modelId='global.amazon.ergo-1.0',",
+      "beat": 1
+     },
+     {
+      "k": "cmd",
+      "t": "    messages=messages)",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo costs on Bedrock",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

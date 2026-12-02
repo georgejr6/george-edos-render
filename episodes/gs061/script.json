@@ -1,0 +1,152 @@
+{
+ "id": "gs061",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Choose Between Ergo and Kimi",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Open-source models now handle complex software tasks.",
+    "Choosing between Amazon Ergo and Kimi K3.1 Pro comes down to speed, cost, and benchmark performance."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Kimi K3.1 Pro: 77.9 on DeepSWE, 21.7 min per task",
+     "beat": 1,
+     "label": "KIMI K3.1 PRO"
+    },
+    "good": {
+     "t": "Amazon Ergo: 74.2 on DeepSWE, 14.3 min per task",
+     "beat": 1,
+     "label": "AMAZON ERGO"
+    }
+   },
+   "pills": [
+    {
+     "text": "Open-weight coding",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Check pure benchmark accuracy first.",
+    "Kimi K3.1 Pro leads on DeepSWE with 77.9 over Ergo's 74.2.",
+    "Ergo takes first place on FrontierSWE v2 at 31.5."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Coding Benchmarks",
+    "items": [
+     {
+      "t": "DeepSWE: Kimi leads 77.9",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Ergo DeepSWE: 74.2",
+      "beat": 1
+     },
+     {
+      "t": "FrontierSWE v2: Ergo 31.5",
+      "beat": 2,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Benchmark scores",
+     "beat": 0
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Next, compare runtime efficiency for developer tasks.",
+    "Ergo finishes software engineering tasks in 14.3 minutes.",
+    "Kimi takes 21.7 minutes."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Average Task Runtime",
+    "items": [
+     {
+      "t": "Amazon Ergo: 14.3 mins",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Kimi K3.1 Pro: 21.7 mins",
+      "beat": 2,
+      "x": true
+     }
+    ]
+   },
+   "red": [
+    "21.7 minutes"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Finally, weigh the cost per completed task.",
+    "Ergo averages one dollar and forty-one cents per task, beating Kimi's one dollar and fifty-eight cents.",
+    "Run Ergo for cheaper, faster agent pipelines."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Kimi K3.1 Pro: $1.58 per task",
+     "beat": 1,
+     "label": "KIMI K3.1 PRO"
+    },
+    "good": {
+     "t": "Amazon Ergo: $1.41 per task",
+     "beat": 1,
+     "label": "AMAZON ERGO"
+    }
+   },
+   "pills": [
+    {
+     "text": "Cost per task",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Amazon Ergo vs Kimi K3.1 Pro on coding",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

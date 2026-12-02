@@ -1,0 +1,624 @@
+{
+ "id": "gs060",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Amazon Ergo works directly with Claude Code, Codex, and Kiro.",
+     "file": "gs060/vo/a_b1_7d35160fac_p105.mp3",
+     "dur": 3.975,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "Ergo",
+       "t": 0.24,
+       "e": 0.56
+      },
+      {
+       "w": "works",
+       "t": 0.56,
+       "e": 0.8
+      },
+      {
+       "w": "directly",
+       "t": 0.8,
+       "e": 1.14
+      },
+      {
+       "w": "with",
+       "t": 1.14,
+       "e": 1.46
+      },
+      {
+       "w": "Cloudcode,",
+       "t": 1.46,
+       "e": 1.98
+      },
+      {
+       "w": "Codex,",
+       "t": 2.32,
+       "e": 2.68
+      },
+      {
+       "w": "and",
+       "t": 3.08,
+       "e": 3.2
+      },
+      {
+       "w": "Kiro.",
+       "t": 3.2,
+       "e": 3.48
+      }
+     ]
+    },
+    {
+     "text": "It is a one point one trillion parameter open weight model.",
+     "file": "gs060/vo/a_b2_100608bd88_p105.mp3",
+     "dur": 3.253,
+     "words": [
+      {
+       "w": "It",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "is",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "a",
+       "t": 0.1,
+       "e": 0.16
+      },
+      {
+       "w": "1",
+       "t": 0.16,
+       "e": 0.38
+      },
+      {
+       "w": ".1",
+       "t": 0.38,
+       "e": 1.1
+      },
+      {
+       "w": "trillion",
+       "t": 1.1,
+       "e": 1.48
+      },
+      {
+       "w": "parameter",
+       "t": 1.48,
+       "e": 1.92
+      },
+      {
+       "w": "open",
+       "t": 1.92,
+       "e": 2.28
+      },
+      {
+       "w": "weight",
+       "t": 2.28,
+       "e": 2.56
+      },
+      {
+       "w": "model.",
+       "t": 2.56,
+       "e": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "To run Ergo locally, serve the open weights through v L L M or S G Lang.",
+     "file": "gs060/vo/b_b1_bc2af42f8b_p105.mp3",
+     "dur": 5.784,
+     "words": [
+      {
+       "w": "To",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "run",
+       "t": 0.06,
+       "e": 0.22
+      },
+      {
+       "w": "Ergo",
+       "t": 0.22,
+       "e": 0.56
+      },
+      {
+       "w": "locally,",
+       "t": 0.56,
+       "e": 1.0
+      },
+      {
+       "w": "sir",
+       "t": 1.24,
+       "e": 1.5
+      },
+      {
+       "w": "the",
+       "t": 1.5,
+       "e": 1.62
+      },
+      {
+       "w": "open",
+       "t": 1.62,
+       "e": 1.86
+      },
+      {
+       "w": "weights",
+       "t": 1.86,
+       "e": 2.12
+      },
+      {
+       "w": "through",
+       "t": 2.12,
+       "e": 2.64
+      },
+      {
+       "w": "VLLM",
+       "t": 2.64,
+       "e": 4.2
+      },
+      {
+       "w": "or",
+       "t": 4.2,
+       "e": 4.52
+      },
+      {
+       "w": "SGLAN.",
+       "t": 4.52,
+       "e": 5.36
+      }
+     ]
+    },
+    {
+     "text": "Downloadable weights are huge, starting at six hundred twenty-six gigabytes in M X F P four.",
+     "file": "gs060/vo/b_b2_4de1815c2d_p105.mp3",
+     "dur": 6.865,
+     "words": [
+      {
+       "w": "downloadable",
+       "t": 0.0,
+       "e": 0.32
+      },
+      {
+       "w": "weights",
+       "t": 0.32,
+       "e": 0.74
+      },
+      {
+       "w": "are",
+       "t": 0.74,
+       "e": 1.24
+      },
+      {
+       "w": "huge",
+       "t": 1.24,
+       "e": 1.72
+      },
+      {
+       "w": "starting",
+       "t": 1.72,
+       "e": 2.52
+      },
+      {
+       "w": "at",
+       "t": 2.52,
+       "e": 2.68
+      },
+      {
+       "w": "626",
+       "t": 2.68,
+       "e": 3.4
+      },
+      {
+       "w": "gigabytes",
+       "t": 3.4,
+       "e": 4.1
+      },
+      {
+       "w": "in",
+       "t": 4.1,
+       "e": 4.56
+      },
+      {
+       "w": "MXFP4.",
+       "t": 4.56,
+       "e": 6.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Skip local hosting entirely by using Ergo on Amazon Bedrock or in Kiro.",
+     "file": "gs060/vo/c_b1_3dd11aa875_p105.mp3",
+     "dur": 4.454,
+     "words": [
+      {
+       "w": "Skip",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "local",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "hosting",
+       "t": 0.4,
+       "e": 0.78
+      },
+      {
+       "w": "entirely",
+       "t": 0.78,
+       "e": 1.32
+      },
+      {
+       "w": "by",
+       "t": 1.32,
+       "e": 1.72
+      },
+      {
+       "w": "using",
+       "t": 1.72,
+       "e": 1.94
+      },
+      {
+       "w": "Ergo",
+       "t": 1.94,
+       "e": 2.28
+      },
+      {
+       "w": "on",
+       "t": 2.28,
+       "e": 2.46
+      },
+      {
+       "w": "Amazon",
+       "t": 2.46,
+       "e": 2.72
+      },
+      {
+       "w": "Bedrock",
+       "t": 2.72,
+       "e": 3.28
+      },
+      {
+       "w": "or",
+       "t": 3.28,
+       "e": 3.6
+      },
+      {
+       "w": "in",
+       "t": 3.6,
+       "e": 3.7
+      },
+      {
+       "w": "Kiro.",
+       "t": 3.7,
+       "e": 3.96
+      }
+     ]
+    },
+    {
+     "text": "Bedrock costs one dollar per million input tokens and three cents per million cached tokens.",
+     "file": "gs060/vo/c_b2_d522ee0902_p105.mp3",
+     "dur": 5.897,
+     "words": [
+      {
+       "w": "Bedrock",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "costs",
+       "t": 0.3,
+       "e": 0.54
+      },
+      {
+       "w": "$1",
+       "t": 0.54,
+       "e": 0.98
+      },
+      {
+       "w": "million",
+       "t": 0.98,
+       "e": 1.24
+      },
+      {
+       "w": "per",
+       "t": 1.24,
+       "e": 1.4
+      },
+      {
+       "w": "million",
+       "t": 1.4,
+       "e": 1.82
+      },
+      {
+       "w": "input",
+       "t": 1.82,
+       "e": 2.22
+      },
+      {
+       "w": "tokens",
+       "t": 2.22,
+       "e": 2.6
+      },
+      {
+       "w": "and",
+       "t": 2.6,
+       "e": 3.18
+      },
+      {
+       "w": "$0",
+       "t": 3.18,
+       "e": 3.48
+      },
+      {
+       "w": ".03",
+       "t": 3.48,
+       "e": 3.62
+      },
+      {
+       "w": "per",
+       "t": 3.62,
+       "e": 4.24
+      },
+      {
+       "w": "million",
+       "t": 4.24,
+       "e": 4.72
+      },
+      {
+       "w": "cash",
+       "t": 4.72,
+       "e": 5.0
+      },
+      {
+       "w": "tokens.",
+       "t": 5.0,
+       "e": 5.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Amazon advises test-and-verify loops instead of trusting a single generation pass.",
+     "file": "gs060/vo/d_b1_a1506b0573_p105.mp3",
+     "dur": 5.459,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.36
+      },
+      {
+       "w": "advises",
+       "t": 0.36,
+       "e": 0.68
+      },
+      {
+       "w": "test",
+       "t": 0.68,
+       "e": 1.2
+      },
+      {
+       "w": "and",
+       "t": 1.2,
+       "e": 1.4
+      },
+      {
+       "w": "verify",
+       "t": 1.4,
+       "e": 1.62
+      },
+      {
+       "w": "loops",
+       "t": 1.62,
+       "e": 2.14
+      },
+      {
+       "w": "instead",
+       "t": 2.14,
+       "e": 2.74
+      },
+      {
+       "w": "of",
+       "t": 2.74,
+       "e": 3.02
+      },
+      {
+       "w": "trusting",
+       "t": 3.02,
+       "e": 3.46
+      },
+      {
+       "w": "a",
+       "t": 3.46,
+       "e": 3.74
+      },
+      {
+       "w": "single",
+       "t": 3.74,
+       "e": 4.02
+      },
+      {
+       "w": "generation",
+       "t": 4.02,
+       "e": 4.36
+      },
+      {
+       "w": "pass.",
+       "t": 4.36,
+       "e": 4.84
+      }
+     ]
+    },
+    {
+     "text": "You get a one million token context window and up to one hundred twenty-eight thousand output tokens.",
+     "file": "gs060/vo/d_b2_9006fd1be3_p105.mp3",
+     "dur": 5.139,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "get",
+       "t": 0.04,
+       "e": 0.14
+      },
+      {
+       "w": "a",
+       "t": 0.14,
+       "e": 0.22
+      },
+      {
+       "w": "1",
+       "t": 0.22,
+       "e": 0.52
+      },
+      {
+       "w": "million",
+       "t": 0.52,
+       "e": 0.86
+      },
+      {
+       "w": "token",
+       "t": 0.86,
+       "e": 1.26
+      },
+      {
+       "w": "context",
+       "t": 1.26,
+       "e": 1.7
+      },
+      {
+       "w": "window",
+       "t": 1.7,
+       "e": 2.12
+      },
+      {
+       "w": "and",
+       "t": 2.12,
+       "e": 2.56
+      },
+      {
+       "w": "up",
+       "t": 2.56,
+       "e": 2.7
+      },
+      {
+       "w": "to",
+       "t": 2.7,
+       "e": 2.86
+      },
+      {
+       "w": "128",
+       "t": 2.86,
+       "e": 3.14
+      },
+      {
+       "w": ",000",
+       "t": 3.14,
+       "e": 3.98
+      },
+      {
+       "w": "output",
+       "t": 3.98,
+       "e": 4.18
+      },
+      {
+       "w": "tokens.",
+       "t": 4.18,
+       "e": 4.56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs060/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
