@@ -15,6 +15,12 @@ on:
       publish:
         description: "schedule on YouTube (false = render only, for review)"
         default: "true"
+      tools:
+        description: "comma tool rotation override, e.g. ergo,ergo,ergo (blank = default)"
+        default: ""
+      asap:
+        description: "1 = use today's remaining slots (breaking news)"
+        default: "0"
 
 permissions:
   contents: write
@@ -46,6 +52,10 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVEN_PAID_KEY: ${{ secrets.ELEVEN_PAID_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GE_ALL_ELEVEN: ${{ vars.GE_ALL_ELEVEN || '1' }}
+          GE_TOOLS: ${{ inputs.tools || vars.GE_TOOLS || '' }}
+          GE_ASAP: ${{ inputs.asap || '0' }}
           GH_TOKEN: ${{ github.token }}
           N: ${{ inputs.n || '5' }}
         run: |

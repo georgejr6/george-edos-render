@@ -25,7 +25,7 @@ export type TScene = {
   step?: { n: number; title: string }; pills?: Pill[];
   card: any;
 };
-export type TScript = { id: string; format: string; kind: "long" | "short"; title: string; tool?: "claude" | "chatgpt" | "grok"; music?: string; musicVol?: number; url?: string; scenes: TScene[] };
+export type TScript = { id: string; format: string; kind: "long" | "short"; title: string; tool?: "claude" | "chatgpt" | "grok" | "ergo"; music?: string; musicVol?: number; url?: string; scenes: TScene[] };
 
 type Word = { w: string; t: number; e: number };
 type Beat = { start: number; len: number; file: string; text: string; words: Word[] };
@@ -150,6 +150,7 @@ const TOOLS: Record<string, { accent: string; word?: string }> = {
   claude: { accent: "#D97757" },
   chatgpt: { accent: "#3ecfb0", word: "ChatGPT" },
   grok: { accent: "#b39dff", word: "Grok" },
+  ergo: { accent: "#FF9900", word: "Amazon Ergo" },
 };
 let TOOL = "claude";
 const rgba = (hex: string, a: number) => `rgba(${parseInt(hex.slice(1, 3), 16)},${parseInt(hex.slice(3, 5), 16)},${parseInt(hex.slice(5, 7), 16)},${a})`;

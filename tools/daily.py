@@ -19,17 +19,19 @@ ELEVEN_FLOOR = 18000          # leave the rest of the shared ElevenLabs pool to 
 NARRATOR_SLOTS = (1, 3)       # 11 AM and 5 PM ET get the owner's narrator voice
 SLOTS_UTC = ("13:00", "16:00", "19:00", "22:00", "01:00")   # 8 AM, 11 AM, 2 PM, 5 PM, 8 PM ET (01:00 = next day)
 ANGLES = ("how-to", "mistake", "tips")
-ROTATION = ("claude", "chatgpt", "grok", "claude", "chatgpt")
+ROTATION = tuple(x for x in os.environ.get("GE_TOOLS", "").split(",") if x) or ("claude", "chatgpt", "grok", "claude", "chatgpt")   # GE_TOOLS overrides (e.g. owner 12-02: Amazon Ergo week)
 MUSIC = ("music/investigation_air.mp3", "music/investigation_beginning.mp3", "music/resolution_dreams.mp3")
 CREDIT = {"music/investigation_air.mp3": "Ossuary 6 - Air", "music/investigation_beginning.mp3": "Ossuary 1 - A Beginning",
           "music/resolution_dreams.mp3": "Dreams Become Real"}
 NAME = {"claude": "Claude", "chatgpt": "ChatGPT", "grok": "Grok"}
-TITLE_WORDS = {"claude": ("Claude",), "chatgpt": ("ChatGPT", "Codex"), "grok": ("Grok",)}
+TITLE_WORDS = {"claude": ("Claude",), "chatgpt": ("ChatGPT", "Codex"), "grok": ("Grok",), "ergo": ("Ergo", "Amazon")}
 OAI_VOICE = {"provider": "openai", "model": "gpt-4o-mini-tts", "voice": "cedar", "pace": 1.05,
              "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."}
 GROQ = ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY")
 OAI = ("https://api.openai.com/v1/chat/completions", "OPENAI_API_KEY")
-MODELS = [(OAI, "gpt-4.1"), (GROQ, "openai/gpt-oss-120b"), (OAI, "gpt-4.1-mini")]   # writer: gpt-4.1 follows the fact rules best (~2 cents a Short)
+GEM = ("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "GEMINI_API_KEY")   # owner rule: auto fail-over, never stop (12-02: OpenAI out of credits + Groq 429 -> nothing made)
+GEM_MODEL = os.environ.get("GE_GEMINI_MODEL", "gemini-3.8-flash")
+MODELS = [(OAI, "gpt-4.1"), (GROQ, "openai/gpt-oss-120b"), (GEM, GEM_MODEL), (OAI, "gpt-4.1-mini")]   # writer: gpt-4.1 follows the fact rules best (~2 cents a Short)
 
 
 def load_state():
@@ -101,6 +103,8 @@ def chat(messages, models=None):
         if not key:
             continue
         body = {"model": model, "messages": messages, "temperature": 0.7, "response_format": {"type": "json_object"}, "max_tokens": 3000}
+        if url == GEM[0]:
+            body["reasoning_effort"] = "none"          # gemini thinking eats max_tokens otherwise
         req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "ge-daily/1.0"})
         for attempt in range(2):
             try:
@@ -176,7 +180,7 @@ def validate(d, item):
     return err
 
 
-CHECKER = [(("https://api.openai.com/v1/chat/completions", "OPENAI_API_KEY"), "gpt-4.1"), (GROQ, "openai/gpt-oss-120b")]
+CHECKER = [(("https://api.openai.com/v1/chat/completions", "OPENAI_API_KEY"), "gpt-4.1"), (GROQ, "openai/gpt-oss-120b"), (GEM, GEM_MODEL)]
 
 
 def factcheck(d, item):
@@ -310,6 +314,15 @@ def register():
 
 def slots(n):
     now = dt.datetime.now(dt.timezone.utc)
+    if os.environ.get("GE_ASAP") == "1":                      # today's remaining slots (>= 90 min out), for breaking-news runs
+        out = []
+        for hm in SLOTS_UTC:
+            h, m = map(int, hm.split(":"))
+            d = now.date() + dt.timedelta(days=1) if h < 6 else now.date()
+            t = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=dt.timezone.utc)
+            if t >= now + dt.timedelta(minutes=90):
+                out.append(t.strftime("%Y-%m-%dT%H:%M:%SZ"))
+        return out[:n]
     day = now.date() if now.hour < 11 else now.date() + dt.timedelta(days=1)
     out = []
     for i, hm in enumerate(SLOTS_UTC[:n]):
@@ -321,6 +334,8 @@ def slots(n):
 
 def prepare(n):
     n = max(1, min(n, len(SLOTS_UTC)))
+    if os.environ.get("GE_ASAP") == "1":
+        n = max(1, min(n, len(slots(n))))
     state = load_state()
     state.setdefault("fails", {})
     items = plan(n, state)
@@ -344,7 +359,7 @@ def prepare(n):
                     print("SPARE", ep, "replacing", item["topic"], "->", spare["topic"], "|", str(e)[:200], flush=True)
                     item = spare
                     taken.add(spare["topic"])
-            narr = i in NARRATOR_SLOTS and left - 1500 > ELEVEN_FLOOR
+            narr = (i in NARRATOR_SLOTS or os.environ.get("GE_ALL_ELEVEN") == "1") and left - 1500 > ELEVEN_FLOOR   # GE_ALL_ELEVEN: OpenAI TTS out of credits
             try:
                 voice(ep, narr)
             except RuntimeError:

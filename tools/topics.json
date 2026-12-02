@@ -514,5 +514,66 @@
    "Describe exactly what to change and what to keep.",
    "Ask for another version if the first is not right."
   ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "What Amazon Ergo is and why it matters",
+  "facts": [
+   "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
+   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
+   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
+   "Ergo is also available on Amazon Bedrock and SageMaker.",
+   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "Ergo has a one-million-token context window and up to 128,000 output tokens.",
+   "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
+   "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Run Amazon Ergo on Bedrock in minutes",
+  "facts": [
+   "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
+   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
+   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
+   "Ergo is also available on Amazon Bedrock and SageMaker.",
+   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "Ergo has a one-million-token context window and up to 128,000 output tokens.",
+   "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
+   "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock.",
+   "In the Bedrock console you pick a model from the model catalog and test it in the playground before calling it from code."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Download Amazon Ergo from Hugging Face",
+  "facts": [
+   "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
+   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
+   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
+   "Ergo is also available on Amazon Bedrock and SageMaker.",
+   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "Ergo has a one-million-token context window and up to 128,000 output tokens.",
+   "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
+   "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock.",
+   "Open-weight means you can download the model weights and run or fine-tune them on your own hardware or cloud.",
+   "A 1.1 trillion parameter model needs serious GPU memory to self-host; most people start on Bedrock."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Amazon Ergo vs Claude for coding",
+  "facts": [
+   "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
+   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
+   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
+   "Ergo is also available on Amazon Bedrock and SageMaker.",
+   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "Ergo has a one-million-token context window and up to 128,000 output tokens.",
+   "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
+   "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock.",
+   "Independent reviewers note Moonshot's Kimi K3.1 Pro beats Ergo on DeepSWE, Terminal-Bench 4.0 and ProgramBench.",
+   "Open-weight models like Ergo can run inside your own cloud account so your code never leaves it; Claude is used through Anthropic's API or partners."
+  ]
  }
 ]
