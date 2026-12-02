@@ -1,5 +1,5 @@
 {
- "next": 40,
+ "next": 45,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -39,6 +39,16 @@
  ],
  "rot": 1,
  "fails": {
-  "Subagents in Claude Code|how-to": 1
+  "Subagents in Claude Code|how-to": 1,
+  "The role, goal, format prompt|how-to": 1,
+  "Analyze a spreadsheet with ChatGPT|how-to": 1,
+  "Get a Grok API key|how-to": 1,
+  "Summarize a long X thread with Grok|how-to": 1,
+  "Claude web search for cited answers|how-to": 1,
+  "Extended thinking in Claude|how-to": 1,
+  "Make ChatGPT ask questions first|how-to": 1,
+  "ChatGPT search for current info|how-to": 1,
+  "Connect Google Drive to Claude|how-to": 1,
+  "Use XML tags in Claude prompts|how-to": 1
  }
 }
