@@ -36,7 +36,25 @@ def duration(path):
     return float(r.stdout.strip())
 
 
+def edge_synth(text, path, voice=None):
+    """Free fallback (owner rule: never stop): Microsoft neural voice via edge-tts. 12-02: OpenAI out of credits + ElevenLabs pool under its floor."""
+    import asyncio, edge_tts
+    tmp = path + ".tmp"
+    asyncio.run(edge_tts.Communicate(text, voice or os.environ.get("GE_EDGE_VOICE", "en-US-AndrewMultilingualNeural"), rate="+6%").save(tmp))
+    if os.path.getsize(tmp) < 1024:
+        raise RuntimeError(f"edge-tts returned too little audio for: {text[:60]}")
+    os.replace(tmp, path)
+
+
 def synth(key, v, text, path):
+    try:
+        return _openai_synth(key, v, text, path)
+    except Exception as e:  # noqa: BLE001  quota / auth / outage -> free voice, never skip the Short
+        print(f"openai tts failed ({str(e)[:80]}), using edge-tts", flush=True)
+        return edge_synth(text, path)
+
+
+def _openai_synth(key, v, text, path):
     body = json.dumps({"model": v["model"], "voice": v["voice"], "input": text,
                        "instructions": v["instructions"], "response_format": "mp3"}).encode()
     req = urllib.request.Request("https://api.openai.com/v1/audio/speech", data=body,
