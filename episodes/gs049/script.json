@@ -1,0 +1,142 @@
+{
+ "id": "gs049",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo on Bedrock",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon released its first open-weight model, Ergo.",
+    "It packs 1.1 trillion parameters, built specifically for agentic coding."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "Run Amazon Ergo",
+    "line2": "On Bedrock Today",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "1.1T MoE model",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "first",
+    "open-weight"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open the Bedrock console.",
+    "Select Ergo directly from the model catalog."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Bedrock Console",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Model Catalog",
+      "s": "",
+      "beat": 1
+     },
+     {
+      "t": "Select Ergo",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Test prompts inside the Bedrock playground before writing code.",
+    "Ergo gives you a one-million-token context window and up to 128,000 output tokens."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "ergo",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Refactor this entire codebase into modules",
+      "beat": 0
+     }
+    ],
+    "numbers": false
+   },
+   "pills": [
+    {
+     "text": "1M token context",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Call it in production on Bedrock for one dollar per million input tokens.",
+    "On Trainium3 chips, it outputs more than 400 tokens per second."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo on Bedrock",
+    "items": [
+     {
+      "t": "$1 / M input tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "$3 / M output tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": ">400 tokens / sec",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Run Amazon Ergo on Bedrock in minutes",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
