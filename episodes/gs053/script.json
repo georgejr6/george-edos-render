@@ -1,0 +1,192 @@
+{
+ "id": "gs053",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Download Amazon Ergo Weights Free",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon released Ergo as its first open-weight model.",
+    "You can download the full weights yourself instead of renting an API."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO",
+    "line1": "AMAZON ERGO",
+    "line2": "WEIGHTS FREE",
+    "sub": ""
+   },
+   "red": [
+    "open-weight",
+    "weights"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Ergo's weights are on Hugging Face under a free license.",
+    "Commercial use is fully allowed under this license."
+   ],
+   "card": {
+    "type": "list",
+    "title": "HUGGING FACE RELEASE",
+    "items": [
+     {
+      "t": "Open-weight model",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Free license",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Commercial use allowed",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Free commercial use",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Download the model weights from Hugging Face to your machine.",
+    "Ergo is a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token."
+   ],
+   "card": {
+    "type": "list",
+    "title": "ERGO ARCHITECTURE",
+    "items": [
+     {
+      "t": "Mixture-of-experts",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "1.1T total parameters",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "55B active per token",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "red": [
+    "1.1 trillion",
+    "55 billion"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Self-hosting a 1.1 trillion parameter model needs serious GPU memory.",
+    "Because of this requirement, most people start on Bedrock."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Hugging Face",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Own Hardware",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Bedrock",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Serious GPU memory needed",
+     "beat": 0,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Open-weight means you can run or fine-tune Ergo on your own hardware or cloud.",
+    "You get a one-million-token context window with up to 128,000 output tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "SELF-HOST PAYOFF",
+    "items": [
+     {
+      "t": "Run on own hardware",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Fine-tune on own cloud",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "1M context window",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "128K output tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "red": [
+    "fine-tune",
+    "one-million-token"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Download Amazon Ergo from Hugging Face",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

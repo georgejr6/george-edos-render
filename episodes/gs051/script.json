@@ -1,0 +1,146 @@
+{
+ "id": "gs051",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo for Coding",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Frontier open models usually cost too much to run yourself.",
+    "Amazon released Ergo with open weights under a free commercial license."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO",
+    "line1": "OPEN WEIGHT",
+    "line2": "CODING MODEL",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Free commercial use",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "cost",
+    "too",
+    "much"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Find Ergo weights directly on Hugging Face to run locally.",
+    "It packs 1.1 trillion parameters, activating 55 billion per token."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Model Architecture",
+    "items": [
+     {
+      "t": "Weights: Hugging Face",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Total: 1.1T parameters",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Active: 55B per token",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "For managed hosting, run Ergo through Amazon Bedrock or SageMaker.",
+    "Ergo handles a one-million-token context window and up to 128,000 output tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Specs",
+    "items": [
+     {
+      "t": "Bedrock & SageMaker",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "1M context window",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "128k output tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "On Bedrock with Trainium3 chips, Ergo reaches over 400 output tokens per second.",
+    "It costs one dollar per million input tokens and three dollars for output."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Bedrock Pricing",
+    "items": [
+     {
+      "t": "Trainium3: >400 tok/sec",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Input: $1 / M tokens",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Output: $3 / M tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo is and why it matters",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
