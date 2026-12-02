@@ -1,0 +1,629 @@
+{
+ "id": "gs054",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Amazon released Ergo as its first open-weight model for agentic coding.",
+     "file": "gs054/vo/a_b1_1286bd9102_p105.mp3",
+     "dur": 4.574,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "released",
+       "t": 0.26,
+       "e": 0.66
+      },
+      {
+       "w": "Ergo",
+       "t": 0.66,
+       "e": 1.18
+      },
+      {
+       "w": "as",
+       "t": 1.18,
+       "e": 1.52
+      },
+      {
+       "w": "its",
+       "t": 1.52,
+       "e": 1.66
+      },
+      {
+       "w": "first",
+       "t": 1.66,
+       "e": 1.94
+      },
+      {
+       "w": "open",
+       "t": 1.94,
+       "e": 2.28
+      },
+      {
+       "w": "weight",
+       "t": 2.28,
+       "e": 2.6
+      },
+      {
+       "w": "model",
+       "t": 2.6,
+       "e": 2.96
+      },
+      {
+       "w": "for",
+       "t": 2.96,
+       "e": 3.3
+      },
+      {
+       "w": "agent",
+       "t": 3.3,
+       "e": 3.64
+      },
+      {
+       "w": "decoding.",
+       "t": 3.64,
+       "e": 4.06
+      }
+     ]
+    },
+    {
+     "text": "It features one point one trillion total parameters under a free commercial license.",
+     "file": "gs054/vo/a_b2_6339c97526_p105.mp3",
+     "dur": 5.221,
+     "words": [
+      {
+       "w": "It",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "features",
+       "t": 0.04,
+       "e": 0.36
+      },
+      {
+       "w": "1",
+       "t": 0.36,
+       "e": 0.72
+      },
+      {
+       "w": ".1",
+       "t": 0.72,
+       "e": 1.54
+      },
+      {
+       "w": "trillion",
+       "t": 1.54,
+       "e": 2.08
+      },
+      {
+       "w": "total",
+       "t": 2.08,
+       "e": 2.48
+      },
+      {
+       "w": "parameters",
+       "t": 2.48,
+       "e": 2.9
+      },
+      {
+       "w": "under",
+       "t": 2.9,
+       "e": 3.38
+      },
+      {
+       "w": "a",
+       "t": 3.38,
+       "e": 3.54
+      },
+      {
+       "w": "free",
+       "t": 3.54,
+       "e": 3.82
+      },
+      {
+       "w": "commercial",
+       "t": 3.82,
+       "e": 4.2
+      },
+      {
+       "w": "license.",
+       "t": 4.2,
+       "e": 4.62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Ergo weights are on Hugging Face under a free license for commercial use.",
+     "file": "gs054/vo/b_b1_5c20d8c9ea_p105.mp3",
+     "dur": 4.355,
+     "words": [
+      {
+       "w": "Urgo",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "weights",
+       "t": 0.16,
+       "e": 0.4
+      },
+      {
+       "w": "are",
+       "t": 0.4,
+       "e": 0.9
+      },
+      {
+       "w": "on",
+       "t": 0.9,
+       "e": 1.04
+      },
+      {
+       "w": "hugging",
+       "t": 1.04,
+       "e": 1.32
+      },
+      {
+       "w": "face",
+       "t": 1.32,
+       "e": 1.68
+      },
+      {
+       "w": "under",
+       "t": 1.68,
+       "e": 2.14
+      },
+      {
+       "w": "a",
+       "t": 2.14,
+       "e": 2.3
+      },
+      {
+       "w": "free",
+       "t": 2.3,
+       "e": 2.54
+      },
+      {
+       "w": "license",
+       "t": 2.54,
+       "e": 2.94
+      },
+      {
+       "w": "for",
+       "t": 2.94,
+       "e": 3.24
+      },
+      {
+       "w": "commercial",
+       "t": 3.24,
+       "e": 3.46
+      },
+      {
+       "w": "use.",
+       "t": 3.46,
+       "e": 3.8
+      }
+     ]
+    },
+    {
+     "text": "The architecture activates fifty-five billion parameters per token.",
+     "file": "gs054/vo/b_b2_659a24194e_p105.mp3",
+     "dur": 4.132,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "architecture",
+       "t": 0.04,
+       "e": 0.42
+      },
+      {
+       "w": "activates",
+       "t": 0.42,
+       "e": 1.14
+      },
+      {
+       "w": "55",
+       "t": 1.14,
+       "e": 1.96
+      },
+      {
+       "w": "billion",
+       "t": 1.96,
+       "e": 2.54
+      },
+      {
+       "w": "parameters",
+       "t": 2.54,
+       "e": 3.0
+      },
+      {
+       "w": "per",
+       "t": 3.0,
+       "e": 3.42
+      },
+      {
+       "w": "token.",
+       "t": 3.42,
+       "e": 3.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Ergo is also available on Amazon Bedrock and SageMaker.",
+     "file": "gs054/vo/c_b1_0faac0f15f_p105.mp3",
+     "dur": 3.436,
+     "words": [
+      {
+       "w": "Ergo",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "is",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "also",
+       "t": 0.36,
+       "e": 0.54
+      },
+      {
+       "w": "available",
+       "t": 0.54,
+       "e": 0.94
+      },
+      {
+       "w": "on",
+       "t": 0.94,
+       "e": 1.24
+      },
+      {
+       "w": "Amazon",
+       "t": 1.24,
+       "e": 1.52
+      },
+      {
+       "w": "Bedrock",
+       "t": 1.52,
+       "e": 2.1
+      },
+      {
+       "w": "and",
+       "t": 2.1,
+       "e": 2.38
+      },
+      {
+       "w": "SageMaker.",
+       "t": 2.38,
+       "e": 2.92
+      }
+     ]
+    },
+    {
+     "text": "On Bedrock, Trainium three chips run Ergo at more than four hundred output tokens per second.",
+     "file": "gs054/vo/c_b2_4810e3cab6_p105.mp3",
+     "dur": 5.498,
+     "words": [
+      {
+       "w": "on",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "Bedrock.",
+       "t": 0.08,
+       "e": 0.52
+      },
+      {
+       "w": "Trainium",
+       "t": 0.8,
+       "e": 1.24
+      },
+      {
+       "w": "3",
+       "t": 1.24,
+       "e": 1.58
+      },
+      {
+       "w": "chips",
+       "t": 1.58,
+       "e": 1.88
+      },
+      {
+       "w": "run",
+       "t": 1.88,
+       "e": 2.32
+      },
+      {
+       "w": "ergo",
+       "t": 2.32,
+       "e": 2.74
+      },
+      {
+       "w": "at",
+       "t": 2.74,
+       "e": 3.0
+      },
+      {
+       "w": "more",
+       "t": 3.0,
+       "e": 3.22
+      },
+      {
+       "w": "than",
+       "t": 3.22,
+       "e": 3.42
+      },
+      {
+       "w": "400",
+       "t": 3.42,
+       "e": 3.76
+      },
+      {
+       "w": "output",
+       "t": 3.76,
+       "e": 4.12
+      },
+      {
+       "w": "tokens",
+       "t": 4.12,
+       "e": 4.6
+      },
+      {
+       "w": "per",
+       "t": 4.6,
+       "e": 4.8
+      },
+      {
+       "w": "second.",
+       "t": 4.8,
+       "e": 5.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Ergo provides a one-million-token context window and up to one hundred twenty-eight thousand output tokens.",
+     "file": "gs054/vo/d_b1_2e5b4c8ead_p105.mp3",
+     "dur": 6.25,
+     "words": [
+      {
+       "w": "Ergo",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "provides",
+       "t": 0.2,
+       "e": 0.54
+      },
+      {
+       "w": "a",
+       "t": 0.54,
+       "e": 0.98
+      },
+      {
+       "w": "1",
+       "t": 0.98,
+       "e": 1.36
+      },
+      {
+       "w": "million",
+       "t": 1.36,
+       "e": 1.56
+      },
+      {
+       "w": "token",
+       "t": 1.56,
+       "e": 1.92
+      },
+      {
+       "w": "context",
+       "t": 1.92,
+       "e": 2.4
+      },
+      {
+       "w": "window",
+       "t": 2.4,
+       "e": 2.82
+      },
+      {
+       "w": "and",
+       "t": 2.82,
+       "e": 3.5
+      },
+      {
+       "w": "up",
+       "t": 3.5,
+       "e": 3.64
+      },
+      {
+       "w": "to",
+       "t": 3.64,
+       "e": 3.8
+      },
+      {
+       "w": "128",
+       "t": 3.8,
+       "e": 4.52
+      },
+      {
+       "w": ",000",
+       "t": 4.52,
+       "e": 5.06
+      },
+      {
+       "w": "output",
+       "t": 5.06,
+       "e": 5.28
+      },
+      {
+       "w": "tokens.",
+       "t": 5.28,
+       "e": 5.64
+      }
+     ]
+    },
+    {
+     "text": "Bedrock pricing is one dollar per million input tokens and three dollars per million output tokens.",
+     "file": "gs054/vo/d_b2_cd5270a289_p105.mp3",
+     "dur": 6.242,
+     "words": [
+      {
+       "w": "Bedrock",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "Pricing",
+       "t": 0.24,
+       "e": 0.6
+      },
+      {
+       "w": "is",
+       "t": 0.6,
+       "e": 0.96
+      },
+      {
+       "w": "$1",
+       "t": 0.96,
+       "e": 1.3
+      },
+      {
+       "w": "per",
+       "t": 1.3,
+       "e": 1.66
+      },
+      {
+       "w": "million",
+       "t": 1.66,
+       "e": 2.04
+      },
+      {
+       "w": "input",
+       "t": 2.04,
+       "e": 2.44
+      },
+      {
+       "w": "tokens",
+       "t": 2.44,
+       "e": 2.8
+      },
+      {
+       "w": "and",
+       "t": 2.8,
+       "e": 3.52
+      },
+      {
+       "w": "$3",
+       "t": 3.52,
+       "e": 3.9
+      },
+      {
+       "w": "per",
+       "t": 3.9,
+       "e": 4.62
+      },
+      {
+       "w": "million",
+       "t": 4.62,
+       "e": 4.96
+      },
+      {
+       "w": "output",
+       "t": 4.96,
+       "e": 5.28
+      },
+      {
+       "w": "tokens.",
+       "t": 5.28,
+       "e": 5.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs054/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

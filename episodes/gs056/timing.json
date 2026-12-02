@@ -1,0 +1,564 @@
+{
+ "id": "gs056",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Amazon released its first open-weight AI model.",
+     "file": "gs056/vo/a_b1_4fefe0a4e8_p105.mp3",
+     "dur": 3.146,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "released",
+       "t": 0.22,
+       "e": 0.56
+      },
+      {
+       "w": "its",
+       "t": 0.56,
+       "e": 0.84
+      },
+      {
+       "w": "first",
+       "t": 0.84,
+       "e": 1.16
+      },
+      {
+       "w": "open",
+       "t": 1.16,
+       "e": 1.5
+      },
+      {
+       "w": "-weight",
+       "t": 1.5,
+       "e": 1.88
+      },
+      {
+       "w": "AI",
+       "t": 1.88,
+       "e": 2.2
+      },
+      {
+       "w": "model.",
+       "t": 2.2,
+       "e": 2.66
+      }
+     ]
+    },
+    {
+     "text": "You can download the full weights directly from Hugging Face.",
+     "file": "gs056/vo/a_b2_f98389174a_p105.mp3",
+     "dur": 2.994,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "can",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "download",
+       "t": 0.1,
+       "e": 0.36
+      },
+      {
+       "w": "the",
+       "t": 0.36,
+       "e": 0.58
+      },
+      {
+       "w": "full",
+       "t": 0.58,
+       "e": 0.74
+      },
+      {
+       "w": "weights",
+       "t": 0.74,
+       "e": 1.0
+      },
+      {
+       "w": "directly",
+       "t": 1.0,
+       "e": 1.54
+      },
+      {
+       "w": "from",
+       "t": 1.54,
+       "e": 1.9
+      },
+      {
+       "w": "hugging",
+       "t": 1.9,
+       "e": 2.08
+      },
+      {
+       "w": "face.",
+       "t": 2.08,
+       "e": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "The model is on Hugging Face under a free commercial license.",
+     "file": "gs056/vo/b_b1_0873f1d524_p105.mp3",
+     "dur": 3.32,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "model",
+       "t": 0.06,
+       "e": 0.24
+      },
+      {
+       "w": "is",
+       "t": 0.24,
+       "e": 0.44
+      },
+      {
+       "w": "on",
+       "t": 0.44,
+       "e": 0.54
+      },
+      {
+       "w": "hugging",
+       "t": 0.54,
+       "e": 0.78
+      },
+      {
+       "w": "face",
+       "t": 0.78,
+       "e": 1.12
+      },
+      {
+       "w": "under",
+       "t": 1.12,
+       "e": 1.6
+      },
+      {
+       "w": "a",
+       "t": 1.6,
+       "e": 1.74
+      },
+      {
+       "w": "free",
+       "t": 1.74,
+       "e": 2.0
+      },
+      {
+       "w": "commercial",
+       "t": 2.0,
+       "e": 2.3
+      },
+      {
+       "w": "license.",
+       "t": 2.3,
+       "e": 2.7
+      }
+     ]
+    },
+    {
+     "text": "Download the model weights to run on your own hardware.",
+     "file": "gs056/vo/b_b2_6b6ac23544_p105.mp3",
+     "dur": 3.359,
+     "words": [
+      {
+       "w": "Download",
+       "t": 0.0,
+       "e": 0.38
+      },
+      {
+       "w": "the",
+       "t": 0.38,
+       "e": 0.78
+      },
+      {
+       "w": "Model",
+       "t": 0.78,
+       "e": 1.04
+      },
+      {
+       "w": "Waits",
+       "t": 1.04,
+       "e": 1.48
+      },
+      {
+       "w": "to",
+       "t": 1.48,
+       "e": 1.64
+      },
+      {
+       "w": "Run",
+       "t": 1.64,
+       "e": 1.88
+      },
+      {
+       "w": "on",
+       "t": 1.88,
+       "e": 2.26
+      },
+      {
+       "w": "your",
+       "t": 2.26,
+       "e": 2.38
+      },
+      {
+       "w": "own",
+       "t": 2.38,
+       "e": 2.52
+      },
+      {
+       "w": "hardware.",
+       "t": 2.52,
+       "e": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Ergo has one point one trillion total parameters across a mixture of experts.",
+     "file": "gs056/vo/c_b1_5d1d483950_p105.mp3",
+     "dur": 4.949,
+     "words": [
+      {
+       "w": "Ergo",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "has",
+       "t": 0.16,
+       "e": 0.36
+      },
+      {
+       "w": "1",
+       "t": 0.36,
+       "e": 0.68
+      },
+      {
+       "w": ".1",
+       "t": 0.68,
+       "e": 1.44
+      },
+      {
+       "w": "trillion",
+       "t": 1.44,
+       "e": 1.96
+      },
+      {
+       "w": "total",
+       "t": 1.96,
+       "e": 2.4
+      },
+      {
+       "w": "parameters",
+       "t": 2.4,
+       "e": 2.86
+      },
+      {
+       "w": "across",
+       "t": 2.86,
+       "e": 3.42
+      },
+      {
+       "w": "a",
+       "t": 3.42,
+       "e": 3.64
+      },
+      {
+       "w": "mixture",
+       "t": 3.64,
+       "e": 3.86
+      },
+      {
+       "w": "of",
+       "t": 3.86,
+       "e": 4.06
+      },
+      {
+       "w": "experts.",
+       "t": 4.06,
+       "e": 4.3
+      }
+     ]
+    },
+    {
+     "text": "Self-hosting requires serious GPU memory to run fifty-five billion active parameters.",
+     "file": "gs056/vo/c_b2_80441ce923_p105.mp3",
+     "dur": 5.887,
+     "words": [
+      {
+       "w": "Self",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "-hosting",
+       "t": 0.18,
+       "e": 0.58
+      },
+      {
+       "w": "requires",
+       "t": 0.58,
+       "e": 0.9
+      },
+      {
+       "w": "serious",
+       "t": 0.9,
+       "e": 1.5
+      },
+      {
+       "w": "GPU",
+       "t": 1.5,
+       "e": 2.04
+      },
+      {
+       "w": "memory",
+       "t": 2.04,
+       "e": 2.66
+      },
+      {
+       "w": "to",
+       "t": 2.66,
+       "e": 3.08
+      },
+      {
+       "w": "run",
+       "t": 3.08,
+       "e": 3.32
+      },
+      {
+       "w": "55",
+       "t": 3.32,
+       "e": 3.9
+      },
+      {
+       "w": "billion",
+       "t": 3.9,
+       "e": 4.62
+      },
+      {
+       "w": "active",
+       "t": 4.62,
+       "e": 4.88
+      },
+      {
+       "w": "parameters.",
+       "t": 4.88,
+       "e": 5.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Open-weight means you can fine-tune Ergo on your own cloud.",
+     "file": "gs056/vo/d_b1_6288ac36c2_p105.mp3",
+     "dur": 2.807,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "weight",
+       "t": 0.16,
+       "e": 0.4
+      },
+      {
+       "w": "means",
+       "t": 0.4,
+       "e": 0.64
+      },
+      {
+       "w": "you",
+       "t": 0.64,
+       "e": 0.78
+      },
+      {
+       "w": "can",
+       "t": 0.78,
+       "e": 0.88
+      },
+      {
+       "w": "fine",
+       "t": 0.88,
+       "e": 1.14
+      },
+      {
+       "w": "-tune",
+       "t": 1.14,
+       "e": 1.38
+      },
+      {
+       "w": "or",
+       "t": 1.38,
+       "e": 1.54
+      },
+      {
+       "w": "go",
+       "t": 1.54,
+       "e": 1.7
+      },
+      {
+       "w": "on",
+       "t": 1.7,
+       "e": 1.88
+      },
+      {
+       "w": "your",
+       "t": 1.88,
+       "e": 1.94
+      },
+      {
+       "w": "own",
+       "t": 1.94,
+       "e": 2.08
+      },
+      {
+       "w": "cloud.",
+       "t": 2.08,
+       "e": 2.26
+      }
+     ]
+    },
+    {
+     "text": "Or run Ergo directly on Amazon Bedrock or SageMaker.",
+     "file": "gs056/vo/d_b2_dd3fb6acdf_p105.mp3",
+     "dur": 3.792,
+     "words": [
+      {
+       "w": "or",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "Ron",
+       "t": 0.08,
+       "e": 0.28
+      },
+      {
+       "w": "Ergo",
+       "t": 0.28,
+       "e": 0.64
+      },
+      {
+       "w": "directly",
+       "t": 0.64,
+       "e": 1.24
+      },
+      {
+       "w": "on",
+       "t": 1.24,
+       "e": 1.56
+      },
+      {
+       "w": "Amazon",
+       "t": 1.56,
+       "e": 1.86
+      },
+      {
+       "w": "Bedrock",
+       "t": 1.86,
+       "e": 2.44
+      },
+      {
+       "w": "or",
+       "t": 2.44,
+       "e": 2.72
+      },
+      {
+       "w": "SageMaker.",
+       "t": 2.72,
+       "e": 3.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs056/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 2.34
+      },
+      {
+       "w": "day.",
+       "t": 2.34,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

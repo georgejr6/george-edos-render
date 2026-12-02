@@ -1,5 +1,5 @@
 {
- "next": 54,
+ "next": 57,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -35,7 +35,10 @@
   "Use the Grok API with the OpenAI SDK|how-to",
   "Interrupt and rewind Claude Code|how-to",
   "Codex in VS Code|how-to",
-  "Add files to context with @ in Claude Code|how-to"
+  "Add files to context with @ in Claude Code|how-to",
+  "What Amazon Ergo is and why it matters|how-to",
+  "Run Amazon Ergo on Bedrock in minutes|how-to",
+  "Download Amazon Ergo from Hugging Face|how-to"
  ],
  "rot": 1,
  "fails": {

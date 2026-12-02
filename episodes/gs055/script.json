@@ -1,0 +1,158 @@
+{
+ "id": "gs055",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo on Bedrock",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.12,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon released Ergo as its first open-weight model.",
+    "You can run it directly on Bedrock in minutes."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "Run Amazon Ergo",
+    "line2": "On Bedrock",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "1.1T MoE model",
+     "beat": 0
+    },
+    {
+     "text": "Open-weight",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "In the Bedrock console, open the model catalog and select Ergo.",
+    "It packs one point one trillion parameters, with fifty-five billion active per token."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Model Catalog",
+    "items": [
+     {
+      "t": "Open Bedrock console",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Select Amazon Ergo",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "55B active parameters",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Test Ergo in the Bedrock playground before calling it from code.",
+    "You get a one-million-token context window and up to one hundred twenty-eight thousand output tokens."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "ergo",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Test agentic coding prompt in Bedrock playground",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Call Ergo from code with 1M context window",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "1M context window",
+     "beat": 1
+    },
+    {
+     "text": "128k output tokens",
+     "beat": 1
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "On Trainium three chips, Ergo generates over four hundred output tokens per second.",
+    "It costs one dollar per million input tokens and three dollars per million output tokens."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Bedrock Console",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Trainium3 Chips",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "400+ Tokens/Sec",
+      "s": "",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "$1 in / $3 out",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "four hundred"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Run Amazon Ergo on Bedrock in minutes",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
