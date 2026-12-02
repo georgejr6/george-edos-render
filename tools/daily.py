@@ -23,7 +23,7 @@ ROTATION = tuple(x for x in os.environ.get("GE_TOOLS", "").split(",") if x) or (
 MUSIC = ("music/investigation_air.mp3", "music/investigation_beginning.mp3", "music/resolution_dreams.mp3")
 CREDIT = {"music/investigation_air.mp3": "Ossuary 6 - Air", "music/investigation_beginning.mp3": "Ossuary 1 - A Beginning",
           "music/resolution_dreams.mp3": "Dreams Become Real"}
-NAME = {"claude": "Claude", "chatgpt": "ChatGPT", "grok": "Grok"}
+NAME = {"claude": "Claude", "chatgpt": "ChatGPT", "grok": "Grok", "ergo": "Amazon Ergo"}
 TITLE_WORDS = {"claude": ("Claude",), "chatgpt": ("ChatGPT", "Codex"), "grok": ("Grok",), "ergo": ("Ergo", "Amazon")}
 OAI_VOICE = {"provider": "openai", "model": "gpt-4o-mini-tts", "voice": "cedar", "pace": 1.05,
              "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."}
@@ -69,7 +69,7 @@ SCHEMA = """Output ONE JSON object: {"title": str, "scenes": [scene, ...]}.
 scene = {"id": "a".."f", "beats": [1-3 spoken sentences], "card": card, "pills"?: [{"text": str<=28 chars, "beat": int, "tone"?: "red"|"green"}], "red"?: [caption accent words]}
 card is one of:
  {"type":"title","kicker":"<TOOL> TIP","line1":"<=18 chars white","line2":"<=18 chars accent","sub":""}
- {"type":"terminal","title":"terminal"|"claude"|"chatgpt"|"codex"|"grok"|"<FILE>.md","numbers"?:bool,"carry"?:"<earlier scene id>","lines":[{"k":kind,"t":"<=48 chars","beat":int}]}
+ {"type":"terminal","title":"terminal"|"claude"|"chatgpt"|"codex"|"grok"|"ergo"|"<FILE>.md","numbers"?:bool,"carry"?:"<earlier scene id>","lines":[{"k":kind,"t":"<=48 chars","beat":int}]}
    kinds: "cmd" (typed shell command), "user" (what the person types to the AI), "claude" (the AI's reply, for ANY assistant), "file" (file contents), "out" (program output), "ok" (success line)
  {"type":"list","title":"<=24 chars","items":[{"t":"<=26 chars","beat":int,"ok"?:true,"x"?:true}]}   (2-4 items)
  {"type":"flow","nodes":[{"t":"<=18 chars","s":"","beat":int}]}   (3 nodes)
@@ -194,7 +194,7 @@ def factcheck(d, item):
         lines += [c[k].get("t", "") for k in ("bad", "good") if isinstance(c.get(k), dict)]
         lines += ["HEADING: " + it.get("t", "") for it in c.get("items", []) + c.get("nodes", [])]
         lines += ["HEADING: " + p.get("text", "") for p in sc.get("pills", [])]
-    lines = [x for x in lines if x.replace("HEADING: ", "").strip().lower() not in ("", "terminal", "claude", "chatgpt", "codex", "grok")]
+    lines = [x for x in lines if x.replace("HEADING: ", "").strip().lower() not in ("", "terminal", "claude", "chatgpt", "codex", "grok", "ergo")]
     # deterministic: every /command, --flag and *.md name must come from the facts
     facts = " ".join(item["facts"]).lower()
     det = [f'"{tok}" is not in the facts; remove it' for x in lines for tok in re.findall(r"(?<![\w.])(/[a-z][\w-]+|--[a-z][\w-]+|[A-Za-z_]+\.md)\b", x)
@@ -406,7 +406,7 @@ def description(s):
              "Licensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/")
     tail = ("Built with tools from Novam: https://novam.us\n"
             "Not affiliated with Anthropic, OpenAI or xAI. Claude, ChatGPT, Codex and Grok are trademarks of their owners.")
-    tags = {"claude": "#Claude #ClaudeCode #AI", "chatgpt": "#ChatGPT #Codex #AI", "grok": "#Grok #xAI #AI"}[s.get("tool", "claude")]
+    tags = {"claude": "#Claude #ClaudeCode #AI", "chatgpt": "#ChatGPT #Codex #AI", "grok": "#Grok #xAI #AI", "ergo": "#AmazonErgo #AWS #AI"}[s.get("tool", "claude")]
     return f"{hook}\n\nFree Claude skill + the full pack: {FREE}\n\n{music}\n\n{tail}\n\n#Shorts {tags}"
 
 
