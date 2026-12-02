@@ -259,7 +259,7 @@ def write(ep, item, music):
     d["scenes"].append({"id": "end", "beats": [f"Follow for a new {NAME[tool] if tool != 'chatgpt' else 'AI'} tutorial every day."],
                         "card": {"type": "cta", "line1": "Daily AI tutorials", "line2": FREE.replace("https://", ""), "tag": "FREE SKILL PACK IN THE DESCRIPTION", "items": []},
                         "hold": 0.8})
-    script = {"id": ep, "format": "tutorial-short", "kind": "short", "tool": tool, "title": d["title"].strip(), "music": music, "musicVol": 0.12,
+    script = {"id": ep, "format": "tutorial-short", "kind": "short", "tool": tool, "title": d["title"].strip(), "music": music, "musicVol": 0.06,   # owner 12-02: a level BELOW background
               "url": FREE, "scenes": d["scenes"], "topic": item["topic"], "angle": item["angle"], "writer": model}
     os.makedirs(os.path.join(ROOT, "episodes", ep), exist_ok=True)
     json.dump(script, open(os.path.join(ROOT, "episodes", ep, "script.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
@@ -314,6 +314,8 @@ def register():
 
 def slots(n):
     now = dt.datetime.now(dt.timezone.utc)
+    if os.environ.get("GE_SLOTS_LIST"):                       # explicit publish times (e.g. owner 12-02: Ergo Shorts every hour)
+        return [x.strip() for x in os.environ["GE_SLOTS_LIST"].split(",") if x.strip()][:n]
     if os.environ.get("GE_ASAP") == "1":                      # today's remaining slots (>= 90 min out), for breaking-news runs
         out = []
         for hm in SLOTS_UTC:
@@ -334,7 +336,7 @@ def slots(n):
 
 def prepare(n):
     n = max(1, min(n, len(SLOTS_UTC)))
-    if os.environ.get("GE_ASAP") == "1":
+    if os.environ.get("GE_ASAP") == "1" or os.environ.get("GE_SLOTS_LIST"):
         n = max(1, min(n, len(slots(n))))
     state = load_state()
     state.setdefault("fails", {})

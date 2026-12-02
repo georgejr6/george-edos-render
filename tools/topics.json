@@ -533,15 +533,22 @@
   "tool": "ergo",
   "topic": "Run Amazon Ergo on Bedrock in minutes",
   "facts": [
+   "Amazon Bedrock AgentCore harness supports Ergo, calling it through the Converse API with a cross-Region inference profile.",
    "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
-   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
-   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
-   "Ergo is also available on Amazon Bedrock and SageMaker.",
-   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "Bedrock serves Ergo through the Converse, Chat Completions, Responses and InvokeModel APIs.",
    "Ergo has a one-million-token context window and up to 128,000 output tokens.",
+   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
+   "Ergo is also available on Amazon Bedrock and SageMaker.",
    "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
+   "Ergo's reply can start with a reasoning block, so read the text block from the response instead of assuming the first block is text.",
+   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
+   "In the Bedrock console you pick a model from the model catalog and test it in the playground before calling it from code.",
    "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock.",
-   "In the Bedrock console you pick a model from the model catalog and test it in the playground before calling it from code."
+   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
+   "The Bedrock base model ID is amazon.ergo-1.0, but you cannot call that ID directly: in-Region inference is not supported.",
+   "Using the bare ID amazon.ergo-1.0 in a request is the usual cause of model-ID errors.",
+   "With the boto3 Python SDK you call bedrock-runtime's converse method and set modelId to global.amazon.ergo-1.0.",
+   "You call Ergo through a cross-Region inference profile: us.amazon.ergo-1.0 for US routing or global.amazon.ergo-1.0 for Global routing."
   ]
  },
  {
@@ -562,18 +569,99 @@
  },
  {
   "tool": "ergo",
-  "topic": "Amazon Ergo vs Claude for coding",
+  "topic": "Call Amazon Ergo with the right model ID",
   "facts": [
-   "Amazon released Ergo on December 1, 2026 at AWS re:Invent; it is Amazon's first open-weight AI model.",
-   "Ergo is a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token.",
-   "Ergo's weights are on Hugging Face under a free license that allows commercial use.",
-   "Ergo is also available on Amazon Bedrock and SageMaker.",
-   "On Bedrock, Ergo costs $1 per million input tokens and $3 per million output tokens.",
-   "Ergo has a one-million-token context window and up to 128,000 output tokens.",
-   "Ergo is built for agentic coding; Amazon says it ranks first among U.S. open-weight models on the seven coding benchmarks it reported (Amazon's own numbers).",
-   "On Amazon's Trainium3 chips, Ergo runs at more than 400 output tokens per second on Bedrock.",
-   "Independent reviewers note Moonshot's Kimi K3.1 Pro beats Ergo on DeepSWE, Terminal-Bench 4.0 and ProgramBench.",
-   "Open-weight models like Ergo can run inside your own cloud account so your code never leaves it; Claude is used through Anthropic's API or partners."
+   "Amazon Ergo was released on December 1, 2026 at AWS re:Invent by Amazon Frontier Model Research. It is Amazon's first open-weight model.",
+   "Amazon describes Ergo as an agentic reasoning model for enterprise agents and software development.",
+   "Ergo is a sparse mixture-of-experts model: about 1.1 trillion parameters in total, about 55 billion active for each token.",
+   "Ergo has a context window of one million tokens and can output up to 128,000 tokens.",
+   "Ergo is text-only: it cannot read screenshots, charts or UI mockups.",
+   "Ergo is available on Amazon Bedrock, in Kiro, and as downloadable open weights on Hugging Face.",
+   "The Bedrock base model ID is amazon.ergo-1.0, but you cannot call that ID directly: in-Region inference is not supported.",
+   "You call Ergo through a cross-Region inference profile: us.amazon.ergo-1.0 for US routing or global.amazon.ergo-1.0 for Global routing.",
+   "Using the bare ID amazon.ergo-1.0 in a request is the usual cause of model-ID errors.",
+   "Bedrock serves Ergo through the Converse, Chat Completions, Responses and InvokeModel APIs.",
+   "With the boto3 Python SDK you call bedrock-runtime's converse method and set modelId to global.amazon.ergo-1.0.",
+   "Ergo's reply can start with a reasoning block, so read the text block from the response instead of assuming the first block is text.",
+   "Amazon Bedrock AgentCore harness supports Ergo, calling it through the Converse API with a cross-Region inference profile."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Read Amazon Ergo's answer past the reasoning block",
+  "facts": [
+   "Amazon Ergo was released on December 1, 2026 at AWS re:Invent by Amazon Frontier Model Research. It is Amazon's first open-weight model.",
+   "Amazon describes Ergo as an agentic reasoning model for enterprise agents and software development.",
+   "Ergo is a sparse mixture-of-experts model: about 1.1 trillion parameters in total, about 55 billion active for each token.",
+   "Ergo has a context window of one million tokens and can output up to 128,000 tokens.",
+   "The Bedrock base model ID is amazon.ergo-1.0, but you cannot call that ID directly: in-Region inference is not supported.",
+   "You call Ergo through a cross-Region inference profile: us.amazon.ergo-1.0 for US routing or global.amazon.ergo-1.0 for Global routing.",
+   "Using the bare ID amazon.ergo-1.0 in a request is the usual cause of model-ID errors.",
+   "Bedrock serves Ergo through the Converse, Chat Completions, Responses and InvokeModel APIs.",
+   "With the boto3 Python SDK you call bedrock-runtime's converse method and set modelId to global.amazon.ergo-1.0.",
+   "Ergo's reply can start with a reasoning block, so read the text block from the response instead of assuming the first block is text.",
+   "Amazon Bedrock AgentCore harness supports Ergo, calling it through the Converse API with a cross-Region inference profile."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "What Amazon Ergo costs on Bedrock",
+  "facts": [
+   "Amazon Bedrock AgentCore harness supports Ergo, calling it through the Converse API with a cross-Region inference profile.",
+   "Amazon Ergo was released on December 1, 2026 at AWS re:Invent by Amazon Frontier Model Research. It is Amazon's first open-weight model.",
+   "Amazon advises test-and-verify agent loops with Ergo rather than trusting a single attempt at generating code.",
+   "Amazon describes Ergo as an agentic reasoning model for enterprise agents and software development.",
+   "Amazon says it does not keep Bedrock prompts or outputs or use them for training.",
+   "Bedrock serves Ergo through the Converse, Chat Completions, Responses and InvokeModel APIs.",
+   "Ergo has a context window of one million tokens and can output up to 128,000 tokens.",
+   "Ergo has day-one support for the vLLM and SGLang serving engines.",
+   "Ergo is a sparse mixture-of-experts model: about 1.1 trillion parameters in total, about 55 billion active for each token.",
+   "Ergo is available on Amazon Bedrock, in Kiro, and as downloadable open weights on Hugging Face.",
+   "Ergo is text-only: it cannot read screenshots, charts or UI mockups.",
+   "Ergo works with Claude Code, Codex, OpenCode and Kiro.",
+   "Ergo's reply can start with a reasoning block, so read the text block from the response instead of assuming the first block is text.",
+   "On Bedrock, Ergo costs $1 per million input tokens, $0.03 per million cached input tokens and $3 per million output tokens.",
+   "The Bedrock base model ID is amazon.ergo-1.0, but you cannot call that ID directly: in-Region inference is not supported.",
+   "The downloadable weights are huge: about 626 GB in MXFP4, 1.17 TB in MXFP8 and 2.22 TB in BF16.",
+   "Using the bare ID amazon.ergo-1.0 in a request is the usual cause of model-ID errors.",
+   "With the boto3 Python SDK you call bedrock-runtime's converse method and set modelId to global.amazon.ergo-1.0.",
+   "You call Ergo through a cross-Region inference profile: us.amazon.ergo-1.0 for US routing or global.amazon.ergo-1.0 for Global routing."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Use Amazon Ergo in Claude Code, Codex or Kiro",
+  "facts": [
+   "Amazon Ergo was released on December 1, 2026 at AWS re:Invent by Amazon Frontier Model Research. It is Amazon's first open-weight model.",
+   "Amazon describes Ergo as an agentic reasoning model for enterprise agents and software development.",
+   "Ergo is a sparse mixture-of-experts model: about 1.1 trillion parameters in total, about 55 billion active for each token.",
+   "Ergo has a context window of one million tokens and can output up to 128,000 tokens.",
+   "Ergo is text-only: it cannot read screenshots, charts or UI mockups.",
+   "Ergo is available on Amazon Bedrock, in Kiro, and as downloadable open weights on Hugging Face.",
+   "The downloadable weights are huge: about 626 GB in MXFP4, 1.17 TB in MXFP8 and 2.22 TB in BF16.",
+   "Ergo has day-one support for the vLLM and SGLang serving engines.",
+   "Ergo works with Claude Code, Codex, OpenCode and Kiro.",
+   "On Bedrock, Ergo costs $1 per million input tokens, $0.03 per million cached input tokens and $3 per million output tokens.",
+   "Amazon says it does not keep Bedrock prompts or outputs or use them for training.",
+   "Amazon advises test-and-verify agent loops with Ergo rather than trusting a single attempt at generating code.",
+   "Amazon says Ergo ranks first among U.S. open-weight models on all seven coding benchmarks it reported, and first or second among all open-weight models compared. These are Amazon's numbers."
+  ]
+ },
+ {
+  "tool": "ergo",
+  "topic": "Amazon Ergo vs Kimi K3.1 Pro on coding",
+  "facts": [
+   "Amazon Ergo was released on December 1, 2026 at AWS re:Invent by Amazon Frontier Model Research. It is Amazon's first open-weight model.",
+   "Amazon describes Ergo as an agentic reasoning model for enterprise agents and software development.",
+   "Ergo is a sparse mixture-of-experts model: about 1.1 trillion parameters in total, about 55 billion active for each token.",
+   "Ergo has a context window of one million tokens and can output up to 128,000 tokens.",
+   "Amazon says Ergo ranks first among U.S. open-weight models on all seven coding benchmarks it reported, and first or second among all open-weight models compared. These are Amazon's numbers.",
+   "On DeepSWE pass@1, Ergo scored 74.2 and Kimi K3.1 Pro scored 77.9, per Amazon's chart.",
+   "On FrontierSWE v2, Ergo scored 31.5, first among open-weight models per Amazon.",
+   "On Terminal-Bench 4.0 pass@1, Ergo scored 46.2, which Amazon says is first among U.S. open-weight models.",
+   "In Amazon's own AI software-engineering test, Ergo averaged 14.3 minutes and $1.41 per task, versus 21.7 minutes and $1.58 for Kimi K3.1 Pro.",
+   "In Amazon's internal FMR-Bench, closed models still led: Opus 5.5 scored 85.3 and GPT-6 Astra 80.8, versus 65.4 for Ergo.",
+   "Ergo runs at more than 400 output tokens per second on Amazon's Trainium3 chips; a Turbo mode reaches up to 2,200 tokens per second in limited preview."
   ]
  }
 ]

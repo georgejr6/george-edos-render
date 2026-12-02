@@ -21,6 +21,9 @@ on:
       asap:
         description: "1 = use today's remaining slots (breaking news)"
         default: "0"
+      slots_list:
+        description: "explicit comma-separated ISO publish times (overrides slots)"
+        default: ""
 
 permissions:
   contents: write
@@ -56,6 +59,7 @@ jobs:
           GE_ALL_ELEVEN: ${{ vars.GE_ALL_ELEVEN || '1' }}
           GE_TOOLS: ${{ inputs.tools || vars.GE_TOOLS || '' }}
           GE_ASAP: ${{ inputs.asap || '0' }}
+          GE_SLOTS_LIST: ${{ inputs.slots_list || '' }}
           GH_TOKEN: ${{ github.token }}
           N: ${{ inputs.n || '5' }}
         run: |
