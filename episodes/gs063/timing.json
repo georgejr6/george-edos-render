@@ -1,0 +1,584 @@
+{
+ "id": "gs063",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Your Amazon Ergo Bedrock calls are failing for one reason.",
+     "file": "gs063/vo/a_b1_067cb5189e_p105.mp3",
+     "dur": 3.528,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "Amazon",
+       "t": 0.08,
+       "e": 0.4
+      },
+      {
+       "w": "Ergo",
+       "t": 0.4,
+       "e": 0.76
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.76,
+       "e": 1.12
+      },
+      {
+       "w": "hauls",
+       "t": 1.12,
+       "e": 1.52
+      },
+      {
+       "w": "are",
+       "t": 1.52,
+       "e": 1.68
+      },
+      {
+       "w": "failing",
+       "t": 1.68,
+       "e": 2.1
+      },
+      {
+       "w": "for",
+       "t": 2.1,
+       "e": 2.6
+      },
+      {
+       "w": "one",
+       "t": 2.6,
+       "e": 2.8
+      },
+      {
+       "w": "reason.",
+       "t": 2.8,
+       "e": 3.08
+      }
+     ]
+    },
+    {
+     "text": "You are passing the base model ID directly.",
+     "file": "gs063/vo/a_b2_2d48a59f67_p105.mp3",
+     "dur": 2.748,
+     "words": [
+      {
+       "w": "you're",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "passing",
+       "t": 0.1,
+       "e": 0.4
+      },
+      {
+       "w": "the",
+       "t": 0.4,
+       "e": 0.66
+      },
+      {
+       "w": "base",
+       "t": 0.66,
+       "e": 0.86
+      },
+      {
+       "w": "model",
+       "t": 0.86,
+       "e": 1.14
+      },
+      {
+       "w": "ID",
+       "t": 1.14,
+       "e": 1.46
+      },
+      {
+       "w": "directly.",
+       "t": 1.46,
+       "e": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "The base ID amazon dot ergo dash one dot zero does not support in-region inference.",
+     "file": "gs063/vo/b_b1_5283ce34f7_p105.mp3",
+     "dur": 5.577,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "base",
+       "t": 0.06,
+       "e": 0.2
+      },
+      {
+       "w": "ID",
+       "t": 0.2,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 1.08
+      },
+      {
+       "w": ".ergow",
+       "t": 1.08,
+       "e": 1.96
+      },
+      {
+       "w": "-1",
+       "t": 1.96,
+       "e": 2.56
+      },
+      {
+       "w": ".0",
+       "t": 2.56,
+       "e": 3.16
+      },
+      {
+       "w": "does",
+       "t": 3.16,
+       "e": 3.6
+      },
+      {
+       "w": "not",
+       "t": 3.6,
+       "e": 3.86
+      },
+      {
+       "w": "support",
+       "t": 3.86,
+       "e": 4.22
+      },
+      {
+       "w": "in",
+       "t": 4.22,
+       "e": 4.46
+      },
+      {
+       "w": "region",
+       "t": 4.46,
+       "e": 4.7
+      },
+      {
+       "w": "inference.",
+       "t": 4.7,
+       "e": 4.98
+      }
+     ]
+    },
+    {
+     "text": "A bare model ID throws a request error every time.",
+     "file": "gs063/vo/b_b2_8620c08c31_p105.mp3",
+     "dur": 3.32,
+     "words": [
+      {
+       "w": "A",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "bear",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "model",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "ID",
+       "t": 0.38,
+       "e": 0.8
+      },
+      {
+       "w": "throws",
+       "t": 0.8,
+       "e": 1.28
+      },
+      {
+       "w": "a",
+       "t": 1.28,
+       "e": 1.42
+      },
+      {
+       "w": "request",
+       "t": 1.42,
+       "e": 1.7
+      },
+      {
+       "w": "error",
+       "t": 1.7,
+       "e": 2.08
+      },
+      {
+       "w": "every",
+       "t": 2.08,
+       "e": 2.62
+      },
+      {
+       "w": "time.",
+       "t": 2.62,
+       "e": 2.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "You must route calls through a cross-region inference profile.",
+     "file": "gs063/vo/c_b1_5f65f1a593_p105.mp3",
+     "dur": 2.795,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "must",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "route",
+       "t": 0.14,
+       "e": 0.34
+      },
+      {
+       "w": "calls",
+       "t": 0.34,
+       "e": 0.64
+      },
+      {
+       "w": "through",
+       "t": 0.64,
+       "e": 0.86
+      },
+      {
+       "w": "a",
+       "t": 0.86,
+       "e": 0.94
+      },
+      {
+       "w": "cross",
+       "t": 0.94,
+       "e": 1.12
+      },
+      {
+       "w": "-region",
+       "t": 1.12,
+       "e": 1.42
+      },
+      {
+       "w": "inference",
+       "t": 1.42,
+       "e": 1.76
+      },
+      {
+       "w": "profile.",
+       "t": 1.76,
+       "e": 2.18
+      }
+     ]
+    },
+    {
+     "text": "Use u s dot amazon dot ergo dash one dot zero, or global dot amazon dot ergo dash one dot zero.",
+     "file": "gs063/vo/c_b2_bd572d95a8_p105.mp3",
+     "dur": 6.441,
+     "words": [
+      {
+       "w": "Use",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "us",
+       "t": 0.1,
+       "e": 0.36
+      },
+      {
+       "w": "at",
+       "t": 0.36,
+       "e": 0.66
+      },
+      {
+       "w": "Amazon",
+       "t": 0.66,
+       "e": 0.94
+      },
+      {
+       "w": ".ergow",
+       "t": 0.94,
+       "e": 1.72
+      },
+      {
+       "w": "-1",
+       "t": 1.72,
+       "e": 2.2
+      },
+      {
+       "w": ".0",
+       "t": 2.2,
+       "e": 2.74
+      },
+      {
+       "w": "or",
+       "t": 2.74,
+       "e": 3.18
+      },
+      {
+       "w": "globalamazon",
+       "t": 3.18,
+       "e": 4.2
+      },
+      {
+       "w": ".ergow",
+       "t": 4.2,
+       "e": 5.04
+      },
+      {
+       "w": "-1",
+       "t": 5.04,
+       "e": 5.52
+      },
+      {
+       "w": ".0",
+       "t": 5.52,
+       "e": 6.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "In Python, call bedrock dash runtime dot converse with global dot amazon dot ergo dash one dot zero.",
+     "file": "gs063/vo/d_b1_51dc6bcdbf_p105.mp3",
+     "dur": 7.024,
+     "words": [
+      {
+       "w": "In",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "Python,",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "call",
+       "t": 0.76,
+       "e": 0.94
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.94,
+       "e": 1.54
+      },
+      {
+       "w": "-RunTime",
+       "t": 1.54,
+       "e": 2.52
+      },
+      {
+       "w": ".Converse",
+       "t": 2.52,
+       "e": 3.46
+      },
+      {
+       "w": "with",
+       "t": 3.46,
+       "e": 3.74
+      },
+      {
+       "w": "global",
+       "t": 3.74,
+       "e": 4.0
+      },
+      {
+       "w": ".amazon",
+       "t": 4.0,
+       "e": 4.62
+      },
+      {
+       "w": ".ergo",
+       "t": 4.62,
+       "e": 5.7
+      },
+      {
+       "w": "-1",
+       "t": 5.7,
+       "e": 6.16
+      },
+      {
+       "w": ".0",
+       "t": 6.16,
+       "e": 6.6
+      }
+     ]
+    },
+    {
+     "text": "Read the text block from the response, because Ergo can return a reasoning block first.",
+     "file": "gs063/vo/d_b2_f556b0c302_p105.mp3",
+     "dur": 4.666,
+     "words": [
+      {
+       "w": "Read",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "the",
+       "t": 0.22,
+       "e": 0.36
+      },
+      {
+       "w": "text",
+       "t": 0.36,
+       "e": 0.56
+      },
+      {
+       "w": "block",
+       "t": 0.56,
+       "e": 0.9
+      },
+      {
+       "w": "from",
+       "t": 0.9,
+       "e": 1.14
+      },
+      {
+       "w": "the",
+       "t": 1.14,
+       "e": 1.24
+      },
+      {
+       "w": "response",
+       "t": 1.24,
+       "e": 1.54
+      },
+      {
+       "w": "because",
+       "t": 1.54,
+       "e": 2.26
+      },
+      {
+       "w": "Ergo",
+       "t": 2.26,
+       "e": 2.68
+      },
+      {
+       "w": "can",
+       "t": 2.68,
+       "e": 2.84
+      },
+      {
+       "w": "return",
+       "t": 2.84,
+       "e": 3.02
+      },
+      {
+       "w": "a",
+       "t": 3.02,
+       "e": 3.26
+      },
+      {
+       "w": "reasoning",
+       "t": 3.26,
+       "e": 3.5
+      },
+      {
+       "w": "block",
+       "t": 3.5,
+       "e": 3.76
+      },
+      {
+       "w": "first.",
+       "t": 3.76,
+       "e": 4.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs063/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.76
+      },
+      {
+       "w": "every",
+       "t": 1.76,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

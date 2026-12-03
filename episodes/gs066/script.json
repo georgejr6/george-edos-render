@@ -1,0 +1,143 @@
+{
+ "id": "gs066",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo Correctly",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Downloading Amazon Ergo to your local machine is probably a mistake.",
+    "Ergo contains 1.1 trillion total parameters."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO TIP",
+    "line1": "AVOID THE",
+    "line2": "DOWNLOAD TRAP",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "1.1T Parameters",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "mistake",
+    "1.1 trillion"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "The open-weight files live on Hugging Face under a commercial license.",
+    "Self-hosting requires massive GPU memory to handle fifty-five billion active parameters."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Download 1.1T weights: needs serious GPU memory",
+     "beat": 0,
+     "label": "HUGGING FACE"
+    },
+    "good": {
+     "t": "Amazon Bedrock: instant access with no hardware setup",
+     "beat": 1,
+     "label": "BEDROCK"
+    }
+   },
+   "pills": [
+    {
+     "text": "Free Commercial Use",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Most developers start directly on Amazon Bedrock instead.",
+    "It costs one dollar per million input tokens and three dollars for output."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Bedrock Pricing",
+    "items": [
+     {
+      "t": "Skip local hardware",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "$1 / 1M input tokens",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "$3 / 1M output tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Bedrock gives you the full one-million-token context window immediately.",
+    "You get up to 128,000 output tokens for agentic coding."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Amazon Bedrock",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "1M Context",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "128K Output",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Download Amazon Ergo from Hugging Face",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "gs063",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Call Amazon Ergo Correctly",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Amazon Ergo Bedrock calls are failing for one reason.",
+    "You are passing the base model ID directly."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "FIX ERGO",
+    "line2": "MODEL ID ERRORS",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "amazon.ergo-1.0 fails",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "failing",
+    "base"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "The base ID amazon dot ergo dash one dot zero does not support in-region inference.",
+    "A bare model ID throws a request error every time."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "modelId='amazon.ergo-1.0'",
+     "beat": 0,
+     "label": "FAILS"
+    },
+    "good": {
+     "t": "modelId='global.amazon.ergo-1.0'",
+     "beat": 1,
+     "label": "WORKS"
+    }
+   },
+   "pills": [
+    {
+     "text": "Cross-region required",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "error",
+    "bare"
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "You must route calls through a cross-region inference profile.",
+    "Use u s dot amazon dot ergo dash one dot zero, or global dot amazon dot ergo dash one dot zero."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Inference Profiles",
+    "items": [
+     {
+      "t": "amazon.ergo-1.0",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "us.amazon.ergo-1.0",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "global.amazon.ergo-1.0",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "red": [
+    "cross-region"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "In Python, call bedrock dash runtime dot converse with global dot amazon dot ergo dash one dot zero.",
+    "Read the text block from the response, because Ergo can return a reasoning block first."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "res = client.converse(",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "    modelId='global.amazon.ergo-1.0',",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "    messages=messages)",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Read text block",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "reasoning"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Call Amazon Ergo with the right model ID",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

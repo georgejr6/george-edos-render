@@ -1,0 +1,578 @@
+{
+ "id": "gs064",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Your ChatGPT answers are generic for one reason.",
+     "file": "gs064/vo/a_b1_9739cc858b_p105.mp3",
+     "dur": 3.043,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "chat",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "GPT",
+       "t": 0.28,
+       "e": 0.68
+      },
+      {
+       "w": "answers",
+       "t": 0.68,
+       "e": 1.12
+      },
+      {
+       "w": "are",
+       "t": 1.12,
+       "e": 1.42
+      },
+      {
+       "w": "generic",
+       "t": 1.42,
+       "e": 1.7
+      },
+      {
+       "w": "for",
+       "t": 1.7,
+       "e": 2.12
+      },
+      {
+       "w": "one",
+       "t": 2.12,
+       "e": 2.3
+      },
+      {
+       "w": "reason.",
+       "t": 2.3,
+       "e": 2.58
+      }
+     ]
+    },
+    {
+     "text": "You give it a task without three basic anchors.",
+     "file": "gs064/vo/a_b2_f15c240eb6_p105.mp3",
+     "dur": 2.842,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "a",
+       "t": 0.14,
+       "e": 0.28
+      },
+      {
+       "w": "task",
+       "t": 0.28,
+       "e": 0.52
+      },
+      {
+       "w": "without",
+       "t": 0.52,
+       "e": 0.84
+      },
+      {
+       "w": "three",
+       "t": 0.84,
+       "e": 1.44
+      },
+      {
+       "w": "basic",
+       "t": 1.44,
+       "e": 1.9
+      },
+      {
+       "w": "anchors.",
+       "t": 1.9,
+       "e": 2.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Start your prompt by telling ChatGPT who it should act as.",
+     "file": "gs064/vo/b_b1_8f961b99a4_p105.mp3",
+     "dur": 3.55,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "a",
+       "t": 0.16,
+       "e": 0.22
+      },
+      {
+       "w": "prompt",
+       "t": 0.22,
+       "e": 0.44
+      },
+      {
+       "w": "by",
+       "t": 0.44,
+       "e": 0.72
+      },
+      {
+       "w": "telling",
+       "t": 0.72,
+       "e": 1.02
+      },
+      {
+       "w": "ChatGPT",
+       "t": 1.02,
+       "e": 1.84
+      },
+      {
+       "w": "who",
+       "t": 1.84,
+       "e": 2.4
+      },
+      {
+       "w": "it",
+       "t": 2.4,
+       "e": 2.5
+      },
+      {
+       "w": "should",
+       "t": 2.5,
+       "e": 2.58
+      },
+      {
+       "w": "act",
+       "t": 2.58,
+       "e": 2.78
+      },
+      {
+       "w": "as.",
+       "t": 2.78,
+       "e": 3.02
+      }
+     ]
+    },
+    {
+     "text": "Give it a specific role before anything else.",
+     "file": "gs064/vo/b_b2_439e14863e_p105.mp3",
+     "dur": 2.572,
+     "words": [
+      {
+       "w": "Give",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "it",
+       "t": 0.12,
+       "e": 0.18
+      },
+      {
+       "w": "a",
+       "t": 0.18,
+       "e": 0.22
+      },
+      {
+       "w": "specific",
+       "t": 0.22,
+       "e": 0.5
+      },
+      {
+       "w": "role",
+       "t": 0.5,
+       "e": 0.96
+      },
+      {
+       "w": "before",
+       "t": 0.96,
+       "e": 1.46
+      },
+      {
+       "w": "anything",
+       "t": 1.46,
+       "e": 1.72
+      },
+      {
+       "w": "else.",
+       "t": 1.72,
+       "e": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Next, state the goal and who the answer is for.",
+     "file": "gs064/vo/c_b1_e4183213c8_p105.mp3",
+     "dur": 2.945,
+     "words": [
+      {
+       "w": "Next,",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "state",
+       "t": 0.6,
+       "e": 0.9
+      },
+      {
+       "w": "the",
+       "t": 0.9,
+       "e": 1.04
+      },
+      {
+       "w": "goal",
+       "t": 1.04,
+       "e": 1.26
+      },
+      {
+       "w": "and",
+       "t": 1.26,
+       "e": 1.66
+      },
+      {
+       "w": "who",
+       "t": 1.66,
+       "e": 1.8
+      },
+      {
+       "w": "the",
+       "t": 1.8,
+       "e": 1.9
+      },
+      {
+       "w": "answer",
+       "t": 1.9,
+       "e": 2.12
+      },
+      {
+       "w": "is",
+       "t": 2.12,
+       "e": 2.28
+      },
+      {
+       "w": "for.",
+       "t": 2.28,
+       "e": 2.48
+      }
+     ]
+    },
+    {
+     "text": "This defines the purpose and the target audience in one sentence.",
+     "file": "gs064/vo/c_b2_7230ced9fa_p105.mp3",
+     "dur": 3.606,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "defines",
+       "t": 0.1,
+       "e": 0.36
+      },
+      {
+       "w": "the",
+       "t": 0.36,
+       "e": 0.68
+      },
+      {
+       "w": "purpose",
+       "t": 0.68,
+       "e": 1.02
+      },
+      {
+       "w": "and",
+       "t": 1.02,
+       "e": 1.34
+      },
+      {
+       "w": "the",
+       "t": 1.34,
+       "e": 1.42
+      },
+      {
+       "w": "target",
+       "t": 1.42,
+       "e": 1.66
+      },
+      {
+       "w": "audience",
+       "t": 1.66,
+       "e": 2.06
+      },
+      {
+       "w": "in",
+       "t": 2.06,
+       "e": 2.48
+      },
+      {
+       "w": "one",
+       "t": 2.48,
+       "e": 2.68
+      },
+      {
+       "w": "sentence.",
+       "t": 2.68,
+       "e": 2.98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "End with the format you want.",
+     "file": "gs064/vo/d_b1_fc406a0b6a_p105.mp3",
+     "dur": 1.395,
+     "words": [
+      {
+       "w": "in",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "with",
+       "t": 0.06,
+       "e": 0.16
+      },
+      {
+       "w": "the",
+       "t": 0.16,
+       "e": 0.24
+      },
+      {
+       "w": "format",
+       "t": 0.24,
+       "e": 0.56
+      },
+      {
+       "w": "you",
+       "t": 0.56,
+       "e": 0.74
+      },
+      {
+       "w": "want.",
+       "t": 0.74,
+       "e": 0.96
+      }
+     ]
+    },
+    {
+     "text": "Ask for a table, or specify five bullet points.",
+     "file": "gs064/vo/d_b2_de533a6044_p105.mp3",
+     "dur": 3.637,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.34
+      },
+      {
+       "w": "a",
+       "t": 0.34,
+       "e": 0.42
+      },
+      {
+       "w": "table",
+       "t": 0.42,
+       "e": 0.72
+      },
+      {
+       "w": "or",
+       "t": 0.72,
+       "e": 1.26
+      },
+      {
+       "w": "specify",
+       "t": 1.26,
+       "e": 1.62
+      },
+      {
+       "w": "five",
+       "t": 1.62,
+       "e": 2.48
+      },
+      {
+       "w": "bullet",
+       "t": 2.48,
+       "e": 2.76
+      },
+      {
+       "w": "points.",
+       "t": 2.76,
+       "e": 3.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Role, goal, format.",
+     "file": "gs064/vo/e_b1_4caa943362_p105.mp3",
+     "dur": 1.42,
+     "words": [
+      {
+       "w": "Roll",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "goal",
+       "t": 0.16,
+       "e": 0.42
+      },
+      {
+       "w": "format.",
+       "t": 0.42,
+       "e": 0.96
+      }
+     ]
+    },
+    {
+     "text": "These three steps give you direct, structured responses every time.",
+     "file": "gs064/vo/e_b2_c625e58df3_p105.mp3",
+     "dur": 4.185,
+     "words": [
+      {
+       "w": "These",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "three",
+       "t": 0.12,
+       "e": 0.36
+      },
+      {
+       "w": "steps",
+       "t": 0.36,
+       "e": 0.76
+      },
+      {
+       "w": "give",
+       "t": 0.76,
+       "e": 1.16
+      },
+      {
+       "w": "you",
+       "t": 1.16,
+       "e": 1.3
+      },
+      {
+       "w": "direct,",
+       "t": 1.3,
+       "e": 1.68
+      },
+      {
+       "w": "structured",
+       "t": 2.02,
+       "e": 2.32
+      },
+      {
+       "w": "responses",
+       "t": 2.32,
+       "e": 2.78
+      },
+      {
+       "w": "every",
+       "t": 2.78,
+       "e": 3.44
+      },
+      {
+       "w": "time.",
+       "t": 3.44,
+       "e": 3.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs064/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.695,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.58
+      },
+      {
+       "w": "AI",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "tutorial",
+       "t": 0.88,
+       "e": 1.42
+      },
+      {
+       "w": "every",
+       "t": 1.42,
+       "e": 2.0
+      },
+      {
+       "w": "day.",
+       "t": 2.0,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

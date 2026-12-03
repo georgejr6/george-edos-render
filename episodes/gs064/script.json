@@ -1,0 +1,158 @@
+{
+ "id": "gs064",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Write Better ChatGPT Prompts",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your ChatGPT answers are generic for one reason.",
+    "You give it a task without three basic anchors."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Stop Getting",
+    "line2": "Generic Answers",
+    "sub": ""
+   },
+   "red": [
+    "generic",
+    "three basic anchors"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Start your prompt by telling ChatGPT who it should act as.",
+    "Give it a specific role before anything else."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Act as a senior product manager.",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "1. Set the role",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Next, state the goal and who the answer is for.",
+    "This defines the purpose and the target audience in one sentence."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Explain our feature roadmap to junior devs.",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "2. Define the goal",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "End with the format you want.",
+    "Ask for a table, or specify five bullet points."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "c",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Output as a table with 5 bullet points.",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "3. Specify format",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Role, goal, format.",
+    "These three steps give you direct, structured responses every time."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Assign Role",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "State Goal",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Pick Format",
+      "s": "",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "The role, goal, format prompt",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

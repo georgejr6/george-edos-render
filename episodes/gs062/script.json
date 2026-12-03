@@ -1,0 +1,139 @@
+{
+ "id": "gs062",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Connect Google Drive to Claude",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Stop downloading files just to upload them to Claude.",
+    "Claude dot A I connects straight to your external apps."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "LINK GOOGLE DRIVE",
+    "line2": "DIRECTLY TO CLAUDE",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Stop manual uploads",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "Stop downloading files"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Claude dot A I has connectors for apps like Google Drive, Gmail, and Google Calendar."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Available Connectors",
+    "items": [
+     {
+      "t": "Google Drive",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Gmail",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Google Calendar",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Connect your Google Drive inside Claude dot A I.",
+    "Claude can now find and read your documents when you ask."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Claude.ai",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Connect Drive",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Read Documents",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Direct document access",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Now ask Claude to summarize the latest proposal in your Drive.",
+    "Claude will read the file and provide a summary."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Summarize the latest proposal in my Drive.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Connect Google Drive to Claude",
+ "angle": "how-to",
+ "writer": "openai/gpt-oss-120b",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

@@ -1,5 +1,5 @@
 {
- "next": 62,
+ "next": 67,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -43,7 +43,12 @@
   "Read Amazon Ergo's answer past the reasoning block|how-to",
   "What Amazon Ergo costs on Bedrock|how-to",
   "Use Amazon Ergo in Claude Code, Codex or Kiro|how-to",
-  "Amazon Ergo vs Kimi K3.1 Pro on coding|how-to"
+  "Amazon Ergo vs Kimi K3.1 Pro on coding|how-to",
+  "Connect Google Drive to Claude|how-to",
+  "Call Amazon Ergo with the right model ID|mistake",
+  "The role, goal, format prompt|how-to",
+  "Run Amazon Ergo on Bedrock in minutes|mistake",
+  "Download Amazon Ergo from Hugging Face|mistake"
  ],
  "rot": 1,
  "fails": {
@@ -52,11 +57,12 @@
   "Analyze a spreadsheet with ChatGPT|how-to": 1,
   "Get a Grok API key|how-to": 1,
   "Summarize a long X thread with Grok|how-to": 1,
-  "Claude web search for cited answers|how-to": 1,
+  "Claude web search for cited answers|how-to": 2,
   "Extended thinking in Claude|how-to": 1,
   "Make ChatGPT ask questions first|how-to": 1,
   "ChatGPT search for current info|how-to": 1,
   "Connect Google Drive to Claude|how-to": 1,
-  "Use XML tags in Claude prompts|how-to": 1
+  "Use XML tags in Claude prompts|how-to": 1,
+  "What Amazon Ergo is and why it matters|mistake": 1
  }
 }
