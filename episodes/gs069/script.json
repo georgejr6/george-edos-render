@@ -1,0 +1,122 @@
+{
+ "id": "gs069",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Make ChatGPT Ask Questions",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Stop ChatGPT from guessing missing details.",
+    "One phrase forces it to pause and clarify."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Ask First",
+    "line2": "Stop Guessing",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Write your prompt and add the directive.",
+    "Add: ask me any questions you need before you start."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Draft a launch plan.",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Ask me any questions you need before you start.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "ChatGPT will ask about missing details instead of guessing.",
+    "Reply with the requested context."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Your prompt",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Clarifications",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Your answers",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Your answers make the final result fit what you actually need."
+   ],
+   "card": {
+    "type": "list",
+    "title": "The Result",
+    "items": [
+     {
+      "t": "No guessing details",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Fits what you need",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Make ChatGPT ask questions first",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

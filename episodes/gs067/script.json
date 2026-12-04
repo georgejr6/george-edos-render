@@ -1,0 +1,129 @@
+{
+ "id": "gs067",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Use Claude Extended Thinking",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Extended thinking lets Claude reason step by step before it answers.",
+    "It helps directly on hard tasks like math, planning, or tricky code."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "ENABLE EXTENDED",
+    "line2": "THINKING",
+    "sub": ""
+   },
+   "red": [
+    "step"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Leave it off for quick questions.",
+    "Turn it on for hard problems."
+   ],
+   "card": {
+    "type": "list",
+    "title": "When to Use",
+    "items": [
+     {
+      "t": "Off for quick questions",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "On for hard problems",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Turn extended thinking on.",
+    "Submit a math problem or tricky code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Optimize this complex SQL query execution plan.",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Tricky Code",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Use it for hard planning tasks as well.",
+    "Claude reasons step by step before it answers your hard problems."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Best Tasks",
+    "items": [
+     {
+      "t": "Math problems",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Planning tasks",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Tricky code",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Extended thinking in Claude",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

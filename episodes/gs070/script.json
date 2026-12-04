@@ -1,0 +1,133 @@
+{
+ "id": "gs070",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Read Amazon Ergo Response Text",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Amazon Ergo calls might return reasoning instead of an answer.",
+    "Assuming the first content block holds text is the common mistake."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO TIP",
+    "line1": "Parse Ergo Replies",
+    "line2": "Skip The Reasoning",
+    "sub": ""
+   },
+   "red": [
+    "mistake"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Call Ergo through Bedrock Runtime using a cross-Region inference profile.",
+    "Use global dot amazon dot ergo-1.0 to avoid bare model ID errors."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "model_id = 'global.amazon.ergo-1.0'",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Cross-Region profile",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Send your request using the Converse API.",
+    "Do not simply read index zero of the content array."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "ans = msg['content'][0]['text']",
+     "beat": 1,
+     "label": "WRONG"
+    },
+    "good": {
+     "t": "ans = [b['text'] for b in msg['content'] if 'text' in b][0]",
+     "beat": 1,
+     "label": "RIGHT"
+    }
+   },
+   "pills": [
+    {
+     "text": "First block can be reasoning",
+     "beat": 1,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Ergo's reply can lead with reasoning blocks.",
+    "Filter for the text block to get the actual answer every time."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Content Blocks",
+    "items": [
+     {
+      "t": "Reasoning block",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "Text answer block",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Read Amazon Ergo's answer past the reasoning block",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

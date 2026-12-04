@@ -1,0 +1,412 @@
+{
+ "id": "gs069",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Stop ChatGPT from guessing missing details.",
+     "file": "gs069/vo/a_b1_bb5449532e_p105.mp3",
+     "dur": 3.103,
+     "words": [
+      {
+       "w": "Stop",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "Chat",
+       "t": 0.16,
+       "e": 0.34
+      },
+      {
+       "w": "GPT",
+       "t": 0.34,
+       "e": 0.78
+      },
+      {
+       "w": "from",
+       "t": 0.78,
+       "e": 1.14
+      },
+      {
+       "w": "guessing",
+       "t": 1.14,
+       "e": 1.42
+      },
+      {
+       "w": "missing",
+       "t": 1.42,
+       "e": 1.98
+      },
+      {
+       "w": "details.",
+       "t": 1.98,
+       "e": 2.4
+      }
+     ]
+    },
+    {
+     "text": "One phrase forces it to pause and clarify.",
+     "file": "gs069/vo/a_b2_59b9f81046_p105.mp3",
+     "dur": 2.767,
+     "words": [
+      {
+       "w": "One",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "phrase",
+       "t": 0.1,
+       "e": 0.3
+      },
+      {
+       "w": "forces",
+       "t": 0.3,
+       "e": 0.72
+      },
+      {
+       "w": "it",
+       "t": 0.72,
+       "e": 1.0
+      },
+      {
+       "w": "to",
+       "t": 1.0,
+       "e": 1.1
+      },
+      {
+       "w": "pause",
+       "t": 1.1,
+       "e": 1.44
+      },
+      {
+       "w": "and",
+       "t": 1.44,
+       "e": 1.8
+      },
+      {
+       "w": "clarify.",
+       "t": 1.8,
+       "e": 2.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Write your prompt and add the directive.",
+     "file": "gs069/vo/b_b1_8a35cf5475_p105.mp3",
+     "dur": 2.241,
+     "words": [
+      {
+       "w": "Write",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "your",
+       "t": 0.08,
+       "e": 0.18
+      },
+      {
+       "w": "prompt",
+       "t": 0.18,
+       "e": 0.44
+      },
+      {
+       "w": "and",
+       "t": 0.44,
+       "e": 0.98
+      },
+      {
+       "w": "add",
+       "t": 0.98,
+       "e": 1.24
+      },
+      {
+       "w": "the",
+       "t": 1.24,
+       "e": 1.42
+      },
+      {
+       "w": "directive.",
+       "t": 1.42,
+       "e": 1.64
+      }
+     ]
+    },
+    {
+     "text": "Add: ask me any questions you need before you start.",
+     "file": "gs069/vo/b_b2_00215f60cf_p105.mp3",
+     "dur": 2.861,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "me",
+       "t": 0.24,
+       "e": 0.96
+      },
+      {
+       "w": "any",
+       "t": 0.96,
+       "e": 1.06
+      },
+      {
+       "w": "questions",
+       "t": 1.06,
+       "e": 1.34
+      },
+      {
+       "w": "you",
+       "t": 1.34,
+       "e": 1.62
+      },
+      {
+       "w": "need",
+       "t": 1.62,
+       "e": 1.74
+      },
+      {
+       "w": "before",
+       "t": 1.74,
+       "e": 2.02
+      },
+      {
+       "w": "you",
+       "t": 2.02,
+       "e": 2.18
+      },
+      {
+       "w": "start.",
+       "t": 2.18,
+       "e": 2.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "ChatGPT will ask about missing details instead of guessing.",
+     "file": "gs069/vo/c_b1_e09fef9118_p105.mp3",
+     "dur": 3.925,
+     "words": [
+      {
+       "w": "Chat",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "GPT",
+       "t": 0.16,
+       "e": 0.68
+      },
+      {
+       "w": "will",
+       "t": 0.68,
+       "e": 1.06
+      },
+      {
+       "w": "ask",
+       "t": 1.06,
+       "e": 1.36
+      },
+      {
+       "w": "about",
+       "t": 1.36,
+       "e": 1.64
+      },
+      {
+       "w": "missing",
+       "t": 1.64,
+       "e": 1.88
+      },
+      {
+       "w": "details",
+       "t": 1.88,
+       "e": 2.36
+      },
+      {
+       "w": "instead",
+       "t": 2.36,
+       "e": 3.0
+      },
+      {
+       "w": "of",
+       "t": 3.0,
+       "e": 3.22
+      },
+      {
+       "w": "guessing.",
+       "t": 3.22,
+       "e": 3.46
+      }
+     ]
+    },
+    {
+     "text": "Reply with the requested context.",
+     "file": "gs069/vo/c_b2_31bbf88d4f_p105.mp3",
+     "dur": 1.847,
+     "words": [
+      {
+       "w": "Reply",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "with",
+       "t": 0.24,
+       "e": 0.44
+      },
+      {
+       "w": "the",
+       "t": 0.44,
+       "e": 0.52
+      },
+      {
+       "w": "requested",
+       "t": 0.52,
+       "e": 0.78
+      },
+      {
+       "w": "context.",
+       "t": 0.78,
+       "e": 1.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Your answers make the final result fit what you actually need.",
+     "file": "gs069/vo/d_b1_92996afa4e_p105.mp3",
+     "dur": 3.04,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "answers",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "make",
+       "t": 0.28,
+       "e": 0.52
+      },
+      {
+       "w": "the",
+       "t": 0.52,
+       "e": 0.64
+      },
+      {
+       "w": "final",
+       "t": 0.64,
+       "e": 0.88
+      },
+      {
+       "w": "result",
+       "t": 0.88,
+       "e": 1.22
+      },
+      {
+       "w": "fit",
+       "t": 1.22,
+       "e": 1.58
+      },
+      {
+       "w": "what",
+       "t": 1.58,
+       "e": 1.9
+      },
+      {
+       "w": "you",
+       "t": 1.9,
+       "e": 2.04
+      },
+      {
+       "w": "actually",
+       "t": 2.04,
+       "e": 2.28
+      },
+      {
+       "w": "need.",
+       "t": 2.28,
+       "e": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs069/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.695,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.58
+      },
+      {
+       "w": "AI",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "tutorial",
+       "t": 0.88,
+       "e": 1.42
+      },
+      {
+       "w": "every",
+       "t": 1.42,
+       "e": 1.98
+      },
+      {
+       "w": "day.",
+       "t": 1.98,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

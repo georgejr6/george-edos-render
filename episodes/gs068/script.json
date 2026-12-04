@@ -1,0 +1,195 @@
+{
+ "id": "gs068",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo for Coding",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Most developers think Amazon only releases closed AI models.",
+    "Amazon released Ergo as its first open-weight model."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "ERGO TIP",
+    "line1": "AMAZON ERGO IS",
+    "line2": "OPEN WEIGHT",
+    "sub": ""
+   },
+   "red": [
+    "closed",
+    "models"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Do not assume Ergo is unavailable for download.",
+    "Ergo weights are on Hugging Face under a free commercial license."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Open Weights",
+    "items": [
+     {
+      "t": "Hugging Face download",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Free license",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Allows commercial use",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Hugging Face weights",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "It uses a mixture of experts with 1.1 trillion total parameters.",
+    "Only 55 billion parameters activate per token."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "ergo",
+    "lines": [
+     {
+      "k": "user",
+      "t": "# Model specification",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "architecture: mixture-of-experts",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "total_parameters: 1.1 trillion",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "active_per_token: 55 billion",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Ergo is also available on Amazon Bedrock and SageMaker.",
+    "On Trainium3 chips, Bedrock delivers over 400 output tokens per second."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Cloud Availability",
+    "items": [
+     {
+      "t": "Amazon Bedrock",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Amazon SageMaker",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "400+ output tokens/sec",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Trainium3 chips",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Bedrock costs one dollar per million input tokens and three dollars per million output tokens.",
+    "Amazon reports it ranks first among U.S. open-weight models across seven coding benchmarks."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "user",
+      "t": "echo \"Agentic coding benchmark results\"",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "Bedrock: $1/M input, $3/M output",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "Context: 1M tokens, 128k output tokens",
+      "beat": 0
+     },
+     {
+      "k": "file",
+      "t": "Rank 1: U.S. open-weight coding models",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Agentic coding",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo is and why it matters",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

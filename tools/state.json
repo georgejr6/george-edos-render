@@ -1,5 +1,5 @@
 {
- "next": 67,
+ "next": 72,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -48,7 +48,12 @@
   "Call Amazon Ergo with the right model ID|mistake",
   "The role, goal, format prompt|how-to",
   "Run Amazon Ergo on Bedrock in minutes|mistake",
-  "Download Amazon Ergo from Hugging Face|mistake"
+  "Download Amazon Ergo from Hugging Face|mistake",
+  "Extended thinking in Claude|how-to",
+  "What Amazon Ergo is and why it matters|mistake",
+  "Make ChatGPT ask questions first|how-to",
+  "Read Amazon Ergo's answer past the reasoning block|mistake",
+  "What Amazon Ergo costs on Bedrock|mistake"
  ],
  "rot": 1,
  "fails": {

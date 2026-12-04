@@ -1,0 +1,142 @@
+{
+ "id": "gs071",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Track Amazon Ergo Bedrock Costs",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Bedrock calls to Amazon Ergo might fail before billing starts.",
+    "Most developers make the mistake of calling the base model ID directly."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "Amazon Ergo",
+    "line2": "Pricing & Setup",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Base ID fails",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "fail",
+    "mistake"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "In-Region inference is not supported on Bedrock for this model.",
+    "Pass a cross-Region inference profile like global dot amazon dot ergo-1.0 in your request."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "modelId='amazon.ergo-1.0'",
+     "beat": 0,
+     "label": "ERROR"
+    },
+    "good": {
+     "t": "modelId='global.amazon.ergo-1.0'",
+     "beat": 1,
+     "label": "WORKING"
+    }
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "With boto3, call the converse method on the bedrock-runtime client.",
+    "Input tokens cost one dollar per million, but cached inputs cost three cents per million."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "client.converse(",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "  modelId='global.amazon.ergo-1.0',",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "  messages=messages)",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Output tokens cost three dollars per million across a one-million token context window.",
+    "That gives you open-weight agentic reasoning on Bedrock at low running costs."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Bedrock Rates / 1M",
+    "items": [
+     {
+      "t": "Input: $1.00",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Cached Input: $0.03",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Output: $3.00",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo costs on Bedrock",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
