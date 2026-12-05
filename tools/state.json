@@ -1,5 +1,5 @@
 {
- "next": 72,
+ "next": 77,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -53,7 +53,12 @@
   "What Amazon Ergo is and why it matters|mistake",
   "Make ChatGPT ask questions first|how-to",
   "Read Amazon Ergo's answer past the reasoning block|mistake",
-  "What Amazon Ergo costs on Bedrock|mistake"
+  "What Amazon Ergo costs on Bedrock|mistake",
+  "Use XML tags in Claude prompts|how-to",
+  "Use Amazon Ergo in Claude Code, Codex or Kiro|mistake",
+  "Analyze a spreadsheet with ChatGPT|how-to",
+  "Amazon Ergo vs Kimi K3.1 Pro on coding|mistake",
+  "What Amazon Ergo is and why it matters|tips"
  ],
  "rot": 1,
  "fails": {

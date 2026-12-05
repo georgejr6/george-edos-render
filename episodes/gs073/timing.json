@@ -1,0 +1,489 @@
+{
+ "id": "gs073",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Never trust a single attempt from Amazon Ergo.",
+     "file": "gs073/vo/a_b1_bc467afb26_p105.mp3",
+     "dur": 2.841,
+     "words": [
+      {
+       "w": "Never",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "trust",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.68
+      },
+      {
+       "w": "single",
+       "t": 0.68,
+       "e": 1.02
+      },
+      {
+       "w": "attempt",
+       "t": 1.02,
+       "e": 1.3
+      },
+      {
+       "w": "from",
+       "t": 1.3,
+       "e": 1.6
+      },
+      {
+       "w": "Amazon",
+       "t": 1.6,
+       "e": 1.92
+      },
+      {
+       "w": "Ergo.",
+       "t": 1.92,
+       "e": 2.38
+      }
+     ]
+    },
+    {
+     "text": "Amazon advises test-and-verify loops for generating code.",
+     "file": "gs073/vo/a_b2_22b6eaf854_p105.mp3",
+     "dur": 3.569,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "advises",
+       "t": 0.3,
+       "e": 0.78
+      },
+      {
+       "w": "test",
+       "t": 0.78,
+       "e": 1.16
+      },
+      {
+       "w": "and",
+       "t": 1.16,
+       "e": 1.38
+      },
+      {
+       "w": "verify",
+       "t": 1.38,
+       "e": 1.6
+      },
+      {
+       "w": "loops",
+       "t": 1.6,
+       "e": 2.06
+      },
+      {
+       "w": "for",
+       "t": 2.06,
+       "e": 2.48
+      },
+      {
+       "w": "generating",
+       "t": 2.48,
+       "e": 2.78
+      },
+      {
+       "w": "code.",
+       "t": 2.78,
+       "e": 3.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Ergo works directly inside Claude Code, Codex, and Kiro.",
+     "file": "gs073/vo/b_b1_851f7347c2_p105.mp3",
+     "dur": 4.211,
+     "words": [
+      {
+       "w": "Urgo",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "works",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "directly",
+       "t": 0.38,
+       "e": 0.68
+      },
+      {
+       "w": "inside",
+       "t": 0.68,
+       "e": 1.22
+      },
+      {
+       "w": "Cloud",
+       "t": 1.22,
+       "e": 1.66
+      },
+      {
+       "w": "Code,",
+       "t": 1.66,
+       "e": 2.06
+      },
+      {
+       "w": "CodeX,",
+       "t": 2.48,
+       "e": 2.94
+      },
+      {
+       "w": "and",
+       "t": 3.28,
+       "e": 3.42
+      },
+      {
+       "w": "Kiro.",
+       "t": 3.42,
+       "e": 3.72
+      }
+     ]
+    },
+    {
+     "text": "Run it inside an agent loop instead of one raw prompt.",
+     "file": "gs073/vo/b_b2_1f826aea02_p105.mp3",
+     "dur": 3.506,
+     "words": [
+      {
+       "w": "run",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "it",
+       "t": 0.1,
+       "e": 0.2
+      },
+      {
+       "w": "inside",
+       "t": 0.2,
+       "e": 0.5
+      },
+      {
+       "w": "an",
+       "t": 0.5,
+       "e": 0.74
+      },
+      {
+       "w": "agent",
+       "t": 0.74,
+       "e": 0.98
+      },
+      {
+       "w": "loop",
+       "t": 0.98,
+       "e": 1.3
+      },
+      {
+       "w": "instead",
+       "t": 1.3,
+       "e": 1.92
+      },
+      {
+       "w": "of",
+       "t": 1.92,
+       "e": 2.12
+      },
+      {
+       "w": "one",
+       "t": 2.12,
+       "e": 2.38
+      },
+      {
+       "w": "raw",
+       "t": 2.38,
+       "e": 2.64
+      },
+      {
+       "w": "prompt.",
+       "t": 2.64,
+       "e": 2.96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Provide text and code only.",
+     "file": "gs073/vo/c_b1_633ae46d9b_p105.mp3",
+     "dur": 1.885,
+     "words": [
+      {
+       "w": "provide",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "text",
+       "t": 0.2,
+       "e": 0.52
+      },
+      {
+       "w": "and",
+       "t": 0.52,
+       "e": 0.94
+      },
+      {
+       "w": "code",
+       "t": 0.94,
+       "e": 1.16
+      },
+      {
+       "w": "only.",
+       "t": 1.16,
+       "e": 1.46
+      }
+     ]
+    },
+    {
+     "text": "Ergo cannot read screenshots, charts, or UI mockups.",
+     "file": "gs073/vo/c_b2_2b19c17cf4_p105.mp3",
+     "dur": 3.796,
+     "words": [
+      {
+       "w": "Urgo",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "can",
+       "t": 0.16,
+       "e": 0.34
+      },
+      {
+       "w": "not",
+       "t": 0.34,
+       "e": 0.56
+      },
+      {
+       "w": "read",
+       "t": 0.56,
+       "e": 0.74
+      },
+      {
+       "w": "screenshots,",
+       "t": 0.74,
+       "e": 1.18
+      },
+      {
+       "w": "charts,",
+       "t": 1.72,
+       "e": 1.98
+      },
+      {
+       "w": "or",
+       "t": 2.46,
+       "e": 2.56
+      },
+      {
+       "w": "UI",
+       "t": 2.56,
+       "e": 2.72
+      },
+      {
+       "w": "mockups.",
+       "t": 2.72,
+       "e": 3.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Access Ergo on Bedrock or serve the open weights with vLLM.",
+     "file": "gs073/vo/d_b1_9d88123b4c_p105.mp3",
+     "dur": 3.756,
+     "words": [
+      {
+       "w": "Access",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "Ergo",
+       "t": 0.22,
+       "e": 0.56
+      },
+      {
+       "w": "on",
+       "t": 0.56,
+       "e": 0.74
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.74,
+       "e": 1.18
+      },
+      {
+       "w": "or",
+       "t": 1.18,
+       "e": 1.46
+      },
+      {
+       "w": "serve",
+       "t": 1.46,
+       "e": 1.66
+      },
+      {
+       "w": "the",
+       "t": 1.66,
+       "e": 1.84
+      },
+      {
+       "w": "open",
+       "t": 1.84,
+       "e": 2.06
+      },
+      {
+       "w": "weights",
+       "t": 2.06,
+       "e": 2.34
+      },
+      {
+       "w": "with",
+       "t": 2.34,
+       "e": 2.78
+      },
+      {
+       "w": "VLLM.",
+       "t": 2.78,
+       "e": 3.4
+      }
+     ]
+    },
+    {
+     "text": "Automated agent verification keeps your generated code reliable.",
+     "file": "gs073/vo/d_b2_faabbe3b2c_p105.mp3",
+     "dur": 3.774,
+     "words": [
+      {
+       "w": "Automated",
+       "t": 0.0,
+       "e": 0.4
+      },
+      {
+       "w": "agent",
+       "t": 0.4,
+       "e": 0.62
+      },
+      {
+       "w": "verification",
+       "t": 0.62,
+       "e": 1.14
+      },
+      {
+       "w": "keeps",
+       "t": 1.14,
+       "e": 1.9
+      },
+      {
+       "w": "your",
+       "t": 1.9,
+       "e": 2.1
+      },
+      {
+       "w": "generated",
+       "t": 2.1,
+       "e": 2.5
+      },
+      {
+       "w": "code",
+       "t": 2.5,
+       "e": 2.78
+      },
+      {
+       "w": "reliable.",
+       "t": 2.78,
+       "e": 3.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs073/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

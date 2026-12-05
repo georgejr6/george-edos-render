@@ -1,0 +1,422 @@
+{
+ "id": "gs074",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Spreadsheet analysis takes too much manual work.",
+     "file": "gs074/vo/a_b1_d72fca2c6e_p105.mp3",
+     "dur": 3.029,
+     "words": [
+      {
+       "w": "Spreadsheet",
+       "t": 0.0,
+       "e": 0.34
+      },
+      {
+       "w": "analysis",
+       "t": 0.34,
+       "e": 0.62
+      },
+      {
+       "w": "takes",
+       "t": 0.62,
+       "e": 1.22
+      },
+      {
+       "w": "too",
+       "t": 1.22,
+       "e": 1.56
+      },
+      {
+       "w": "much",
+       "t": 1.56,
+       "e": 1.82
+      },
+      {
+       "w": "manual",
+       "t": 1.82,
+       "e": 2.22
+      },
+      {
+       "w": "work.",
+       "t": 2.22,
+       "e": 2.56
+      }
+     ]
+    },
+    {
+     "text": "You can hand the entire file straight to ChatGPT.",
+     "file": "gs074/vo/a_b2_1089b72a2e_p105.mp3",
+     "dur": 3.374,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "can",
+       "t": 0.04,
+       "e": 0.12
+      },
+      {
+       "w": "hand",
+       "t": 0.12,
+       "e": 0.32
+      },
+      {
+       "w": "the",
+       "t": 0.32,
+       "e": 0.46
+      },
+      {
+       "w": "entire",
+       "t": 0.46,
+       "e": 0.8
+      },
+      {
+       "w": "file",
+       "t": 0.8,
+       "e": 1.1
+      },
+      {
+       "w": "straight",
+       "t": 1.1,
+       "e": 1.58
+      },
+      {
+       "w": "to",
+       "t": 1.58,
+       "e": 1.92
+      },
+      {
+       "w": "Chad",
+       "t": 1.92,
+       "e": 2.32
+      },
+      {
+       "w": "GPT.",
+       "t": 2.32,
+       "e": 2.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Upload a C S V or Excel file to ChatGPT.",
+     "file": "gs074/vo/b_b1_1c4a5d26b0_p105.mp3",
+     "dur": 4.283,
+     "words": [
+      {
+       "w": "Upload",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "AC",
+       "t": 0.26,
+       "e": 0.62
+      },
+      {
+       "w": "-SV",
+       "t": 0.62,
+       "e": 1.44
+      },
+      {
+       "w": "or",
+       "t": 1.44,
+       "e": 1.86
+      },
+      {
+       "w": "Excel",
+       "t": 1.86,
+       "e": 2.16
+      },
+      {
+       "w": "file",
+       "t": 2.16,
+       "e": 2.54
+      },
+      {
+       "w": "to",
+       "t": 2.54,
+       "e": 3.04
+      },
+      {
+       "w": "chat",
+       "t": 3.04,
+       "e": 3.2
+      },
+      {
+       "w": "GPT.",
+       "t": 3.2,
+       "e": 3.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Ask questions about it in plain words.",
+     "file": "gs074/vo/c_b1_dd93300c2f_p105.mp3",
+     "dur": 2.044,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "questions",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "about",
+       "t": 0.4,
+       "e": 0.66
+      },
+      {
+       "w": "it",
+       "t": 0.66,
+       "e": 0.8
+      },
+      {
+       "w": "and",
+       "t": 0.8,
+       "e": 0.94
+      },
+      {
+       "w": "plain",
+       "t": 0.94,
+       "e": 1.14
+      },
+      {
+       "w": "words.",
+       "t": 1.14,
+       "e": 1.44
+      }
+     ]
+    },
+    {
+     "text": "For example, ask which month had the most sales.",
+     "file": "gs074/vo/c_b2_1c5faa7d5d_p105.mp3",
+     "dur": 2.738,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "example,",
+       "t": 0.08,
+       "e": 0.34
+      },
+      {
+       "w": "ask",
+       "t": 0.82,
+       "e": 1.1
+      },
+      {
+       "w": "which",
+       "t": 1.1,
+       "e": 1.24
+      },
+      {
+       "w": "month",
+       "t": 1.24,
+       "e": 1.46
+      },
+      {
+       "w": "had",
+       "t": 1.46,
+       "e": 1.62
+      },
+      {
+       "w": "the",
+       "t": 1.62,
+       "e": 1.7
+      },
+      {
+       "w": "most",
+       "t": 1.7,
+       "e": 1.84
+      },
+      {
+       "w": "sales.",
+       "t": 1.84,
+       "e": 2.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "ChatGPT can make charts directly from your data.",
+     "file": "gs074/vo/d_b1_c1883ea140_p105.mp3",
+     "dur": 3.216,
+     "words": [
+      {
+       "w": "Chat",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "GPT",
+       "t": 0.16,
+       "e": 0.64
+      },
+      {
+       "w": "can",
+       "t": 0.64,
+       "e": 1.18
+      },
+      {
+       "w": "make",
+       "t": 1.18,
+       "e": 1.3
+      },
+      {
+       "w": "charts",
+       "t": 1.3,
+       "e": 1.52
+      },
+      {
+       "w": "directly",
+       "t": 1.52,
+       "e": 2.06
+      },
+      {
+       "w": "for",
+       "t": 2.06,
+       "e": 2.44
+      },
+      {
+       "w": "the",
+       "t": 2.44,
+       "e": 2.52
+      },
+      {
+       "w": "data.",
+       "t": 2.52,
+       "e": 2.72
+      }
+     ]
+    },
+    {
+     "text": "Get your answers without writing a single formula.",
+     "file": "gs074/vo/d_b2_f2611dc106_p105.mp3",
+     "dur": 2.848,
+     "words": [
+      {
+       "w": "Get",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "your",
+       "t": 0.1,
+       "e": 0.2
+      },
+      {
+       "w": "answers",
+       "t": 0.2,
+       "e": 0.48
+      },
+      {
+       "w": "without",
+       "t": 0.48,
+       "e": 0.76
+      },
+      {
+       "w": "writing",
+       "t": 0.76,
+       "e": 1.34
+      },
+      {
+       "w": "a",
+       "t": 1.34,
+       "e": 1.64
+      },
+      {
+       "w": "single",
+       "t": 1.64,
+       "e": 1.94
+      },
+      {
+       "w": "formula.",
+       "t": 1.94,
+       "e": 2.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs074/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.695,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.58
+      },
+      {
+       "w": "AI",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "tutorial",
+       "t": 0.88,
+       "e": 1.42
+      },
+      {
+       "w": "every",
+       "t": 1.42,
+       "e": 2.0
+      },
+      {
+       "w": "day.",
+       "t": 2.0,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

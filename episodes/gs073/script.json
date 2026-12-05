@@ -1,0 +1,133 @@
+{
+ "id": "gs073",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo Correctly",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Never trust a single attempt from Amazon Ergo.",
+    "Amazon advises test-and-verify loops for generating code."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO TIP",
+    "line1": "Stop Trusting",
+    "line2": "A Single Attempt",
+    "sub": ""
+   },
+   "red": [
+    "Never"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Ergo works directly inside Claude Code, Codex, and Kiro.",
+    "Run it inside an agent loop instead of one raw prompt."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Trust a single attempt at generating code",
+     "beat": 0,
+     "label": "BAD"
+    },
+    "good": {
+     "t": "Run test-and-verify agent loops",
+     "beat": 1,
+     "label": "GOOD"
+    }
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Provide text and code only.",
+    "Ergo cannot read screenshots, charts, or UI mockups."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Run pytest and verify failing tests in auth.py",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "pytest tests/test_auth.py",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Text only: no mockups",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "cannot"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Access Ergo on Bedrock or serve the open weights with vLLM.",
+    "Automated agent verification keeps your generated code reliable."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Ergo Code",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Run Tests",
+      "s": "",
+      "beat": 1
+     },
+     {
+      "t": "Verify Loop",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Use Amazon Ergo in Claude Code, Codex or Kiro",
+ "angle": "mistake",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

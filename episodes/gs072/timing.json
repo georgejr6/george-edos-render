@@ -1,0 +1,489 @@
+{
+ "id": "gs072",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Claude mixes up instructions and data when prompts run together.",
+     "file": "gs072/vo/a_b1_3aecfabc95_p105.mp3",
+     "dur": 3.626,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "mixes",
+       "t": 0.14,
+       "e": 0.36
+      },
+      {
+       "w": "up",
+       "t": 0.36,
+       "e": 0.62
+      },
+      {
+       "w": "instructions",
+       "t": 0.62,
+       "e": 0.98
+      },
+      {
+       "w": "and",
+       "t": 0.98,
+       "e": 1.58
+      },
+      {
+       "w": "data",
+       "t": 1.58,
+       "e": 1.86
+      },
+      {
+       "w": "when",
+       "t": 1.86,
+       "e": 2.32
+      },
+      {
+       "w": "prompts",
+       "t": 2.32,
+       "e": 2.6
+      },
+      {
+       "w": "run",
+       "t": 2.6,
+       "e": 2.8
+      },
+      {
+       "w": "together.",
+       "t": 2.8,
+       "e": 3.08
+      }
+     ]
+    },
+    {
+     "text": "Anthropic recommends XML tags to separate the parts of your prompt.",
+     "file": "gs072/vo/a_b2_ef9dcecce0_p105.mp3",
+     "dur": 4.204,
+     "words": [
+      {
+       "w": "Anthropic",
+       "t": 0.0,
+       "e": 0.4
+      },
+      {
+       "w": "recommends",
+       "t": 0.4,
+       "e": 0.76
+      },
+      {
+       "w": "XML",
+       "t": 0.76,
+       "e": 1.34
+      },
+      {
+       "w": "tags",
+       "t": 1.34,
+       "e": 1.86
+      },
+      {
+       "w": "to",
+       "t": 1.86,
+       "e": 2.32
+      },
+      {
+       "w": "separate",
+       "t": 2.32,
+       "e": 2.64
+      },
+      {
+       "w": "the",
+       "t": 2.64,
+       "e": 3.04
+      },
+      {
+       "w": "parts",
+       "t": 3.04,
+       "e": 3.26
+      },
+      {
+       "w": "of",
+       "t": 3.26,
+       "e": 3.42
+      },
+      {
+       "w": "your",
+       "t": 3.42,
+       "e": 3.5
+      },
+      {
+       "w": "prompt.",
+       "t": 3.5,
+       "e": 3.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Put the document inside document tags.",
+     "file": "gs072/vo/b_b1_5ade139b43_p105.mp3",
+     "dur": 2.576,
+     "words": [
+      {
+       "w": "with",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "the",
+       "t": 0.08,
+       "e": 0.12
+      },
+      {
+       "w": "document",
+       "t": 0.12,
+       "e": 0.5
+      },
+      {
+       "w": "inside",
+       "t": 0.5,
+       "e": 0.92
+      },
+      {
+       "w": "document",
+       "t": 0.92,
+       "e": 1.6
+      },
+      {
+       "w": "tags.",
+       "t": 1.6,
+       "e": 1.96
+      }
+     ]
+    },
+    {
+     "text": "Keep the content contained inside those tags.",
+     "file": "gs072/vo/b_b2_e7ef146161_p105.mp3",
+     "dur": 2.796,
+     "words": [
+      {
+       "w": "Keep",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "the",
+       "t": 0.08,
+       "e": 0.18
+      },
+      {
+       "w": "content",
+       "t": 0.18,
+       "e": 0.58
+      },
+      {
+       "w": "contained",
+       "t": 0.58,
+       "e": 0.94
+      },
+      {
+       "w": "inside",
+       "t": 0.94,
+       "e": 1.44
+      },
+      {
+       "w": "those",
+       "t": 1.44,
+       "e": 1.86
+      },
+      {
+       "w": "tags.",
+       "t": 1.86,
+       "e": 2.16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Put the task outside the document tags.",
+     "file": "gs072/vo/c_b1_6280ab9264_p105.mp3",
+     "dur": 2.567,
+     "words": [
+      {
+       "w": "Put",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "the",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "task",
+       "t": 0.14,
+       "e": 0.42
+      },
+      {
+       "w": "outside",
+       "t": 0.42,
+       "e": 0.88
+      },
+      {
+       "w": "the",
+       "t": 0.88,
+       "e": 1.34
+      },
+      {
+       "w": "document",
+       "t": 1.34,
+       "e": 1.62
+      },
+      {
+       "w": "tags.",
+       "t": 1.62,
+       "e": 1.98
+      }
+     ]
+    },
+    {
+     "text": "Write your instruction separately so Claude sees the instruction clearly.",
+     "file": "gs072/vo/c_b2_b6d14456a1_p105.mp3",
+     "dur": 4.395,
+     "words": [
+      {
+       "w": "Write",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "your",
+       "t": 0.1,
+       "e": 0.2
+      },
+      {
+       "w": "instruction",
+       "t": 0.2,
+       "e": 0.5
+      },
+      {
+       "w": "separately",
+       "t": 0.5,
+       "e": 1.26
+      },
+      {
+       "w": "so",
+       "t": 1.26,
+       "e": 1.82
+      },
+      {
+       "w": "Claude",
+       "t": 1.82,
+       "e": 2.26
+      },
+      {
+       "w": "sees",
+       "t": 2.26,
+       "e": 2.84
+      },
+      {
+       "w": "the",
+       "t": 2.84,
+       "e": 3.04
+      },
+      {
+       "w": "instruction",
+       "t": 3.04,
+       "e": 3.32
+      },
+      {
+       "w": "clearly.",
+       "t": 3.32,
+       "e": 3.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Clear separation stops Claude from mixing up your instructions and your data.",
+     "file": "gs072/vo/d_b1_12423a0df4_p105.mp3",
+     "dur": 3.929,
+     "words": [
+      {
+       "w": "Clear",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "separation",
+       "t": 0.12,
+       "e": 0.48
+      },
+      {
+       "w": "stops",
+       "t": 0.48,
+       "e": 0.96
+      },
+      {
+       "w": "clawed",
+       "t": 0.96,
+       "e": 1.52
+      },
+      {
+       "w": "from",
+       "t": 1.52,
+       "e": 1.62
+      },
+      {
+       "w": "mixing",
+       "t": 1.62,
+       "e": 1.82
+      },
+      {
+       "w": "up",
+       "t": 1.82,
+       "e": 2.06
+      },
+      {
+       "w": "your",
+       "t": 2.06,
+       "e": 2.16
+      },
+      {
+       "w": "instructions",
+       "t": 2.16,
+       "e": 2.48
+      },
+      {
+       "w": "and",
+       "t": 2.48,
+       "e": 3.14
+      },
+      {
+       "w": "your",
+       "t": 3.14,
+       "e": 3.24
+      },
+      {
+       "w": "data.",
+       "t": 3.24,
+       "e": 3.42
+      }
+     ]
+    },
+    {
+     "text": "The boundaries keep your prompts consistent and structured.",
+     "file": "gs072/vo/d_b2_066f60054e_p105.mp3",
+     "dur": 2.801,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "boundaries",
+       "t": 0.04,
+       "e": 0.26
+      },
+      {
+       "w": "keep",
+       "t": 0.26,
+       "e": 0.68
+      },
+      {
+       "w": "your",
+       "t": 0.68,
+       "e": 0.82
+      },
+      {
+       "w": "problems",
+       "t": 0.82,
+       "e": 1.08
+      },
+      {
+       "w": "consistent",
+       "t": 1.08,
+       "e": 1.58
+      },
+      {
+       "w": "and",
+       "t": 1.58,
+       "e": 1.98
+      },
+      {
+       "w": "structured.",
+       "t": 1.98,
+       "e": 2.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs072/vo/end_b1_8acd70267c_p105.mp3",
+     "dur": 2.587,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.56
+      },
+      {
+       "w": "cloud",
+       "t": 0.56,
+       "e": 0.82
+      },
+      {
+       "w": "tutorial,",
+       "t": 0.82,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 1.88
+      },
+      {
+       "w": "day.",
+       "t": 1.88,
+       "e": 2.12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

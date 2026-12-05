@@ -1,0 +1,158 @@
+{
+ "id": "gs076",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Deploy Amazon Ergo Open Weights",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon released its first open-weight model, Ergo.",
+    "Here are three things you need to know."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO",
+    "line1": "Open Weights",
+    "line2": "Built For Code",
+    "sub": ""
+   },
+   "red": [
+    "open-weight"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "First, Ergo is free for commercial use on Hugging Face.",
+    "It uses a mixture-of-experts design with 55 billion active parameters per token."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Architecture",
+    "items": [
+     {
+      "t": "Free commercial license",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "1.1T total parameters",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "55B active per token",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "1. Hugging Face weights",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Second, it is built for agentic coding.",
+    "It supports a one-million-token context window and 128,000 output tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Coding Specs",
+    "items": [
+     {
+      "t": "1M token context",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "128k output tokens",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Top US open-weight code",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "2. Agentic coding",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Third, run it on Amazon Bedrock or SageMaker.",
+    "On Trainium3 chips, it runs at over 400 output tokens per second."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Bedrock Deployment",
+    "items": [
+     {
+      "t": "Bedrock and SageMaker",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "$1 input / $3 output",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": ">400 tokens/sec Trainium3",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "3. Managed Bedrock run",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo is and why it matters",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

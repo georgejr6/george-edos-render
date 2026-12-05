@@ -1,0 +1,136 @@
+{
+ "id": "gs072",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Structure Claude Prompts With XML",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude mixes up instructions and data when prompts run together.",
+    "Anthropic recommends XML tags to separate the parts of your prompt."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "SEPARATE PROMPT",
+    "line2": "WITH XML TAGS",
+    "sub": ""
+   },
+   "red": [
+    "mixes",
+    "up"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Put the document inside document tags.",
+    "Keep the content contained inside those tags."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "<document>",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Annual financial results and project notes.",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "<document>",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Isolate data",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Put the task outside the document tags.",
+    "Write your instruction separately so Claude sees the instruction clearly."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Summarize the key findings.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Clear separation stops Claude from mixing up your instructions and your data.",
+    "The boundaries keep your prompts consistent and structured."
+   ],
+   "card": {
+    "type": "list",
+    "title": "PROMPT STRUCTURE",
+    "items": [
+     {
+      "t": "Document inside tags",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Task outside tags",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No mixed instructions",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Use XML tags in Claude prompts",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

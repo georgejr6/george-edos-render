@@ -1,0 +1,140 @@
+{
+ "id": "gs074",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Analyze Spreadsheets With ChatGPT",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Spreadsheet analysis takes too much manual work.",
+    "You can hand the entire file straight to ChatGPT."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Analyze Data",
+    "line2": "Without Formulas",
+    "sub": ""
+   },
+   "red": [
+    "manual work",
+    "entire file"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Upload a C S V or Excel file to ChatGPT."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "upload sales_data.csv",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "CSV or Excel file",
+     "beat": 0,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "C S V",
+    "Excel"
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Ask questions about it in plain words.",
+    "For example, ask which month had the most sales."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Which month had the most sales?",
+      "beat": 1
+     }
+    ]
+   },
+   "red": [
+    "plain words",
+    "most sales"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "ChatGPT can make charts directly from your data.",
+    "Get your answers without writing a single formula."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "c",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Make a chart from this data",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Data charts",
+     "beat": 0,
+     "tone": "green"
+    },
+    {
+     "text": "Plain language",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "make charts",
+    "without writing"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Analyze a spreadsheet with ChatGPT",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}
