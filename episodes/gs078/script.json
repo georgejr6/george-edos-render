@@ -1,0 +1,145 @@
+{
+ "id": "gs078",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo on Bedrock",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Bedrock API calls to Amazon Ergo will fail by default.",
+    "Calling the base model ID directly throws an immediate error."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "BEDROCK TIP",
+    "line1": "RUN AMAZON ERGO",
+    "line2": "WITHOUT ERRORS",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Base ID fails",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "fail",
+    "error"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Tip one: never pass amazon dot ergo dash one dot zero.",
+    "Use a cross-Region profile like global dot amazon dot ergo dash one dot zero."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "modelId='amazon.ergo-1.0'",
+     "beat": 0,
+     "label": "FAILS"
+    },
+    "good": {
+     "t": "modelId='global.amazon.ergo-1.0'",
+     "beat": 1,
+     "label": "WORKS"
+    }
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Tip two: call Bedrock Runtime's converse method in boto three.",
+    "This routes requests properly across regions."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "bedrock.converse(",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "  modelId='global.amazon.ergo-1.0',",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "  messages=messages)",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tip three: Ergo's reply can start with a reasoning block.",
+    "Always extract the text block instead of reading the first block directly."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Response Handling",
+    "items": [
+     {
+      "t": "Block 0: reasoning",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "Read text block directly",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "You get a one-million-token context window for one dollar per million input tokens."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "ERGO READY",
+    "line1": "1M TOKEN CONTEXT",
+    "line2": "$1 PER M TOKENS",
+    "sub": ""
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Run Amazon Ergo on Bedrock in minutes",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

@@ -1,0 +1,529 @@
+{
+ "id": "gs080",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Running Amazon Ergo locally requires massive hardware.",
+     "file": "gs080/vo/a_b1_6bd19c2a3d_p105.mp3",
+     "dur": 3.273,
+     "words": [
+      {
+       "w": "Running",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "Amazon",
+       "t": 0.14,
+       "e": 0.46
+      },
+      {
+       "w": "Ergo",
+       "t": 0.46,
+       "e": 1.04
+      },
+      {
+       "w": "locally",
+       "t": 1.04,
+       "e": 1.46
+      },
+      {
+       "w": "requires",
+       "t": 1.46,
+       "e": 1.86
+      },
+      {
+       "w": "massive",
+       "t": 1.86,
+       "e": 2.3
+      },
+      {
+       "w": "hardware.",
+       "t": 2.3,
+       "e": 2.66
+      }
+     ]
+    },
+    {
+     "text": "Amazon released its first open-weight model with 1.1 trillion parameters.",
+     "file": "gs080/vo/a_b2_6753a8bf38_p105.mp3",
+     "dur": 4.627,
+     "words": [
+      {
+       "w": "Amazon",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "released",
+       "t": 0.2,
+       "e": 0.54
+      },
+      {
+       "w": "its",
+       "t": 0.54,
+       "e": 0.82
+      },
+      {
+       "w": "first",
+       "t": 0.82,
+       "e": 1.08
+      },
+      {
+       "w": "open",
+       "t": 1.08,
+       "e": 1.44
+      },
+      {
+       "w": "weight",
+       "t": 1.44,
+       "e": 1.72
+      },
+      {
+       "w": "model",
+       "t": 1.72,
+       "e": 2.06
+      },
+      {
+       "w": "with",
+       "t": 2.06,
+       "e": 2.4
+      },
+      {
+       "w": "1",
+       "t": 2.4,
+       "e": 2.64
+      },
+      {
+       "w": ".1",
+       "t": 2.64,
+       "e": 3.28
+      },
+      {
+       "w": "trillion",
+       "t": 3.28,
+       "e": 3.6
+      },
+      {
+       "w": "parameters.",
+       "t": 3.6,
+       "e": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Tip one. Grab the weights from Hugging Face.",
+     "file": "gs080/vo/b_b1_d46bb62b52_p105.mp3",
+     "dur": 2.583,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "1",
+       "t": 0.08,
+       "e": 0.28
+      },
+      {
+       "w": "Grab",
+       "t": 0.28,
+       "e": 0.86
+      },
+      {
+       "w": "the",
+       "t": 0.86,
+       "e": 1.04
+      },
+      {
+       "w": "weights",
+       "t": 1.04,
+       "e": 1.22
+      },
+      {
+       "w": "from",
+       "t": 1.22,
+       "e": 1.42
+      },
+      {
+       "w": "hugging",
+       "t": 1.42,
+       "e": 1.64
+      },
+      {
+       "w": "face.",
+       "t": 1.64,
+       "e": 1.96
+      }
+     ]
+    },
+    {
+     "text": "The files are free and allow commercial use.",
+     "file": "gs080/vo/b_b2_6d56d5b94e_p105.mp3",
+     "dur": 2.339,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "files",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "are",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "free",
+       "t": 0.38,
+       "e": 0.64
+      },
+      {
+       "w": "and",
+       "t": 0.64,
+       "e": 0.96
+      },
+      {
+       "w": "allow",
+       "t": 0.96,
+       "e": 1.16
+      },
+      {
+       "w": "commercial",
+       "t": 1.16,
+       "e": 1.44
+      },
+      {
+       "w": "use.",
+       "t": 1.44,
+       "e": 1.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Tip two. Budget your memory before hosting.",
+     "file": "gs080/vo/c_b1_bbc7eb9519_p105.mp3",
+     "dur": 2.748,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "2.",
+       "t": 0.08,
+       "e": 0.3
+      },
+      {
+       "w": "Budget",
+       "t": 0.64,
+       "e": 0.9
+      },
+      {
+       "w": "your",
+       "t": 0.9,
+       "e": 1.08
+      },
+      {
+       "w": "memory",
+       "t": 1.08,
+       "e": 1.32
+      },
+      {
+       "w": "before",
+       "t": 1.32,
+       "e": 1.86
+      },
+      {
+       "w": "hosting.",
+       "t": 1.86,
+       "e": 2.32
+      }
+     ]
+    },
+    {
+     "text": "Only 55 billion parameters activate per token, but storing the full model requires serious GPU memory.",
+     "file": "gs080/vo/c_b2_e11945c0fc_p105.mp3",
+     "dur": 6.765,
+     "words": [
+      {
+       "w": "Only",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "55",
+       "t": 0.16,
+       "e": 0.48
+      },
+      {
+       "w": "billion",
+       "t": 0.48,
+       "e": 1.04
+      },
+      {
+       "w": "parameters",
+       "t": 1.04,
+       "e": 1.5
+      },
+      {
+       "w": "activate",
+       "t": 1.5,
+       "e": 1.98
+      },
+      {
+       "w": "per",
+       "t": 1.98,
+       "e": 2.3
+      },
+      {
+       "w": "token,",
+       "t": 2.3,
+       "e": 2.64
+      },
+      {
+       "w": "but",
+       "t": 3.08,
+       "e": 3.2
+      },
+      {
+       "w": "storing",
+       "t": 3.2,
+       "e": 3.48
+      },
+      {
+       "w": "the",
+       "t": 3.48,
+       "e": 3.68
+      },
+      {
+       "w": "full",
+       "t": 3.68,
+       "e": 3.9
+      },
+      {
+       "w": "model",
+       "t": 3.9,
+       "e": 4.22
+      },
+      {
+       "w": "requires",
+       "t": 4.22,
+       "e": 4.78
+      },
+      {
+       "w": "serious",
+       "t": 4.78,
+       "e": 5.42
+      },
+      {
+       "w": "GPU",
+       "t": 5.42,
+       "e": 5.8
+      },
+      {
+       "w": "memory.",
+       "t": 5.8,
+       "e": 6.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Tip three. Test it on Amazon Bedrock first.",
+     "file": "gs080/vo/d_b1_2a300b9db4_p105.mp3",
+     "dur": 2.88,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "3.",
+       "t": 0.08,
+       "e": 0.4
+      },
+      {
+       "w": "Test",
+       "t": 0.76,
+       "e": 0.96
+      },
+      {
+       "w": "on",
+       "t": 0.96,
+       "e": 1.12
+      },
+      {
+       "w": "Amazon",
+       "t": 1.12,
+       "e": 1.42
+      },
+      {
+       "w": "Bedrock",
+       "t": 1.42,
+       "e": 2.04
+      },
+      {
+       "w": "first.",
+       "t": 2.04,
+       "e": 2.36
+      }
+     ]
+    },
+    {
+     "text": "You get the full one-million-token context window without managing the infrastructure.",
+     "file": "gs080/vo/d_b2_01f259ef04_p105.mp3",
+     "dur": 5.049,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "the",
+       "t": 0.14,
+       "e": 0.22
+      },
+      {
+       "w": "full",
+       "t": 0.22,
+       "e": 0.54
+      },
+      {
+       "w": "1",
+       "t": 0.54,
+       "e": 1.02
+      },
+      {
+       "w": "million",
+       "t": 1.02,
+       "e": 1.22
+      },
+      {
+       "w": "token",
+       "t": 1.22,
+       "e": 1.6
+      },
+      {
+       "w": "context",
+       "t": 1.6,
+       "e": 2.24
+      },
+      {
+       "w": "window",
+       "t": 2.24,
+       "e": 2.7
+      },
+      {
+       "w": "without",
+       "t": 2.7,
+       "e": 3.22
+      },
+      {
+       "w": "managing",
+       "t": 3.22,
+       "e": 3.78
+      },
+      {
+       "w": "the",
+       "t": 3.78,
+       "e": 4.04
+      },
+      {
+       "w": "infrastructure.",
+       "t": 4.04,
+       "e": 4.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs080/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.96
+      },
+      {
+       "w": "Ergo",
+       "t": 0.96,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "every",
+       "t": 1.74,
+       "e": 2.34
+      },
+      {
+       "w": "day.",
+       "t": 2.34,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

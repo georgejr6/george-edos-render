@@ -1,0 +1,474 @@
+{
+ "id": "gs079",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Your questions often require up-to-date facts.",
+     "file": "gs079/vo/a_b1_486a9abb4a_p105.mp3",
+     "dur": 2.676,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "questions",
+       "t": 0.06,
+       "e": 0.38
+      },
+      {
+       "w": "often",
+       "t": 0.38,
+       "e": 0.86
+      },
+      {
+       "w": "require",
+       "t": 0.86,
+       "e": 1.22
+      },
+      {
+       "w": "up",
+       "t": 1.22,
+       "e": 1.52
+      },
+      {
+       "w": "-to",
+       "t": 1.52,
+       "e": 1.62
+      },
+      {
+       "w": "-date",
+       "t": 1.62,
+       "e": 1.72
+      },
+      {
+       "w": "facts.",
+       "t": 1.72,
+       "e": 2.06
+      }
+     ]
+    },
+    {
+     "text": "ChatGPT can search the web for recent information.",
+     "file": "gs079/vo/a_b2_1d8ad66dd8_p105.mp3",
+     "dur": 3.273,
+     "words": [
+      {
+       "w": "ChatGPT",
+       "t": 0.0,
+       "e": 0.56
+      },
+      {
+       "w": "can",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "search",
+       "t": 0.94,
+       "e": 1.2
+      },
+      {
+       "w": "the",
+       "t": 1.2,
+       "e": 1.4
+      },
+      {
+       "w": "web",
+       "t": 1.4,
+       "e": 1.64
+      },
+      {
+       "w": "for",
+       "t": 1.64,
+       "e": 2.08
+      },
+      {
+       "w": "recent",
+       "t": 2.08,
+       "e": 2.32
+      },
+      {
+       "w": "information.",
+       "t": 2.32,
+       "e": 2.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Ask a question that requires fresh details.",
+     "file": "gs079/vo/b_b1_5870ee52f3_p105.mp3",
+     "dur": 2.897,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "a",
+       "t": 0.14,
+       "e": 0.22
+      },
+      {
+       "w": "question",
+       "t": 0.22,
+       "e": 0.56
+      },
+      {
+       "w": "that",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "requires",
+       "t": 0.94,
+       "e": 1.2
+      },
+      {
+       "w": "fresh",
+       "t": 1.2,
+       "e": 1.74
+      },
+      {
+       "w": "details.",
+       "t": 1.74,
+       "e": 2.22
+      }
+     ]
+    },
+    {
+     "text": "ChatGPT searches the web to find current facts.",
+     "file": "gs079/vo/b_b2_c28628c752_p105.mp3",
+     "dur": 3.688,
+     "words": [
+      {
+       "w": "ChadGPT",
+       "t": 0.0,
+       "e": 0.54
+      },
+      {
+       "w": "searches",
+       "t": 0.54,
+       "e": 1.38
+      },
+      {
+       "w": "the",
+       "t": 1.38,
+       "e": 1.62
+      },
+      {
+       "w": "web",
+       "t": 1.62,
+       "e": 1.84
+      },
+      {
+       "w": "to",
+       "t": 1.84,
+       "e": 2.22
+      },
+      {
+       "w": "find",
+       "t": 2.22,
+       "e": 2.46
+      },
+      {
+       "w": "current",
+       "t": 2.46,
+       "e": 2.74
+      },
+      {
+       "w": "facts.",
+       "t": 2.74,
+       "e": 3.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Answers from search include links to the sources.",
+     "file": "gs079/vo/c_b1_45aa4ef84b_p105.mp3",
+     "dur": 3.129,
+     "words": [
+      {
+       "w": "Answers",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "from",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "search",
+       "t": 0.38,
+       "e": 0.6
+      },
+      {
+       "w": "include",
+       "t": 0.6,
+       "e": 1.12
+      },
+      {
+       "w": "links",
+       "t": 1.12,
+       "e": 1.66
+      },
+      {
+       "w": "to",
+       "t": 1.66,
+       "e": 2.16
+      },
+      {
+       "w": "the",
+       "t": 2.16,
+       "e": 2.24
+      },
+      {
+       "w": "sources.",
+       "t": 2.24,
+       "e": 2.46
+      }
+     ]
+    },
+    {
+     "text": "Click the sources to check the facts before you use them.",
+     "file": "gs079/vo/c_b2_5a78fe8b36_p105.mp3",
+     "dur": 2.601,
+     "words": [
+      {
+       "w": "Click",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "the",
+       "t": 0.1,
+       "e": 0.22
+      },
+      {
+       "w": "sources",
+       "t": 0.22,
+       "e": 0.46
+      },
+      {
+       "w": "to",
+       "t": 0.46,
+       "e": 0.84
+      },
+      {
+       "w": "check",
+       "t": 0.84,
+       "e": 0.98
+      },
+      {
+       "w": "the",
+       "t": 0.98,
+       "e": 1.14
+      },
+      {
+       "w": "facts",
+       "t": 1.14,
+       "e": 1.32
+      },
+      {
+       "w": "before",
+       "t": 1.32,
+       "e": 1.74
+      },
+      {
+       "w": "you",
+       "t": 1.74,
+       "e": 1.9
+      },
+      {
+       "w": "use",
+       "t": 1.9,
+       "e": 2.08
+      },
+      {
+       "w": "them.",
+       "t": 2.08,
+       "e": 2.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "You get recent details with direct access to references.",
+     "file": "gs079/vo/d_b1_3f0b982e72_p105.mp3",
+     "dur": 3.126,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "recent",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "details",
+       "t": 0.4,
+       "e": 0.76
+      },
+      {
+       "w": "with",
+       "t": 0.76,
+       "e": 1.06
+      },
+      {
+       "w": "direct",
+       "t": 1.06,
+       "e": 1.34
+      },
+      {
+       "w": "access",
+       "t": 1.34,
+       "e": 1.86
+      },
+      {
+       "w": "to",
+       "t": 1.86,
+       "e": 2.18
+      },
+      {
+       "w": "references.",
+       "t": 2.18,
+       "e": 2.48
+      }
+     ]
+    },
+    {
+     "text": "Always check the sources before putting answers to work.",
+     "file": "gs079/vo/d_b2_1b37c84764_p105.mp3",
+     "dur": 2.797,
+     "words": [
+      {
+       "w": "Always",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "check",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "the",
+       "t": 0.36,
+       "e": 0.48
+      },
+      {
+       "w": "sources",
+       "t": 0.48,
+       "e": 0.68
+      },
+      {
+       "w": "before",
+       "t": 0.68,
+       "e": 1.18
+      },
+      {
+       "w": "putting",
+       "t": 1.18,
+       "e": 1.5
+      },
+      {
+       "w": "answers",
+       "t": 1.5,
+       "e": 1.86
+      },
+      {
+       "w": "to",
+       "t": 1.86,
+       "e": 2.1
+      },
+      {
+       "w": "work.",
+       "t": 2.1,
+       "e": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs079/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.695,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.58
+      },
+      {
+       "w": "AI",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "tutorial",
+       "t": 0.88,
+       "e": 1.44
+      },
+      {
+       "w": "every",
+       "t": 1.44,
+       "e": 2.0
+      },
+      {
+       "w": "day.",
+       "t": 2.0,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "gs079",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Search Current Info With ChatGPT",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your questions often require up-to-date facts.",
+    "ChatGPT can search the web for recent information."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "FIND RECENT",
+    "line2": "WEB INFO",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "live web search",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "up-to-date",
+    "facts"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Ask a question that requires fresh details.",
+    "ChatGPT searches the web to find current facts."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "What are the latest updates on space missions?",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Answers from search include links to the sources.",
+    "Click the sources to check the facts before you use them."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Using Search Links",
+    "items": [
+     {
+      "t": "Receive answer with links",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Click linked sources",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Check facts before use",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "You get recent details with direct access to references.",
+    "Always check the sources before putting answers to work."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Ask question",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Get search links",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Check sources",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "ChatGPT search for current info",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

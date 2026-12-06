@@ -1,0 +1,153 @@
+{
+ "id": "gs077",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Use Multishot Prompting Claude",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "A long description rarely teaches tone and format.",
+    "Showing Claude examples works much better."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "TEACH FORMAT",
+    "line2": "WITH EXAMPLES",
+    "sub": ""
+   },
+   "red": [
+    "long description",
+    "works much better"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Showing Claude two or three examples is called multishot prompting.",
+    "Include sample outputs right inside your prompt."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Format these meeting notes into action items.",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Example 1: Review deployment logs by 5 PM.",
+      "beat": 1
+     },
+     {
+      "k": "user",
+      "t": "Example 2: Draft onboarding docs for sales.",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Multishot Prompting",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Make the examples varied.",
+    "This stops Claude from copying one single example too closely."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Example Tips",
+    "items": [
+     {
+      "t": "Provide 2-3 examples",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Vary the examples",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Avoid identical patterns",
+      "beat": 1,
+      "x": true
+     }
+    ]
+   },
+   "red": [
+    "copying one too closely"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Examples teach format and tone better than any long description."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Provide Examples",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Teach Tone",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Teach Format",
+      "s": "",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Format and Tone",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Give Claude examples",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

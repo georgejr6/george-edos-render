@@ -1,0 +1,171 @@
+{
+ "id": "gs081",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Call Amazon Ergo Correctly",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Your Amazon Ergo calls fail for one reason.",
+    "You are using the bare base model ID directly in Bedrock."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "amazon.ergo-1.0",
+     "beat": 0,
+     "label": "FAILS"
+    },
+    "good": {
+     "t": "global.amazon.ergo-1.0",
+     "beat": 1,
+     "label": "WORKS"
+    }
+   },
+   "red": [
+    "fail",
+    "bare base model ID"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Tip one: use a cross-Region inference profile.",
+    "In-Region inference is not supported on Bedrock.",
+    "Pass global dot amazon dot ergo dash 1 dot 0 or U S dot amazon dot ergo dash 1 dot 0."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Inference Profiles",
+    "items": [
+     {
+      "t": "amazon.ergo-1.0",
+      "beat": 1,
+      "x": true
+     },
+     {
+      "t": "global.amazon.ergo-1.0",
+      "beat": 2,
+      "ok": true
+     },
+     {
+      "t": "us.amazon.ergo-1.0",
+      "beat": 2,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Tip 1: Model ID",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Tip two: call converse on bedrock runtime in boto 3.",
+    "Set the model ID to global dot amazon dot ergo dash 1 dot 0."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "bedrock_runtime.converse(",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "    modelId='global.amazon.ergo-1.0',",
+      "beat": 1
+     },
+     {
+      "k": "cmd",
+      "t": "    messages=messages",
+      "beat": 1
+     },
+     {
+      "k": "cmd",
+      "t": ")",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Tip 2: Converse API",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tip three: parse the response safely.",
+    "Ergo's reply can start with a reasoning block.",
+    "Read the text block from the response instead of assuming the first block is text."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Ergo Reply",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Reasoning Block",
+      "s": "",
+      "beat": 1
+     },
+     {
+      "t": "Read Text Block",
+      "s": "",
+      "beat": 2
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Tip 3: Parse Reasoning",
+     "beat": 0,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Call Amazon Ergo with the right model ID",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

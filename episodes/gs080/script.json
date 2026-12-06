@@ -1,0 +1,160 @@
+{
+ "id": "gs080",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Download Amazon Ergo on Hugging Face",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Running Amazon Ergo locally requires massive hardware.",
+    "Amazon released its first open-weight model with 1.1 trillion parameters."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "ERGO TIP",
+    "line1": "RUN AMAZON ERGO",
+    "line2": "FROM HUGGING FACE",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "1.1T Parameters",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "locally",
+    "massive hardware"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Tip one. Grab the weights from Hugging Face.",
+    "The files are free and allow commercial use."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Hugging Face Release",
+    "items": [
+     {
+      "t": "Open-weight download",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Free license",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "Commercial use allowed",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Free Commercial Use",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Tip two. Budget your memory before hosting.",
+    "Only 55 billion parameters activate per token, but storing the full model requires serious GPU memory."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Hardware Specs",
+    "items": [
+     {
+      "t": "1.1T total parameters",
+      "beat": 0,
+      "x": true
+     },
+     {
+      "t": "55B active per token",
+      "beat": 1,
+      "ok": true
+     },
+     {
+      "t": "High GPU memory needed",
+      "beat": 1,
+      "x": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "55B Active",
+     "beat": 1
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tip three. Test it on Amazon Bedrock first.",
+    "You get the full one-million-token context window without managing the infrastructure."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Bedrock API",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "1M Context",
+      "s": "",
+      "beat": 1
+     },
+     {
+      "t": "Self-Host Later",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   },
+   "red": [
+    "Bedrock first"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Download Amazon Ergo from Hugging Face",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

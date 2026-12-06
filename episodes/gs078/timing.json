@@ -1,0 +1,616 @@
+{
+ "id": "gs078",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Your Bedrock API calls to Amazon Ergo will fail by default.",
+     "file": "gs078/vo/a_b1_10238f5ef4_p105.mp3",
+     "dur": 3.571,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.06,
+       "e": 0.4
+      },
+      {
+       "w": "API",
+       "t": 0.4,
+       "e": 0.8
+      },
+      {
+       "w": "calls",
+       "t": 0.8,
+       "e": 1.28
+      },
+      {
+       "w": "to",
+       "t": 1.28,
+       "e": 1.44
+      },
+      {
+       "w": "Amazon",
+       "t": 1.44,
+       "e": 1.7
+      },
+      {
+       "w": "or",
+       "t": 1.7,
+       "e": 2.08
+      },
+      {
+       "w": "go",
+       "t": 2.08,
+       "e": 2.28
+      },
+      {
+       "w": "will",
+       "t": 2.28,
+       "e": 2.42
+      },
+      {
+       "w": "fail",
+       "t": 2.42,
+       "e": 2.64
+      },
+      {
+       "w": "by",
+       "t": 2.64,
+       "e": 2.84
+      },
+      {
+       "w": "default.",
+       "t": 2.84,
+       "e": 3.08
+      }
+     ]
+    },
+    {
+     "text": "Calling the base model ID directly throws an immediate error.",
+     "file": "gs078/vo/a_b2_be5498b11a_p105.mp3",
+     "dur": 3.929,
+     "words": [
+      {
+       "w": "calling",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "the",
+       "t": 0.16,
+       "e": 0.26
+      },
+      {
+       "w": "base",
+       "t": 0.26,
+       "e": 0.44
+      },
+      {
+       "w": "model",
+       "t": 0.44,
+       "e": 0.68
+      },
+      {
+       "w": "ID",
+       "t": 0.68,
+       "e": 1.02
+      },
+      {
+       "w": "directly",
+       "t": 1.02,
+       "e": 1.84
+      },
+      {
+       "w": "throws",
+       "t": 1.84,
+       "e": 2.38
+      },
+      {
+       "w": "an",
+       "t": 2.38,
+       "e": 2.88
+      },
+      {
+       "w": "immediate",
+       "t": 2.88,
+       "e": 3.14
+      },
+      {
+       "w": "error.",
+       "t": 3.14,
+       "e": 3.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Tip one: never pass amazon dot ergo dash one dot zero.",
+     "file": "gs078/vo/b_b1_8a556b8ff3_p105.mp3",
+     "dur": 3.763,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "1",
+       "t": 0.1,
+       "e": 0.34
+      },
+      {
+       "w": "Never",
+       "t": 0.34,
+       "e": 0.94
+      },
+      {
+       "w": "Pass",
+       "t": 0.94,
+       "e": 1.2
+      },
+      {
+       "w": "Amazon.",
+       "t": 1.2,
+       "e": 1.48
+      },
+      {
+       "w": "Urgo",
+       "t": 1.96,
+       "e": 2.3
+      },
+      {
+       "w": "-1",
+       "t": 2.3,
+       "e": 2.86
+      },
+      {
+       "w": ".0",
+       "t": 2.86,
+       "e": 3.34
+      }
+     ]
+    },
+    {
+     "text": "Use a cross-Region profile like global dot amazon dot ergo dash one dot zero.",
+     "file": "gs078/vo/b_b2_13a18f7082_p105.mp3",
+     "dur": 4.944,
+     "words": [
+      {
+       "w": "Use",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "a",
+       "t": 0.08,
+       "e": 0.16
+      },
+      {
+       "w": "cross",
+       "t": 0.16,
+       "e": 0.36
+      },
+      {
+       "w": "-region",
+       "t": 0.36,
+       "e": 0.64
+      },
+      {
+       "w": "profile",
+       "t": 0.64,
+       "e": 1.06
+      },
+      {
+       "w": "like",
+       "t": 1.06,
+       "e": 1.4
+      },
+      {
+       "w": "global",
+       "t": 1.4,
+       "e": 1.72
+      },
+      {
+       "w": ".amazon",
+       "t": 1.72,
+       "e": 2.36
+      },
+      {
+       "w": ".ergog",
+       "t": 2.36,
+       "e": 3.4
+      },
+      {
+       "w": "-1",
+       "t": 3.4,
+       "e": 3.98
+      },
+      {
+       "w": ".0.",
+       "t": 3.98,
+       "e": 4.52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Tip two: call Bedrock Runtime's converse method in boto three.",
+     "file": "gs078/vo/c_b1_6def3bb052_p105.mp3",
+     "dur": 3.803,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "2.",
+       "t": 0.08,
+       "e": 0.32
+      },
+      {
+       "w": "Call",
+       "t": 0.64,
+       "e": 0.92
+      },
+      {
+       "w": "Bedrock",
+       "t": 0.92,
+       "e": 1.34
+      },
+      {
+       "w": "Runtimes",
+       "t": 1.34,
+       "e": 1.8
+      },
+      {
+       "w": "Converse",
+       "t": 1.8,
+       "e": 2.26
+      },
+      {
+       "w": "Method",
+       "t": 2.26,
+       "e": 2.6
+      },
+      {
+       "w": "in",
+       "t": 2.6,
+       "e": 2.76
+      },
+      {
+       "w": "Bodo",
+       "t": 2.76,
+       "e": 2.98
+      },
+      {
+       "w": "III.",
+       "t": 2.98,
+       "e": 3.34
+      }
+     ]
+    },
+    {
+     "text": "This routes requests properly across regions.",
+     "file": "gs078/vo/c_b2_a475157d8d_p105.mp3",
+     "dur": 2.833,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "routes",
+       "t": 0.1,
+       "e": 0.34
+      },
+      {
+       "w": "requests",
+       "t": 0.34,
+       "e": 0.94
+      },
+      {
+       "w": "properly",
+       "t": 0.94,
+       "e": 1.46
+      },
+      {
+       "w": "across",
+       "t": 1.46,
+       "e": 1.86
+      },
+      {
+       "w": "regions.",
+       "t": 1.86,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Tip three: Ergo's reply can start with a reasoning block.",
+     "file": "gs078/vo/d_b1_3daecc69ca_p105.mp3",
+     "dur": 3.345,
+     "words": [
+      {
+       "w": "Tip",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "3.",
+       "t": 0.1,
+       "e": 0.4
+      },
+      {
+       "w": "Urgo's",
+       "t": 0.88,
+       "e": 1.32
+      },
+      {
+       "w": "reply",
+       "t": 1.32,
+       "e": 1.52
+      },
+      {
+       "w": "can",
+       "t": 1.52,
+       "e": 1.82
+      },
+      {
+       "w": "start",
+       "t": 1.82,
+       "e": 2.04
+      },
+      {
+       "w": "with",
+       "t": 2.04,
+       "e": 2.2
+      },
+      {
+       "w": "a",
+       "t": 2.2,
+       "e": 2.26
+      },
+      {
+       "w": "reasoning",
+       "t": 2.26,
+       "e": 2.54
+      },
+      {
+       "w": "block.",
+       "t": 2.54,
+       "e": 2.8
+      }
+     ]
+    },
+    {
+     "text": "Always extract the text block instead of reading the first block directly.",
+     "file": "gs078/vo/d_b2_42666c8a9e_p105.mp3",
+     "dur": 3.999,
+     "words": [
+      {
+       "w": "Always",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "extract",
+       "t": 0.2,
+       "e": 0.48
+      },
+      {
+       "w": "the",
+       "t": 0.48,
+       "e": 0.76
+      },
+      {
+       "w": "text",
+       "t": 0.76,
+       "e": 0.94
+      },
+      {
+       "w": "block",
+       "t": 0.94,
+       "e": 1.24
+      },
+      {
+       "w": "instead",
+       "t": 1.24,
+       "e": 1.7
+      },
+      {
+       "w": "of",
+       "t": 1.7,
+       "e": 1.94
+      },
+      {
+       "w": "reading",
+       "t": 1.94,
+       "e": 2.12
+      },
+      {
+       "w": "the",
+       "t": 2.12,
+       "e": 2.32
+      },
+      {
+       "w": "first",
+       "t": 2.32,
+       "e": 2.62
+      },
+      {
+       "w": "block",
+       "t": 2.62,
+       "e": 2.9
+      },
+      {
+       "w": "directly.",
+       "t": 2.9,
+       "e": 3.38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "You get a one-million-token context window for one dollar per million input tokens.",
+     "file": "gs078/vo/e_b1_169d505769_p105.mp3",
+     "dur": 5.326,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "a",
+       "t": 0.14,
+       "e": 0.22
+      },
+      {
+       "w": "1",
+       "t": 0.22,
+       "e": 0.52
+      },
+      {
+       "w": "million",
+       "t": 0.52,
+       "e": 0.72
+      },
+      {
+       "w": "token",
+       "t": 0.72,
+       "e": 1.06
+      },
+      {
+       "w": "context",
+       "t": 1.06,
+       "e": 1.56
+      },
+      {
+       "w": "window",
+       "t": 1.56,
+       "e": 2.02
+      },
+      {
+       "w": "for",
+       "t": 2.02,
+       "e": 2.6
+      },
+      {
+       "w": "$1",
+       "t": 2.6,
+       "e": 2.94
+      },
+      {
+       "w": "per",
+       "t": 2.94,
+       "e": 3.58
+      },
+      {
+       "w": "million",
+       "t": 3.58,
+       "e": 4.0
+      },
+      {
+       "w": "input",
+       "t": 4.0,
+       "e": 4.4
+      },
+      {
+       "w": "tokens.",
+       "t": 4.4,
+       "e": 4.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Amazon Ergo tutorial every day.",
+     "file": "gs078/vo/end_b1_fe70a57dc2_p105.mp3",
+     "dur": 3.0,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.44
+      },
+      {
+       "w": "new",
+       "t": 0.44,
+       "e": 0.56
+      },
+      {
+       "w": "Amazon",
+       "t": 0.56,
+       "e": 0.94
+      },
+      {
+       "w": "Ergo",
+       "t": 0.94,
+       "e": 1.36
+      },
+      {
+       "w": "tutorial",
+       "t": 1.36,
+       "e": 1.76
+      },
+      {
+       "w": "every",
+       "t": 1.76,
+       "e": 2.32
+      },
+      {
+       "w": "day.",
+       "t": 2.32,
+       "e": 2.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
