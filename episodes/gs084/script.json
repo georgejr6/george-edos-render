@@ -1,0 +1,158 @@
+{
+ "id": "gs084",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Run Multi-Step ChatGPT Tasks",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "ChatGPT can handle complex tasks on its own.",
+    "It uses a virtual browser to work through steps."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "RUN MULTI-STEP",
+    "line2": "AGENT TASKS",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Virtual browser",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "complex",
+    "virtual browser"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Give ChatGPT a multi-step objective.",
+    "Ask it to research options and fill in a plan."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Research team offsite options and fill in a plan.",
+      "beat": 1
+     }
+    ]
+   },
+   "red": [
+    "multi-step",
+    "research options"
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "The agent uses its virtual browser to gather data.",
+    "It navigates pages without you doing the searching."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Take Goal",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Virtual Browser",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Gather Data",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Automated research",
+     "beat": 1,
+     "tone": "green"
+    }
+   ],
+   "red": [
+    "navigates"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "You stay in complete control of the session.",
+    "It asks for your confirmation before important actions."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Agent Execution",
+    "items": [
+     {
+      "t": "Multi-step tasks",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Virtual browsing",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Confirmation checks",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Asks confirmation",
+     "beat": 1
+    }
+   ],
+   "red": [
+    "control",
+    "confirmation"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "ChatGPT agent mode",
+ "angle": "how-to",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "gs086",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Run Amazon Ergo in Coding Agents",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon Ergo works directly inside Claude Code, Codex, and Kiro.",
+    "Here are three rules to get real work out of it."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "AMAZON ERGO",
+    "line1": "Run Ergo In",
+    "line2": "Coding Agents",
+    "sub": ""
+   },
+   "red": [
+    "Ergo",
+    "three",
+    "rules"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Rule one: keep your inputs strictly text.",
+    "Ergo cannot read screenshots, charts, or UI mockups."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Rule 1: Input Type",
+    "items": [
+     {
+      "t": "Text only",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No screenshots or charts",
+      "beat": 1,
+      "x": true
+     }
+    ]
+   },
+   "red": [
+    "text",
+    "cannot"
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Rule two: run test and verify agent loops.",
+    "Do not trust a single attempt at generating code."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "Generate Code",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Run Tests",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Verify Output",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   },
+   "red": [
+    "test",
+    "verify",
+    "single"
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Rule three: choose how to access it.",
+    "Open weights start at six hundred twenty-six gigabytes, but Bedrock avoids local hosting."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Download open weights: 626 GB to 2.22 TB",
+     "beat": 1,
+     "label": "LOCAL"
+    },
+    "good": {
+     "t": "Amazon Bedrock API or Kiro",
+     "beat": 1,
+     "label": "MANAGED"
+    }
+   },
+   "pills": [
+    {
+     "text": "Weights: 626 GB+",
+     "beat": 1,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "access",
+    "Bedrock"
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    "You get a one-million-token context window with up to one hundred twenty-eight thousand output tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Capacity",
+    "items": [
+     {
+      "t": "1M token context",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "128k token output",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   },
+   "red": [
+    "one-million-token",
+    "output"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Use Amazon Ergo in Claude Code, Codex or Kiro",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

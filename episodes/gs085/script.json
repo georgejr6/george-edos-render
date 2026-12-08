@@ -1,0 +1,153 @@
+{
+ "id": "gs085",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Track Amazon Ergo Bedrock Costs",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon Ergo pricing on Bedrock is cheap, but easy to miscalculate.",
+    "Here are three quick tips to budget your runs accurately."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "ERGO TIP",
+    "line1": "AMAZON ERGO",
+    "line2": "BEDROCK PRICING",
+    "sub": ""
+   },
+   "red": [
+    "miscalculate",
+    "accurately"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Tip one: standard input costs one dollar per million tokens.",
+    "Cached input drops all the way to three cents per million tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Input Rates",
+    "items": [
+     {
+      "t": "Input: $1 / 1M tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Cached: $0.03 / 1M tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "$0.03 cached rate",
+     "beat": 1,
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Tip two: Ergo charges three dollars per million output tokens.",
+    "Factor this into agent loops generating up to one hundred twenty-eight thousand tokens."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Output Pricing",
+    "items": [
+     {
+      "t": "Output: $3 / 1M tokens",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Max output: 128k tokens",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tip three: never call the bare model I D amazon dot ergo-1.0.",
+    "In-Region inference is unsupported, so route through cross-Region profiles like global dot amazon dot ergo-1.0."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "modelId='amazon.ergo-1.0'",
+     "beat": 0,
+     "label": "FAILS"
+    },
+    "good": {
+     "t": "modelId='global.amazon.ergo-1.0'",
+     "beat": 1,
+     "label": "WORKS"
+    }
+   },
+   "red": [
+    "never",
+    "unsupported"
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Pass the cross-Region profile into boto3's converse method to tap the one-million token context window."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "client = boto3.client('bedrock-runtime')",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "client.converse(modelId='global.amazon.ergo-1.0')",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "What Amazon Ergo costs on Bedrock",
+ "angle": "tips",
+ "writer": "gemini-3.8-flash",
+ "voice": {
+  "provider": "openai",
+  "model": "gpt-4o-mini-tts",
+  "voice": "cedar",
+  "pace": 1.05,
+  "instructions": "Calm, clear tech tutorial narrator. Confident and friendly, natural conversational delivery, slightly brisk pace."
+ }
+}

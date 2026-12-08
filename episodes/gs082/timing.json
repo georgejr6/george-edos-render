@@ -1,0 +1,457 @@
+{
+ "id": "gs082",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Make every answer checkable against your own file.",
+     "file": "gs082/vo/a_b1_24c6f08af3_p105.mp3",
+     "dur": 2.764,
+     "words": [
+      {
+       "w": "Make",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "every",
+       "t": 0.12,
+       "e": 0.4
+      },
+      {
+       "w": "answer",
+       "t": 0.4,
+       "e": 0.76
+      },
+      {
+       "w": "checkable",
+       "t": 0.76,
+       "e": 1.34
+      },
+      {
+       "w": "against",
+       "t": 1.34,
+       "e": 1.7
+      },
+      {
+       "w": "your",
+       "t": 1.7,
+       "e": 1.92
+      },
+      {
+       "w": "own",
+       "t": 1.92,
+       "e": 2.04
+      },
+      {
+       "w": "file.",
+       "t": 2.04,
+       "e": 2.32
+      }
+     ]
+    },
+    {
+     "text": "Two prompt instructions change how Claude handles documents.",
+     "file": "gs082/vo/a_b2_7925c9d8df_p105.mp3",
+     "dur": 3.738,
+     "words": [
+      {
+       "w": "Two",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "prompt",
+       "t": 0.12,
+       "e": 0.32
+      },
+      {
+       "w": "instructions",
+       "t": 0.32,
+       "e": 0.92
+      },
+      {
+       "w": "change",
+       "t": 0.92,
+       "e": 1.44
+      },
+      {
+       "w": "how",
+       "t": 1.44,
+       "e": 1.94
+      },
+      {
+       "w": "Claude",
+       "t": 1.94,
+       "e": 2.3
+      },
+      {
+       "w": "handles",
+       "t": 2.3,
+       "e": 2.74
+      },
+      {
+       "w": "documents.",
+       "t": 2.74,
+       "e": 3.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Tell Claude it may say I don't know when the answer is not in the document.",
+     "file": "gs082/vo/b_b1_203d75b062_p105.mp3",
+     "dur": 3.755,
+     "words": [
+      {
+       "w": "Tell",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "Claude",
+       "t": 0.08,
+       "e": 0.32
+      },
+      {
+       "w": "it",
+       "t": 0.32,
+       "e": 0.46
+      },
+      {
+       "w": "may",
+       "t": 0.46,
+       "e": 0.54
+      },
+      {
+       "w": "say",
+       "t": 0.54,
+       "e": 0.72
+      },
+      {
+       "w": "I",
+       "t": 0.72,
+       "e": 0.9
+      },
+      {
+       "w": "don't",
+       "t": 0.9,
+       "e": 1.16
+      },
+      {
+       "w": "know",
+       "t": 1.16,
+       "e": 1.32
+      },
+      {
+       "w": "when",
+       "t": 1.32,
+       "e": 1.7
+      },
+      {
+       "w": "the",
+       "t": 1.7,
+       "e": 1.8
+      },
+      {
+       "w": "answer",
+       "t": 1.8,
+       "e": 2.12
+      },
+      {
+       "w": "is",
+       "t": 2.12,
+       "e": 2.38
+      },
+      {
+       "w": "not",
+       "t": 2.38,
+       "e": 2.66
+      },
+      {
+       "w": "in",
+       "t": 2.66,
+       "e": 2.86
+      },
+      {
+       "w": "the",
+       "t": 2.86,
+       "e": 2.94
+      },
+      {
+       "w": "document.",
+       "t": 2.94,
+       "e": 3.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Ask it to quote the exact passage before it answers.",
+     "file": "gs082/vo/c_b1_2b9e24de8c_p105.mp3",
+     "dur": 2.841,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "it",
+       "t": 0.14,
+       "e": 0.26
+      },
+      {
+       "w": "to",
+       "t": 0.26,
+       "e": 0.32
+      },
+      {
+       "w": "quote",
+       "t": 0.32,
+       "e": 0.48
+      },
+      {
+       "w": "the",
+       "t": 0.48,
+       "e": 0.7
+      },
+      {
+       "w": "exact",
+       "t": 0.7,
+       "e": 0.84
+      },
+      {
+       "w": "passage",
+       "t": 0.84,
+       "e": 1.46
+      },
+      {
+       "w": "before",
+       "t": 1.46,
+       "e": 1.88
+      },
+      {
+       "w": "it",
+       "t": 1.88,
+       "e": 2.04
+      },
+      {
+       "w": "answers.",
+       "t": 2.04,
+       "e": 2.26
+      }
+     ]
+    },
+    {
+     "text": "Add this requirement to your prompt directly.",
+     "file": "gs082/vo/c_b2_b83b81d981_p105.mp3",
+     "dur": 2.384,
+     "words": [
+      {
+       "w": "Add",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "this",
+       "t": 0.1,
+       "e": 0.24
+      },
+      {
+       "w": "requirement",
+       "t": 0.24,
+       "e": 0.6
+      },
+      {
+       "w": "to",
+       "t": 0.6,
+       "e": 1.0
+      },
+      {
+       "w": "your",
+       "t": 1.0,
+       "e": 1.08
+      },
+      {
+       "w": "prompt",
+       "t": 1.08,
+       "e": 1.34
+      },
+      {
+       "w": "directly.",
+       "t": 1.34,
+       "e": 1.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Quotes make every answer checkable against your own file.",
+     "file": "gs082/vo/d_b1_b08cbaa81e_p105.mp3",
+     "dur": 3.033,
+     "words": [
+      {
+       "w": "Coats",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "make",
+       "t": 0.18,
+       "e": 0.3
+      },
+      {
+       "w": "every",
+       "t": 0.3,
+       "e": 0.68
+      },
+      {
+       "w": "answer",
+       "t": 0.68,
+       "e": 1.04
+      },
+      {
+       "w": "checkable",
+       "t": 1.04,
+       "e": 1.64
+      },
+      {
+       "w": "against",
+       "t": 1.64,
+       "e": 2.0
+      },
+      {
+       "w": "your",
+       "t": 2.0,
+       "e": 2.18
+      },
+      {
+       "w": "own",
+       "t": 2.18,
+       "e": 2.3
+      },
+      {
+       "w": "file.",
+       "t": 2.3,
+       "e": 2.56
+      }
+     ]
+    },
+    {
+     "text": "You verify the text directly in your document.",
+     "file": "gs082/vo/d_b2_0e9d580e1a_p105.mp3",
+     "dur": 2.623,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "verify",
+       "t": 0.08,
+       "e": 0.32
+      },
+      {
+       "w": "the",
+       "t": 0.32,
+       "e": 0.66
+      },
+      {
+       "w": "text",
+       "t": 0.66,
+       "e": 0.82
+      },
+      {
+       "w": "directly",
+       "t": 0.82,
+       "e": 1.38
+      },
+      {
+       "w": "in",
+       "t": 1.38,
+       "e": 1.72
+      },
+      {
+       "w": "your",
+       "t": 1.72,
+       "e": 1.82
+      },
+      {
+       "w": "document.",
+       "t": 1.82,
+       "e": 2.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs082/vo/end_b1_8acd70267c_p105.mp3",
+     "dur": 2.587,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.56
+      },
+      {
+       "w": "cloud",
+       "t": 0.56,
+       "e": 0.82
+      },
+      {
+       "w": "tutorial,",
+       "t": 0.82,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.76,
+       "e": 1.88
+      },
+      {
+       "w": "day.",
+       "t": 1.88,
+       "e": 2.12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

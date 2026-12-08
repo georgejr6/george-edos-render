@@ -1,0 +1,474 @@
+{
+ "id": "gs084",
+ "engine": "openai",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "ChatGPT can handle complex tasks on its own.",
+     "file": "gs084/vo/a_b1_a300ac7164_p105.mp3",
+     "dur": 3.301,
+     "words": [
+      {
+       "w": "Chat",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "GPT",
+       "t": 0.14,
+       "e": 0.64
+      },
+      {
+       "w": "can",
+       "t": 0.64,
+       "e": 1.12
+      },
+      {
+       "w": "handle",
+       "t": 1.12,
+       "e": 1.48
+      },
+      {
+       "w": "complex",
+       "t": 1.48,
+       "e": 1.94
+      },
+      {
+       "w": "tasks",
+       "t": 1.94,
+       "e": 2.3
+      },
+      {
+       "w": "on",
+       "t": 2.3,
+       "e": 2.66
+      },
+      {
+       "w": "its",
+       "t": 2.66,
+       "e": 2.78
+      },
+      {
+       "w": "own.",
+       "t": 2.78,
+       "e": 2.9
+      }
+     ]
+    },
+    {
+     "text": "It uses a virtual browser to work through steps.",
+     "file": "gs084/vo/a_b2_e69fa8bce1_p105.mp3",
+     "dur": 2.894,
+     "words": [
+      {
+       "w": "It",
+       "t": 0.0,
+       "e": 0.0
+      },
+      {
+       "w": "uses",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "a",
+       "t": 0.2,
+       "e": 0.4
+      },
+      {
+       "w": "virtual",
+       "t": 0.4,
+       "e": 0.62
+      },
+      {
+       "w": "browser",
+       "t": 0.62,
+       "e": 0.94
+      },
+      {
+       "w": "to",
+       "t": 0.94,
+       "e": 1.3
+      },
+      {
+       "w": "work",
+       "t": 1.3,
+       "e": 1.56
+      },
+      {
+       "w": "through",
+       "t": 1.56,
+       "e": 1.94
+      },
+      {
+       "w": "steps.",
+       "t": 1.94,
+       "e": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Give ChatGPT a multi-step objective.",
+     "file": "gs084/vo/b_b1_3e440ea239_p105.mp3",
+     "dur": 3.065,
+     "words": [
+      {
+       "w": "Give",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "Chad",
+       "t": 0.16,
+       "e": 0.36
+      },
+      {
+       "w": "GPT",
+       "t": 0.36,
+       "e": 0.84
+      },
+      {
+       "w": "a",
+       "t": 0.84,
+       "e": 1.36
+      },
+      {
+       "w": "multi",
+       "t": 1.36,
+       "e": 1.6
+      },
+      {
+       "w": "-step",
+       "t": 1.6,
+       "e": 2.04
+      },
+      {
+       "w": "objective.",
+       "t": 2.04,
+       "e": 2.48
+      }
+     ]
+    },
+    {
+     "text": "Ask it to research options and fill in a plan.",
+     "file": "gs084/vo/b_b2_c779cf3d8d_p105.mp3",
+     "dur": 2.719,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "it",
+       "t": 0.12,
+       "e": 0.22
+      },
+      {
+       "w": "to",
+       "t": 0.22,
+       "e": 0.3
+      },
+      {
+       "w": "research",
+       "t": 0.3,
+       "e": 0.56
+      },
+      {
+       "w": "options",
+       "t": 0.56,
+       "e": 1.0
+      },
+      {
+       "w": "and",
+       "t": 1.0,
+       "e": 1.58
+      },
+      {
+       "w": "fill",
+       "t": 1.58,
+       "e": 1.84
+      },
+      {
+       "w": "in",
+       "t": 1.84,
+       "e": 2.0
+      },
+      {
+       "w": "a",
+       "t": 2.0,
+       "e": 2.04
+      },
+      {
+       "w": "plan.",
+       "t": 2.04,
+       "e": 2.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "The agent uses its virtual browser to gather data.",
+     "file": "gs084/vo/c_b1_2c3f806eea_p105.mp3",
+     "dur": 3.031,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "agent",
+       "t": 0.04,
+       "e": 0.26
+      },
+      {
+       "w": "uses",
+       "t": 0.26,
+       "e": 0.58
+      },
+      {
+       "w": "its",
+       "t": 0.58,
+       "e": 0.8
+      },
+      {
+       "w": "virtual",
+       "t": 0.8,
+       "e": 1.02
+      },
+      {
+       "w": "browser",
+       "t": 1.02,
+       "e": 1.44
+      },
+      {
+       "w": "to",
+       "t": 1.44,
+       "e": 2.02
+      },
+      {
+       "w": "gather",
+       "t": 2.02,
+       "e": 2.2
+      },
+      {
+       "w": "data.",
+       "t": 2.2,
+       "e": 2.54
+      }
+     ]
+    },
+    {
+     "text": "It navigates pages without you doing the searching.",
+     "file": "gs084/vo/c_b2_40a0266b46_p105.mp3",
+     "dur": 2.553,
+     "words": [
+      {
+       "w": "It",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "navigates",
+       "t": 0.04,
+       "e": 0.48
+      },
+      {
+       "w": "pages",
+       "t": 0.48,
+       "e": 0.72
+      },
+      {
+       "w": "without",
+       "t": 0.72,
+       "e": 1.1
+      },
+      {
+       "w": "you",
+       "t": 1.1,
+       "e": 1.4
+      },
+      {
+       "w": "doing",
+       "t": 1.4,
+       "e": 1.66
+      },
+      {
+       "w": "the",
+       "t": 1.66,
+       "e": 1.78
+      },
+      {
+       "w": "searching.",
+       "t": 1.78,
+       "e": 2.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "You stay in complete control of the session.",
+     "file": "gs084/vo/d_b1_e424ee19b7_p105.mp3",
+     "dur": 2.14,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "stay",
+       "t": 0.06,
+       "e": 0.2
+      },
+      {
+       "w": "in",
+       "t": 0.2,
+       "e": 0.38
+      },
+      {
+       "w": "complete",
+       "t": 0.38,
+       "e": 0.68
+      },
+      {
+       "w": "control",
+       "t": 0.68,
+       "e": 1.14
+      },
+      {
+       "w": "of",
+       "t": 1.14,
+       "e": 1.34
+      },
+      {
+       "w": "the",
+       "t": 1.34,
+       "e": 1.4
+      },
+      {
+       "w": "session.",
+       "t": 1.4,
+       "e": 1.62
+      }
+     ]
+    },
+    {
+     "text": "It asks for your confirmation before important actions.",
+     "file": "gs084/vo/d_b2_90fdbd4070_p105.mp3",
+     "dur": 2.935,
+     "words": [
+      {
+       "w": "It",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "asks",
+       "t": 0.06,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.42
+      },
+      {
+       "w": "your",
+       "t": 0.42,
+       "e": 0.52
+      },
+      {
+       "w": "confirmation",
+       "t": 0.52,
+       "e": 1.0
+      },
+      {
+       "w": "before",
+       "t": 1.0,
+       "e": 1.5
+      },
+      {
+       "w": "important",
+       "t": 1.5,
+       "e": 2.06
+      },
+      {
+       "w": "actions.",
+       "t": 2.06,
+       "e": 2.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs084/vo/end_b1_5e0395d60f_p105.mp3",
+     "dur": 2.695,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.36
+      },
+      {
+       "w": "a",
+       "t": 0.36,
+       "e": 0.42
+      },
+      {
+       "w": "new",
+       "t": 0.42,
+       "e": 0.58
+      },
+      {
+       "w": "AI",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "tutorial",
+       "t": 0.88,
+       "e": 1.44
+      },
+      {
+       "w": "every",
+       "t": 1.44,
+       "e": 2.0
+      },
+      {
+       "w": "day.",
+       "t": 2.0,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
