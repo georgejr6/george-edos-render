@@ -149,8 +149,8 @@ jobs:
           if [ "$PREP" != "success" ] || { [ "$RENDER" != "success" ] && [ "$RENDER" != "skipped" ]; }; then
             # the run is still in progress, so read the failed jobs' logs through the jobs API
             ERR=""
-            for J in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.conclusion=="failure") | .id' 2>/dev/null); do
-              ERR="$ERR $(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$J/logs" 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ')"
+            for J in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.conclusion=="failure") | .id' 2>/dev/null || true); do
+              ERR="$ERR $(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$J/logs" 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ' || true)"
             done
             [ -n "$ERR" ] || ERR="prepare=$PREP render=$RENDER"
           elif [ "${COUNT:-1}" = "0" ]; then ERR="no Shorts were made today (0 prepared)"
