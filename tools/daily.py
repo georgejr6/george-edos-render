@@ -55,13 +55,29 @@ def next_topic(tool, state, taken):
 
 def plan(n, state):
     out = []
+    # owner 2026-12-22: never stop because one tool ran dry. An empty tool hands its slot to the next tool with topics left;
+    # only a fully empty bank stops the run. The health job alerts at < 10 topics left ("ideas running low").
+    tools_all = list(dict.fromkeys(list(ROTATION) + [t["tool"] for t in json.load(open(os.path.join(TOOLS, "topics.json"), encoding="utf-8"))]))
     for k in range(n):
-        tool = ROTATION[(state["rot"] + k) % len(ROTATION)]
-        pick = next_topic(tool, state, {o["topic"] for o in out})
+        first = ROTATION[(state["rot"] + k) % len(ROTATION)]
+        pick = None
+        for tool in [first] + [t for t in tools_all if t != first]:
+            pick = next_topic(tool, state, {o["topic"] for o in out})
+            if pick:
+                break
         if not pick:
-            sys.exit(f"topic bank exhausted for {tool}: add topics to tools/topics.json")
+            if out:
+                break
+            sys.exit("topic bank exhausted for every tool: add topics to tools/topics.json")
         out.append(pick)
     return out
+
+
+def topics_left(state):
+    """How many topic|angle picks are still available across all tools."""
+    topics = json.load(open(os.path.join(TOOLS, "topics.json"), encoding="utf-8"))
+    done, fails = set(state["done"]), state.get("fails", {})
+    return sum(1 for t in topics for a in ANGLES if f"{t['topic']}|{a}" not in done and fails.get(f"{t['topic']}|{a}", 0) < MAX_FAILS)
 
 
 # ------------------------------------------------------------------ writer
@@ -381,6 +397,7 @@ def prepare(n):
     json.dump(state, open(STATE, "w"), indent=1)
     register()
     json.dump(made, open(os.path.join(ROOT, "out_batch.json"), "w"))
+    open(os.path.join(ROOT, "out_topics_left.txt"), "w").write(str(topics_left(state)))
     print(json.dumps(made))
     return made
 

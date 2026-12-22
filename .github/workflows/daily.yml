@@ -40,6 +40,7 @@ jobs:
       batch: ${{ steps.p.outputs.batch }}
       sha: ${{ steps.p.outputs.sha }}
       count: ${{ steps.p.outputs.count }}
+      left: ${{ steps.p.outputs.left }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -79,6 +80,7 @@ jobs:
           done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "count=$(python -c "import json;print(len(json.load(open('out_batch.json'))))")" >> "$GITHUB_OUTPUT"
+          echo "left=$(cat out_topics_left.txt 2>/dev/null || echo 99)" >> "$GITHUB_OUTPUT"
           echo "batch=$(python -c "import json;print(json.dumps({'include': json.load(open('out_batch.json'))}))")" >> "$GITHUB_OUTPUT"
           [ -n "$EPS" ] || { echo "::error::no Shorts were made today"; exit 1; }
 
@@ -140,13 +142,15 @@ jobs:
           PREP: ${{ needs.prepare.result }}
           RENDER: ${{ needs.render.result }}
           COUNT: ${{ needs.prepare.outputs.count }}
+          LEFT: ${{ needs.prepare.outputs.left }}
         run: |
           [ -n "$SECRET" ] || { echo "no BRAIN_STUDIO_SECRET"; exit 0; }
           ERR=""
           if [ "$PREP" != "success" ] || [ "$RENDER" = "failure" ]; then
             ERR=$(gh run view ${{ github.run_id }} -R ${{ github.repository }} --log-failed 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ')
             [ -n "$ERR" ] || ERR="prepare=$PREP render=$RENDER"
-          elif [ "${COUNT:-1}" = "0" ]; then ERR="no Shorts were made today (0 prepared)"; fi
+          elif [ "${COUNT:-1}" = "0" ]; then ERR="no Shorts were made today (0 prepared)"
+          elif [ "${LEFT:-99}" -lt 10 ] 2>/dev/null; then ERR="topic bank low: ${LEFT} topics left, ideas running out (add to tools/topics.json)"; fi
           export ERR_TXT="$ERR"
           python3 - <<PY
           import json, os, urllib.request
