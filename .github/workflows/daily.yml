@@ -125,3 +125,38 @@ jobs:
           SCHED_EMAIL: ${{ secrets.SCHED_EMAIL }}
           SCHED_PASSWORD: ${{ secrets.SCHED_PASSWORD }}
         run: python3 tools/daily.py publish ${{ matrix.ep }} ${{ matrix.slot }}
+
+  # Brand health agent (Studio): every run reports its outcome, so "out of topics" / "out of credits" / a crash becomes an
+  # urgent Telegram alert within 15 min instead of silent missing Shorts. Same extId each day: a good run clears the alert.
+  health:
+    needs: [prepare, render]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SECRET: ${{ secrets.BRAIN_STUDIO_SECRET }}
+          PREP: ${{ needs.prepare.result }}
+          RENDER: ${{ needs.render.result }}
+          COUNT: ${{ needs.prepare.outputs.count }}
+        run: |
+          [ -n "$SECRET" ] || { echo "no BRAIN_STUDIO_SECRET"; exit 0; }
+          ERR=""
+          if [ "$PREP" != "success" ] || [ "$RENDER" = "failure" ]; then
+            ERR=$(gh run view ${{ github.run_id }} -R ${{ github.repository }} --log-failed 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ')
+            [ -n "$ERR" ] || ERR="prepare=$PREP render=$RENDER"
+          elif [ "${COUNT:-1}" = "0" ]; then ERR="no Shorts were made today (0 prepared)"; fi
+          export ERR_TXT="$ERR"
+          python3 - <<PY
+          import json, os, urllib.request
+          err = os.environ.get("ERR_TXT", "")
+          job = {"extId": "daily-shorts", "brandHint": "George Edos", "kind": "short", "title": "George Edos daily Shorts",
+                 "bucket": "failed" if err else "finalized", "stage": "daily run failed" if err else "daily run ok",
+                 "error": err or None, "url": "https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"}
+          body = json.dumps({"source": "gh-george-edos", "server": "github-actions", "jobs": [job]}).encode()
+          r = urllib.request.Request("https://novam-scheduler-api-production.up.railway.app/api/internal/production/sync", body,
+                                     {"Content-Type": "application/json", "x-brain-secret": os.environ["SECRET"]})
+          print(urllib.request.urlopen(r, timeout=30).read()[:200])
+          PY
+        shell: bash
