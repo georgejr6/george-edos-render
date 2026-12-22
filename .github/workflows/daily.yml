@@ -146,19 +146,31 @@ jobs:
         run: |
           [ -n "$SECRET" ] || { echo "no BRAIN_STUDIO_SECRET"; exit 0; }
           ERR=""
-          if [ "$PREP" != "success" ] || [ "$RENDER" = "failure" ]; then
-            ERR=$(gh run view ${{ github.run_id }} -R ${{ github.repository }} --log-failed 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ')
+          if [ "$PREP" != "success" ] || { [ "$RENDER" != "success" ] && [ "$RENDER" != "skipped" ]; }; then
+            # the run is still in progress, so read the failed jobs' logs through the jobs API
+            ERR=""
+            for J in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.conclusion=="failure") | .id' 2>/dev/null); do
+              ERR="$ERR $(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$J/logs" 2>/dev/null | grep -iE "error|exhaust|topic|quota|credit|402|429|Traceback|failed" | grep -v "##\[" | tail -3 | cut -c1-300 | tr '\n' ' ')"
+            done
             [ -n "$ERR" ] || ERR="prepare=$PREP render=$RENDER"
           elif [ "${COUNT:-1}" = "0" ]; then ERR="no Shorts were made today (0 prepared)"
-          elif [ "${LEFT:-99}" -lt 10 ] 2>/dev/null; then ERR="topic bank low: ${LEFT} topics left, ideas running out (add to tools/topics.json)"; fi
-          export ERR_TXT="$ERR"
-          python3 - <<PY
+          fi
+          LOW=""
+          if [ "${LEFT:-99}" -lt 25 ] 2>/dev/null; then LOW="topic bank low: ${LEFT} topics left (~$(( ${LEFT:-0} / 5 )) days), add ideas to tools/topics.json"; fi
+          # a partial manual run must not clear a failed scheduled run
+          [ -z "$ERR" ] && [ "${{ github.event_name }}" != "schedule" ] && [ "${{ inputs.n || '5' }}" != "5" ] && { echo "partial manual run: not reporting"; exit 0; }
+          export ERR_TXT="$ERR" LOW_TXT="$LOW"
+          python3 - <<'PY'
           import json, os, urllib.request
-          err = os.environ.get("ERR_TXT", "")
+          err = os.environ.get("ERR_TXT", "").strip()
+          low = os.environ.get("LOW_TXT", "")
+          run = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
           job = {"extId": "daily-shorts", "brandHint": "George Edos", "kind": "short", "title": "George Edos daily Shorts",
                  "bucket": "failed" if err else "finalized", "stage": "daily run failed" if err else "daily run ok",
-                 "error": err or None, "url": "https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"}
-          body = json.dumps({"source": "gh-george-edos", "server": "github-actions", "jobs": [job]}).encode()
+                 "error": err or None, "url": run}
+          jobs = [job, {"extId": "topic-bank", "brandHint": "George Edos", "kind": "task", "title": "George Edos topic bank",
+                        "bucket": "failed" if low else "finalized", "stage": "ideas running low" if low else "topics ok", "error": low or None, "url": run}]
+          body = json.dumps({"source": "gh-george-edos", "server": "github-actions", "jobs": jobs}).encode()
           r = urllib.request.Request("https://novam-scheduler-api-production.up.railway.app/api/internal/production/sync", body,
                                      {"Content-Type": "application/json", "x-brain-secret": os.environ["SECRET"]})
           print(urllib.request.urlopen(r, timeout=30).read()[:200])

@@ -57,7 +57,8 @@ def plan(n, state):
     out = []
     # owner 2026-12-22: never stop because one tool ran dry. An empty tool hands its slot to the next tool with topics left;
     # only a fully empty bank stops the run. The health job alerts at < 10 topics left ("ideas running low").
-    tools_all = list(dict.fromkeys(list(ROTATION) + [t["tool"] for t in json.load(open(os.path.join(TOOLS, "topics.json"), encoding="utf-8"))]))
+    # fallback stays inside this run's rotation (an Ergo-only week stays Ergo; Ergo never fills a default week's slots)
+    tools_all = list(dict.fromkeys(ROTATION))
     for k in range(n):
         first = ROTATION[(state["rot"] + k) % len(ROTATION)]
         pick = None
