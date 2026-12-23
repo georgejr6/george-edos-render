@@ -1,0 +1,437 @@
+{
+ "id": "gs092",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Claude Code runs inside VS Code now.",
+     "file": "gs092/vo/a_b1_elcbbc62c6_mc4b58.mp3",
+     "dur": 2.407,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "code",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "runs",
+       "t": 0.4,
+       "e": 0.64
+      },
+      {
+       "w": "inside",
+       "t": 0.64,
+       "e": 0.94
+      },
+      {
+       "w": "VS",
+       "t": 0.94,
+       "e": 1.22
+      },
+      {
+       "w": "code",
+       "t": 1.22,
+       "e": 1.56
+      },
+      {
+       "w": "now.",
+       "t": 1.56,
+       "e": 1.82
+      }
+     ]
+    },
+    {
+     "text": "Work beside your files and see proposed edits instantly.",
+     "file": "gs092/vo/a_b2_el2e432b10_mc4b58.mp3",
+     "dur": 3.335,
+     "words": [
+      {
+       "w": "Work",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "beside",
+       "t": 0.14,
+       "e": 0.34
+      },
+      {
+       "w": "your",
+       "t": 0.34,
+       "e": 0.64
+      },
+      {
+       "w": "files",
+       "t": 0.64,
+       "e": 0.92
+      },
+      {
+       "w": "and",
+       "t": 0.92,
+       "e": 1.2
+      },
+      {
+       "w": "see",
+       "t": 1.2,
+       "e": 1.38
+      },
+      {
+       "w": "proposed",
+       "t": 1.38,
+       "e": 1.6
+      },
+      {
+       "w": "edits",
+       "t": 1.6,
+       "e": 2.08
+      },
+      {
+       "w": "instantly.",
+       "t": 2.08,
+       "e": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Install the Claude Code extension in VS Code.",
+     "file": "gs092/vo/b_b1_el39918946_mc4b58.mp3",
+     "dur": 3.199,
+     "words": [
+      {
+       "w": "Install",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "the",
+       "t": 0.3,
+       "e": 0.52
+      },
+      {
+       "w": "Cloud",
+       "t": 0.52,
+       "e": 0.76
+      },
+      {
+       "w": "Code",
+       "t": 0.76,
+       "e": 1.04
+      },
+      {
+       "w": "extension",
+       "t": 1.04,
+       "e": 1.54
+      },
+      {
+       "w": "in",
+       "t": 1.54,
+       "e": 1.94
+      },
+      {
+       "w": "VS",
+       "t": 1.94,
+       "e": 2.16
+      },
+      {
+       "w": "Code.",
+       "t": 2.16,
+       "e": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Claude Code runs next to your files in the editor.",
+     "file": "gs092/vo/c_b1_ele82298e8_mc4b58.mp3",
+     "dur": 2.929,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "code",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "runs",
+       "t": 0.4,
+       "e": 0.6
+      },
+      {
+       "w": "next",
+       "t": 0.6,
+       "e": 0.92
+      },
+      {
+       "w": "to",
+       "t": 0.92,
+       "e": 1.12
+      },
+      {
+       "w": "your",
+       "t": 1.12,
+       "e": 1.22
+      },
+      {
+       "w": "files",
+       "t": 1.22,
+       "e": 1.5
+      },
+      {
+       "w": "in",
+       "t": 1.5,
+       "e": 1.76
+      },
+      {
+       "w": "the",
+       "t": 1.76,
+       "e": 1.86
+      },
+      {
+       "w": "editor.",
+       "t": 1.86,
+       "e": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "See Claude's proposed edits as diffs before applying them.",
+     "file": "gs092/vo/d_b1_elc9ea199c_mc4b58.mp3",
+     "dur": 3.339,
+     "words": [
+      {
+       "w": "C",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "-Clauds",
+       "t": 0.14,
+       "e": 0.54
+      },
+      {
+       "w": "proposed",
+       "t": 0.54,
+       "e": 0.66
+      },
+      {
+       "w": "edits",
+       "t": 0.66,
+       "e": 1.16
+      },
+      {
+       "w": "as",
+       "t": 1.16,
+       "e": 1.44
+      },
+      {
+       "w": "diffs",
+       "t": 1.44,
+       "e": 1.86
+      },
+      {
+       "w": "before",
+       "t": 1.86,
+       "e": 2.14
+      },
+      {
+       "w": "applying",
+       "t": 2.14,
+       "e": 2.5
+      },
+      {
+       "w": "them.",
+       "t": 2.5,
+       "e": 2.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Review the diffs and accept the changes you want.",
+     "file": "gs092/vo/e_b1_el104405ab_mc4b58.mp3",
+     "dur": 2.548,
+     "words": [
+      {
+       "w": "Review",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "the",
+       "t": 0.2,
+       "e": 0.34
+      },
+      {
+       "w": "diffs",
+       "t": 0.34,
+       "e": 0.74
+      },
+      {
+       "w": "and",
+       "t": 0.74,
+       "e": 0.84
+      },
+      {
+       "w": "accept",
+       "t": 0.84,
+       "e": 1.02
+      },
+      {
+       "w": "the",
+       "t": 1.02,
+       "e": 1.28
+      },
+      {
+       "w": "changes",
+       "t": 1.28,
+       "e": 1.5
+      },
+      {
+       "w": "you",
+       "t": 1.5,
+       "e": 1.78
+      },
+      {
+       "w": "want.",
+       "t": 1.78,
+       "e": 2.0
+      }
+     ]
+    },
+    {
+     "text": "Keep your workflow inside VS Code, powered by Claude.",
+     "file": "gs092/vo/e_b2_el234d8777_mc4b58.mp3",
+     "dur": 3.32,
+     "words": [
+      {
+       "w": "Keep",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "your",
+       "t": 0.12,
+       "e": 0.26
+      },
+      {
+       "w": "workflow",
+       "t": 0.26,
+       "e": 0.5
+      },
+      {
+       "w": "inside",
+       "t": 0.5,
+       "e": 1.0
+      },
+      {
+       "w": "VS",
+       "t": 1.0,
+       "e": 1.38
+      },
+      {
+       "w": "Code,",
+       "t": 1.38,
+       "e": 1.82
+      },
+      {
+       "w": "powered",
+       "t": 2.02,
+       "e": 2.22
+      },
+      {
+       "w": "by",
+       "t": 2.22,
+       "e": 2.42
+      },
+      {
+       "w": "Claude.",
+       "t": 2.42,
+       "e": 2.64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs092/vo/end_b1_el45358d64_mc4b58.mp3",
+     "dur": 2.513,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.6
+      },
+      {
+       "w": "cloud",
+       "t": 0.6,
+       "e": 0.82
+      },
+      {
+       "w": "tutorial",
+       "t": 0.82,
+       "e": 1.28
+      },
+      {
+       "w": "every",
+       "t": 1.28,
+       "e": 1.7
+      },
+      {
+       "w": "day.",
+       "t": 1.7,
+       "e": 1.94
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

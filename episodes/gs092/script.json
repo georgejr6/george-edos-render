@@ -1,0 +1,116 @@
+{
+ "id": "gs092",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Run Claude Code In VS Code",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Claude Code runs inside VS Code now.",
+    "Work beside your files and see proposed edits instantly."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Run Claude Code",
+    "line2": "Inside VS Code",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Install the Claude Code extension in VS Code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "Open Extensions and search Claude Code",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Claude Code runs next to your files in the editor."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Claude Code is active beside your files.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "See Claude's proposed edits as diffs before applying them."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "claude",
+      "t": "Shows diff of proposed changes.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Review the diffs and accept the changes you want.",
+    "Keep your workflow inside VS Code, powered by Claude."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Next To Your Files",
+    "items": [
+     {
+      "t": "Review proposed edits as diffs",
+      "beat": 0
+     },
+     {
+      "t": "Accept changes you want",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Claude Code in VS Code",
+ "angle": "how-to",
+ "writer": "gpt-4.1"
+}

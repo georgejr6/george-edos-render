@@ -1,0 +1,486 @@
+{
+ "id": "gs094",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Stop copying ChatGPT chats by hand.",
+     "file": "gs094/vo/a_b1_el537924ee_mc4b58.mp3",
+     "dur": 3.005,
+     "words": [
+      {
+       "w": "Stop",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "copying",
+       "t": 0.24,
+       "e": 0.7
+      },
+      {
+       "w": "chat",
+       "t": 0.7,
+       "e": 1.0
+      },
+      {
+       "w": "GPT",
+       "t": 1.0,
+       "e": 1.42
+      },
+      {
+       "w": "chats",
+       "t": 1.42,
+       "e": 1.78
+      },
+      {
+       "w": "by",
+       "t": 1.78,
+       "e": 2.04
+      },
+      {
+       "w": "hand.",
+       "t": 2.04,
+       "e": 2.34
+      }
+     ]
+    },
+    {
+     "text": "Share any conversation with a simple link.",
+     "file": "gs094/vo/a_b2_el3f9507bc_mc4b58.mp3",
+     "dur": 2.427,
+     "words": [
+      {
+       "w": "Share",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "any",
+       "t": 0.16,
+       "e": 0.36
+      },
+      {
+       "w": "conversation",
+       "t": 0.36,
+       "e": 0.76
+      },
+      {
+       "w": "with",
+       "t": 0.76,
+       "e": 1.2
+      },
+      {
+       "w": "a",
+       "t": 1.2,
+       "e": 1.3
+      },
+      {
+       "w": "simple",
+       "t": 1.3,
+       "e": 1.58
+      },
+      {
+       "w": "link.",
+       "t": 1.58,
+       "e": 1.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Open your ChatGPT conversation.",
+     "file": "gs094/vo/b_b1_el2318a305_mc4b58.mp3",
+     "dur": 2.475,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "your",
+       "t": 0.22,
+       "e": 0.32
+      },
+      {
+       "w": "chat",
+       "t": 0.32,
+       "e": 0.54
+      },
+      {
+       "w": "GPT",
+       "t": 0.54,
+       "e": 0.98
+      },
+      {
+       "w": "conversation.",
+       "t": 0.98,
+       "e": 1.68
+      }
+     ]
+    },
+    {
+     "text": "You can create a share link for it.",
+     "file": "gs094/vo/b_b2_el8c9c7f33_mc4b58.mp3",
+     "dur": 1.785,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "can",
+       "t": 0.06,
+       "e": 0.14
+      },
+      {
+       "w": "create",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.5
+      },
+      {
+       "w": "ShareLink",
+       "t": 0.5,
+       "e": 0.92
+      },
+      {
+       "w": "for",
+       "t": 0.92,
+       "e": 1.14
+      },
+      {
+       "w": "it.",
+       "t": 1.14,
+       "e": 1.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "ChatGPT can create a share link for your conversation.",
+     "file": "gs094/vo/c_b1_elbba713db_mc4b58.mp3",
+     "dur": 3.12,
+     "words": [
+      {
+       "w": "Chat",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "GPT",
+       "t": 0.16,
+       "e": 0.56
+      },
+      {
+       "w": "can",
+       "t": 0.56,
+       "e": 0.86
+      },
+      {
+       "w": "create",
+       "t": 0.86,
+       "e": 1.1
+      },
+      {
+       "w": "a",
+       "t": 1.1,
+       "e": 1.18
+      },
+      {
+       "w": "ShareLink",
+       "t": 1.18,
+       "e": 1.56
+      },
+      {
+       "w": "for",
+       "t": 1.56,
+       "e": 1.74
+      },
+      {
+       "w": "your",
+       "t": 1.74,
+       "e": 1.84
+      },
+      {
+       "w": "conversation.",
+       "t": 1.84,
+       "e": 2.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Anyone with the link can view your conversation.",
+     "file": "gs094/vo/d_b1_elfe35ce72_mc4b58.mp3",
+     "dur": 2.651,
+     "words": [
+      {
+       "w": "Anyone",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "with",
+       "t": 0.26,
+       "e": 0.42
+      },
+      {
+       "w": "the",
+       "t": 0.42,
+       "e": 0.54
+      },
+      {
+       "w": "link",
+       "t": 0.54,
+       "e": 0.72
+      },
+      {
+       "w": "can",
+       "t": 0.72,
+       "e": 0.96
+      },
+      {
+       "w": "view",
+       "t": 0.96,
+       "e": 1.14
+      },
+      {
+       "w": "your",
+       "t": 1.14,
+       "e": 1.32
+      },
+      {
+       "w": "conversation.",
+       "t": 1.32,
+       "e": 1.72
+      }
+     ]
+    },
+    {
+     "text": "Share the link with anyone you choose.",
+     "file": "gs094/vo/d_b2_el3d6e019b_mc4b58.mp3",
+     "dur": 2.267,
+     "words": [
+      {
+       "w": "Share",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "the",
+       "t": 0.16,
+       "e": 0.28
+      },
+      {
+       "w": "link",
+       "t": 0.28,
+       "e": 0.44
+      },
+      {
+       "w": "with",
+       "t": 0.44,
+       "e": 0.58
+      },
+      {
+       "w": "anyone",
+       "t": 0.58,
+       "e": 0.88
+      },
+      {
+       "w": "you",
+       "t": 0.88,
+       "e": 1.2
+      },
+      {
+       "w": "choose.",
+       "t": 1.2,
+       "e": 1.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Later messages are not added to the shared copy.",
+     "file": "gs094/vo/e_b1_el778c9fc7_mc4b58.mp3",
+     "dur": 2.832,
+     "words": [
+      {
+       "w": "Later",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "messages",
+       "t": 0.2,
+       "e": 0.54
+      },
+      {
+       "w": "are",
+       "t": 0.54,
+       "e": 0.84
+      },
+      {
+       "w": "not",
+       "t": 0.84,
+       "e": 1.0
+      },
+      {
+       "w": "added",
+       "t": 1.0,
+       "e": 1.34
+      },
+      {
+       "w": "to",
+       "t": 1.34,
+       "e": 1.52
+      },
+      {
+       "w": "the",
+       "t": 1.52,
+       "e": 1.62
+      },
+      {
+       "w": "shared",
+       "t": 1.62,
+       "e": 1.82
+      },
+      {
+       "w": "copy.",
+       "t": 1.82,
+       "e": 2.16
+      }
+     ]
+    },
+    {
+     "text": "Viewers only see what you shared at that moment.",
+     "file": "gs094/vo/e_b2_el22ff6b3d_mc4b58.mp3",
+     "dur": 2.415,
+     "words": [
+      {
+       "w": "Viewers",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "only",
+       "t": 0.2,
+       "e": 0.36
+      },
+      {
+       "w": "see",
+       "t": 0.36,
+       "e": 0.68
+      },
+      {
+       "w": "what",
+       "t": 0.68,
+       "e": 0.88
+      },
+      {
+       "w": "you",
+       "t": 0.88,
+       "e": 1.0
+      },
+      {
+       "w": "shared",
+       "t": 1.0,
+       "e": 1.22
+      },
+      {
+       "w": "at",
+       "t": 1.22,
+       "e": 1.4
+      },
+      {
+       "w": "that",
+       "t": 1.4,
+       "e": 1.52
+      },
+      {
+       "w": "moment.",
+       "t": 1.52,
+       "e": 1.88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs094/vo/end_b1_el8d07ed04_mc4b58.mp3",
+     "dur": 2.824,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "for",
+       "t": 0.24,
+       "e": 0.46
+      },
+      {
+       "w": "a",
+       "t": 0.46,
+       "e": 0.56
+      },
+      {
+       "w": "new",
+       "t": 0.56,
+       "e": 0.7
+      },
+      {
+       "w": "AI",
+       "t": 0.7,
+       "e": 0.96
+      },
+      {
+       "w": "tutorial",
+       "t": 0.96,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.32,
+       "e": 1.94
+      },
+      {
+       "w": "day.",
+       "t": 1.94,
+       "e": 2.22
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

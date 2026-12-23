@@ -1,0 +1,449 @@
+{
+ "id": "gs096",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Claude skills can run your own scripts.",
+     "file": "gs096/vo/a_b1_elb9cc76f2_mc4b58.mp3",
+     "dur": 2.38,
+     "words": [
+      {
+       "w": "Claude",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "skills",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "can",
+       "t": 0.4,
+       "e": 0.72
+      },
+      {
+       "w": "run",
+       "t": 0.72,
+       "e": 0.92
+      },
+      {
+       "w": "your",
+       "t": 0.92,
+       "e": 1.1
+      },
+      {
+       "w": "own",
+       "t": 1.1,
+       "e": 1.32
+      },
+      {
+       "w": "scripts.",
+       "t": 1.32,
+       "e": 1.6
+      }
+     ]
+    },
+    {
+     "text": "Put scripts in the skill folder with SKILL dot M D.",
+     "file": "gs096/vo/a_b2_el337dbefc_mc4b58.mp3",
+     "dur": 2.969,
+     "words": [
+      {
+       "w": "Put",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "scripts",
+       "t": 0.06,
+       "e": 0.24
+      },
+      {
+       "w": "in",
+       "t": 0.24,
+       "e": 0.5
+      },
+      {
+       "w": "the",
+       "t": 0.5,
+       "e": 0.58
+      },
+      {
+       "w": "skill",
+       "t": 0.58,
+       "e": 0.78
+      },
+      {
+       "w": "folder",
+       "t": 0.78,
+       "e": 1.06
+      },
+      {
+       "w": "with",
+       "t": 1.06,
+       "e": 1.32
+      },
+      {
+       "w": "skill",
+       "t": 1.32,
+       "e": 1.58
+      },
+      {
+       "w": ".md.",
+       "t": 1.58,
+       "e": 2.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Create a new folder called myskill.",
+     "file": "gs096/vo/b_b1_ele521c4f4_mc4b58.mp3",
+     "dur": 2.172,
+     "words": [
+      {
+       "w": "Create",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "a",
+       "t": 0.22,
+       "e": 0.32
+      },
+      {
+       "w": "new",
+       "t": 0.32,
+       "e": 0.44
+      },
+      {
+       "w": "folder",
+       "t": 0.44,
+       "e": 0.68
+      },
+      {
+       "w": "called",
+       "t": 0.68,
+       "e": 1.02
+      },
+      {
+       "w": "My",
+       "t": 1.02,
+       "e": 1.22
+      },
+      {
+       "w": "Skill.",
+       "t": 1.22,
+       "e": 1.52
+      }
+     ]
+    },
+    {
+     "text": "Add your script file, for example, process dot py.",
+     "file": "gs096/vo/b_b2_ela39c43f3_mc4b58.mp3",
+     "dur": 3.319,
+     "words": [
+      {
+       "w": "Add",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "your",
+       "t": 0.1,
+       "e": 0.22
+      },
+      {
+       "w": "script",
+       "t": 0.22,
+       "e": 0.42
+      },
+      {
+       "w": "file",
+       "t": 0.42,
+       "e": 0.72
+      },
+      {
+       "w": "for",
+       "t": 0.72,
+       "e": 0.98
+      },
+      {
+       "w": "example,",
+       "t": 0.98,
+       "e": 1.32
+      },
+      {
+       "w": "process",
+       "t": 1.72,
+       "e": 1.94
+      },
+      {
+       "w": ".py.",
+       "t": 1.94,
+       "e": 2.66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Write your skill steps in SKILL dot M D.",
+     "file": "gs096/vo/c_b1_el452d7230_mc4b58.mp3",
+     "dur": 2.598,
+     "words": [
+      {
+       "w": "Write",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "your",
+       "t": 0.14,
+       "e": 0.24
+      },
+      {
+       "w": "skill",
+       "t": 0.24,
+       "e": 0.46
+      },
+      {
+       "w": "steps",
+       "t": 0.46,
+       "e": 0.78
+      },
+      {
+       "w": "in",
+       "t": 0.78,
+       "e": 1.0
+      },
+      {
+       "w": "skill",
+       "t": 1.0,
+       "e": 1.22
+      },
+      {
+       "w": ".md.",
+       "t": 1.22,
+       "e": 1.88
+      }
+     ]
+    },
+    {
+     "text": "Tell Claude when to run process dot py.",
+     "file": "gs096/vo/c_b2_elef35a1d1_mc4b58.mp3",
+     "dur": 2.8,
+     "words": [
+      {
+       "w": "Tell",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "Claude",
+       "t": 0.12,
+       "e": 0.3
+      },
+      {
+       "w": "when",
+       "t": 0.3,
+       "e": 0.6
+      },
+      {
+       "w": "to",
+       "t": 0.6,
+       "e": 0.76
+      },
+      {
+       "w": "run",
+       "t": 0.76,
+       "e": 0.94
+      },
+      {
+       "w": "process",
+       "t": 0.94,
+       "e": 1.34
+      },
+      {
+       "w": ".py.",
+       "t": 1.34,
+       "e": 2.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "The steps in SKILL dot M D control when scripts run.",
+     "file": "gs096/vo/d_b1_elc41829bd_mc4b58.mp3",
+     "dur": 3.399,
+     "words": [
+      {
+       "w": "The",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "steps",
+       "t": 0.04,
+       "e": 0.24
+      },
+      {
+       "w": "in",
+       "t": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "skill",
+       "t": 0.48,
+       "e": 0.72
+      },
+      {
+       "w": ".md",
+       "t": 0.72,
+       "e": 1.34
+      },
+      {
+       "w": "control",
+       "t": 1.34,
+       "e": 1.9
+      },
+      {
+       "w": "when",
+       "t": 1.9,
+       "e": 2.14
+      },
+      {
+       "w": "scripts",
+       "t": 2.14,
+       "e": 2.34
+      },
+      {
+       "w": "run.",
+       "t": 2.34,
+       "e": 2.72
+      }
+     ]
+    },
+    {
+     "text": "Scripts and templates can sit in the skill folder.",
+     "file": "gs096/vo/d_b2_eld70d8fe8_mc4b58.mp3",
+     "dur": 2.579,
+     "words": [
+      {
+       "w": "Scripts",
+       "t": 0.0,
+       "e": 0.34
+      },
+      {
+       "w": "and",
+       "t": 0.34,
+       "e": 0.38
+      },
+      {
+       "w": "templates",
+       "t": 0.38,
+       "e": 0.68
+      },
+      {
+       "w": "can",
+       "t": 0.68,
+       "e": 1.0
+      },
+      {
+       "w": "sit",
+       "t": 1.0,
+       "e": 1.22
+      },
+      {
+       "w": "in",
+       "t": 1.22,
+       "e": 1.38
+      },
+      {
+       "w": "the",
+       "t": 1.38,
+       "e": 1.46
+      },
+      {
+       "w": "skill",
+       "t": 1.46,
+       "e": 1.66
+      },
+      {
+       "w": "folder.",
+       "t": 1.66,
+       "e": 1.96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs096/vo/end_b1_el45358d64_mc4b58.mp3",
+     "dur": 2.539,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.6
+      },
+      {
+       "w": "cloud",
+       "t": 0.6,
+       "e": 0.84
+      },
+      {
+       "w": "tutorial",
+       "t": 0.84,
+       "e": 1.28
+      },
+      {
+       "w": "every",
+       "t": 1.28,
+       "e": 1.72
+      },
+      {
+       "w": "day.",
+       "t": 1.72,
+       "e": 1.98
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

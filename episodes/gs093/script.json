@@ -1,0 +1,106 @@
+{
+ "id": "gs093",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "ergo",
+ "title": "Compare Ergo And Kimi Coding",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Amazon Ergo leads U.S. open models in coding, per Amazon.",
+    "But Kimi K3.1 Pro wins DeepSWE."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "ERGO TIP",
+    "line1": "Ergo vs Kimi",
+    "line2": "Fast Coding Wins",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Tip 1: Ergo scored 31.5 on FrontierSWE v2.",
+    "That’s first among open-weight models, Amazon reports."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Ergo Coding Tips",
+    "items": [
+     {
+      "t": "1. Top FrontierSWE v2 score",
+      "beat": 0
+     },
+     {
+      "t": "2. Cheaper, faster on Amazon test",
+      "beat": 1
+     },
+     {
+      "t": "3. 1M token context window",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Tip 2: Amazon’s own test.",
+    "Ergo averaged 14.3 minutes, $1.41 per task.",
+    "Kimi K3.1 Pro took longer and cost more."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Kimi K3.1 Pro: 21.7 min, $1.58/task",
+     "beat": 2,
+     "label": "BAD"
+    },
+    "good": {
+     "t": "Ergo: 14.3 min, $1.41/task (Amazon test)",
+     "beat": 1,
+     "label": "GOOD"
+    }
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tip 3: Ergo’s context window is one million tokens."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "ergo",
+    "lines": [
+     {
+      "k": "user",
+      "t": "What is Ergo’s context window?",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Amazon Ergo tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Amazon Ergo vs Kimi K3.1 Pro on coding",
+ "angle": "tips",
+ "writer": "gpt-4.1"
+}

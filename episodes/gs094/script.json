@@ -1,0 +1,120 @@
+{
+ "id": "gs094",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Share ChatGPT Conversations Easily",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Stop copying ChatGPT chats by hand.",
+    "Share any conversation with a simple link."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Share a",
+    "line2": "Conversation Fast",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open your ChatGPT conversation.",
+    "You can create a share link for it."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Start Sharing",
+    "items": [
+     {
+      "t": "Open ChatGPT chat",
+      "beat": 0
+     },
+     {
+      "t": "Create share link",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "ChatGPT can create a share link for your conversation."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "Create share link",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Anyone with the link can view your conversation.",
+    "Share the link with anyone you choose."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "out",
+      "t": "Anyone with the link can view the chat.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Later messages are not added to the shared copy.",
+    "Viewers only see what you shared at that moment."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What Happens Next",
+    "items": [
+     {
+      "t": "Later messages not included",
+      "beat": 0
+     },
+     {
+      "t": "Only shared chat is visible",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Share a ChatGPT conversation",
+ "angle": "how-to",
+ "writer": "gpt-4.1"
+}
