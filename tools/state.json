@@ -1,5 +1,5 @@
 {
- "next": 97,
+ "next": 102,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -90,13 +90,19 @@
   "Use XML tags in Claude prompts|how-to": 1,
   "What Amazon Ergo is and why it matters|mistake": 1,
   "Claude Code in VS Code|how-to": 1,
-  "CLAUDE.md project memory in Claude Code|mistake": 1,
+  "CLAUDE.md project memory in Claude Code|mistake": 2,
   "Amazon Ergo vs Kimi K3.1 Pro on coding|tips": 1,
   "Share a ChatGPT conversation|how-to": 1,
-  "ChatGPT custom instructions|mistake": 1,
+  "ChatGPT custom instructions|mistake": 2,
   "Commit with Claude Code|how-to": 1,
-  "Plan mode in Claude Code|mistake": 1,
+  "Plan mode in Claude Code|mistake": 2,
   "Skills with scripts|how-to": 1,
-  "/compact and /clear in Claude Code|mistake": 1
+  "/compact and /clear in Claude Code|mistake": 2,
+  "Claude Projects|mistake": 1,
+  "Writing styles in Claude|mistake": 1,
+  "ChatGPT memory|mistake": 1,
+  "Artifacts in Claude|mistake": 1,
+  "Custom slash commands in Claude Code|mistake": 1,
+  "Connect tools to Claude Code with MCP|mistake": 1
  }
 }
