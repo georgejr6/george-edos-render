@@ -1,0 +1,124 @@
+{
+ "id": "GEO-007",
+ "tool": "chatgpt",
+ "topic": "Compare Drafts in ChatGPT",
+ "angle": "how-to",
+ "facts": [
+  "Temporary chats can be unpersonalized",
+  "Unpersonalized temporary chat does not use saved memories",
+  "Temporary chats do not appear in regular chat history"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Use an unpersonalized temporary chat for a fresh comparison.",
+ "script": {
+  "title": "Compare Drafts in ChatGPT",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "A fresh chat is useful when you want a second opinion without the first draft conversation shaping it."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CHATGPT TIP",
+     "line1": "Second Opinion",
+     "line2": "Without Bias",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "Start an Unpersonalized temporary chat in ChatGPT."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Start an unpersonalized temporary chat",
+       "beat": 0
+      },
+      {
+       "k": "claude",
+       "t": "Won't use saved memories",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Paste two made up versions of the same short email and give it a rule for judging them.",
+     "Ask which one makes the next step clearer and why."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Paste two made up email versions + rule",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Which makes next step clearer, and why?",
+       "beat": 1
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Then revise the weaker line yourself.",
+     "Keep names and real customer details out of the example."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Your Next Steps",
+     "items": [
+      {
+       "t": "Revise the weaker line",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "No real names/details",
+       "beat": 1,
+       "ok": true
+      }
+     ]
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You get a fresh comparison without adding that temporary chat to your regular history."
+    ],
+    "card": {
+     "type": "list",
+     "title": "The Payoff",
+     "items": [
+      {
+       "t": "Fresh comparison",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Not saved to history",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
