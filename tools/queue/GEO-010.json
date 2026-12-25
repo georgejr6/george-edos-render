@@ -1,0 +1,126 @@
+{
+ "id": "GEO-010",
+ "tool": "claude",
+ "topic": "Undo Edits With Claude Code",
+ "angle": "how-to",
+ "facts": [
+  "The rewind command opens the rewind menu",
+  "Restore code keeps the conversation while it reverts tracked changes",
+  "A file only changed by shell commands is not tracked by rewind"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Undo a tracked edit without losing the chat.",
+ "script": {
+  "title": "Undo Edits With Claude Code",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Keep the conversation even when you want to undo the edit."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE CODE TIP",
+     "line1": "Undo An Edit",
+     "line2": "Keep The Chat",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "In Claude Code, type slash rewind and choose the prompt from before the change you want to undo."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "/rewind",
+       "beat": 0
+      },
+      {
+       "k": "out",
+       "t": "Rewind menu: choose a prompt",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "If Restore code is available, that option rolls back tracked file changes without throwing away the chat."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "Restore code",
+       "beat": 0
+      },
+      {
+       "k": "ok",
+       "t": "Tracked changes reverted, chat kept",
+       "beat": 0
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Restore Code",
+      "beat": 0,
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Check the files afterward.",
+     "If Claude only changed a new file through a shell command, do not assume rewind touched it."
+    ],
+    "card": {
+     "type": "compare",
+     "bad": {
+      "t": "Shell-created file untouched by rewind",
+      "beat": 1,
+      "label": "BAD"
+     },
+     "good": {
+      "t": "Check the files afterward",
+      "beat": 0,
+      "label": "GOOD"
+     }
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "Keep using version control for the history you need after this session ends."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Version Control",
+     "items": [
+      {
+       "t": "Keep using version control",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Preserve your history",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
