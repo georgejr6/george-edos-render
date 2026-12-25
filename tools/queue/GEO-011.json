@@ -1,0 +1,137 @@
+{
+ "id": "GEO-011",
+ "tool": "claude",
+ "topic": "Plan Before Editing With Claude",
+ "angle": "how-to",
+ "facts": [
+  "Claude Code can start in plan mode with the permission mode flag",
+  "Claude Code presents the plan for approval",
+  "One approval option lets you manually approve edits"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Review a change plan before Claude Code edits.",
+ "script": {
+  "title": "Plan Before Editing With Claude",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Do not approve an edit before you know what will change."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE CODE TIP",
+     "line1": "Approve Plans",
+     "line2": "Not Edits",
+     "sub": ""
+    },
+    "red": [
+     "approve"
+    ]
+   },
+   {
+    "id": "b",
+    "beats": [
+     "Start a Claude Code session in Plan mode and describe one small change, like adding a confirmation after a form submits."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "terminal",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "claude --permission-mode plan",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Add confirmation after form submits",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Ask which files it expects to touch and how it will check the result.",
+     "Read the proposed plan and tell it what to narrow."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Which files, and how will you check it?",
+       "beat": 0
+      },
+      {
+       "k": "claude",
+       "t": "Here is the proposed plan",
+       "beat": 1
+      },
+      {
+       "k": "user",
+       "t": "Narrow this part of the plan",
+       "beat": 1
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "When it is right, approve the plan with manual edit approval if you want to review each change."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Approve Plan",
+     "items": [
+      {
+       "t": "Approve plan",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Manual edit approval",
+       "beat": 0
+      }
+     ]
+    },
+    "red": [
+     "manual edit approval"
+    ]
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You separate deciding what to build from editing the files."
+    ],
+    "card": {
+     "type": "flow",
+     "nodes": [
+      {
+       "t": "Decide to build",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Approve plan",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Edit files",
+       "s": "",
+       "beat": 0
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
