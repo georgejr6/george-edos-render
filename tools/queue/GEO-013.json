@@ -1,0 +1,131 @@
+{
+ "id": "GEO-013",
+ "tool": "claude",
+ "topic": "Queue Followups in Claude Code",
+ "angle": "how-to",
+ "facts": [
+  "Pressing Enter while Claude Code is working queues the message",
+  "Queued entries are listed in the conversation",
+  "Messages still queued when the turn ends are sent in order"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Add a follow-up while Claude Code is working.",
+ "script": {
+  "title": "Queue Followups in Claude Code",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "You do not need to interrupt Claude Code to add a follow up."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE CODE TIP",
+     "line1": "No Need to",
+     "line2": "Interrupt",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "While it is working, type the note and press Enter.",
+     "For example, ask it to check how the same change looks on a narrow screen."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "out",
+       "t": "Claude is working...",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Check how this looks on a narrow screen",
+       "beat": 1
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Your message appears as queued instead of stopping the current work."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "out",
+       "t": "Queued: Check how this looks on a narrow screen",
+       "beat": 0
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Queued, not interrupted",
+      "beat": 0,
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Keep a separate message for a separate request so you can see what you have queued."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Queueing Tips",
+     "items": [
+      {
+       "t": "One request per message",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Keep requests separate",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "See what's queued",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "If the current turn ends with messages still waiting, Claude Code sends them in order."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "carry": "c",
+     "lines": [
+      {
+       "k": "out",
+       "t": "Turn complete",
+       "beat": 0
+      },
+      {
+       "k": "claude",
+       "t": "Sending queued messages in order...",
+       "beat": 0
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
