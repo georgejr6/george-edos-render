@@ -1,0 +1,138 @@
+{
+ "id": "GEO-001",
+ "tool": "chatgpt",
+ "topic": "Organize Client Work in ChatGPT",
+ "angle": "how-to",
+ "facts": [
+  "Projects keep files, instructions and chats together",
+  "Projects accept uploaded reference files",
+  "Project settings lets you enter project instructions"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Use a project to keep the brief, instructions, and drafts together.",
+ "script": {
+  "title": "Organize Client Work in ChatGPT",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Stop pasting the same client brief into every new chat."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CHATGPT TIP",
+     "line1": "Stop Pasting",
+     "line2": "Same Brief",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "Create a project in ChatGPT and upload the brief as a reference file."
+    ],
+    "card": {
+     "type": "list",
+     "title": "New ChatGPT Project",
+     "items": [
+      {
+       "t": "Create a project",
+       "beat": 0
+      },
+      {
+       "t": "Upload the brief",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Open Project settings and add a rule for how you want drafts written.",
+     "Try this.",
+     "Use plain language and flag anything the brief does not answer."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "Open Project settings",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "add a rule for how you want drafts written",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Try this.",
+       "beat": 1
+      },
+      {
+       "k": "user",
+       "t": "Use plain language and flag anything",
+       "beat": 2
+      },
+      {
+       "k": "user",
+       "t": "the brief does not answer.",
+       "beat": 2
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Then start a chat inside that project and ask for a first draft of the kickoff email."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "Start a chat inside that project",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "ask for a first draft of the kickoff email",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You get one place for the brief, the instructions, and the conversations that build on them."
+    ],
+    "card": {
+     "type": "list",
+     "title": "One Place For",
+     "items": [
+      {
+       "t": "The brief",
+       "beat": 0
+      },
+      {
+       "t": "The instructions",
+       "beat": 0
+      },
+      {
+       "t": "The conversations",
+       "beat": 0
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
