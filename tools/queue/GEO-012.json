@@ -1,0 +1,115 @@
+{
+ "id": "GEO-012",
+ "tool": "claude",
+ "topic": "Reuse Checklists With Claude Skills",
+ "angle": "how-to",
+ "facts": [
+  "Claude Code project skills live under the project skills directory",
+  "A skill uses a SKILL.md file with frontmatter and instructions",
+  "The skill directory name can become its slash command"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Turn one repeated code review instruction into a skill.",
+ "script": {
+  "title": "Reuse Checklists With Claude Skills",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "If you paste the same review checklist into every coding session, turn it into a Claude Code skill."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE CODE TIP",
+     "line1": "Reuse Checklists",
+     "line2": "With Claude Skills",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "In your project, make a skill folder inside the project skills directory."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "terminal",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "mkdir skills/review-checklist",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Add a skill file with a short description at the top and the actual checklist below it."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "SKILL.md",
+     "lines": [
+      {
+       "k": "file",
+       "t": "short description at the top",
+       "beat": 0
+      },
+      {
+       "k": "file",
+       "t": "actual checklist below it",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Start with a simple job like checking an export for blank column names."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Example Job",
+     "items": [
+      {
+       "t": "Checking an export",
+       "beat": 0
+      },
+      {
+       "t": "Blank column names",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "Run the skill by its slash command.",
+     "You get one checklist you can improve in one place instead of rewriting it for each chat."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "terminal",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "/review-checklist",
+       "beat": 0
+      },
+      {
+       "k": "ok",
+       "t": "One checklist you improve in one place",
+       "beat": 1
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
