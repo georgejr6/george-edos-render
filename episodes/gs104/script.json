@@ -1,0 +1,134 @@
+{
+ "id": "gs104",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Chart Weekly Sales With ChatGPT",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "A sales spreadsheet should answer a question before it becomes a chart."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Chart Weekly",
+    "line2": "Sales Right",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Upload a sheet with clear column names and one sale per row.",
+    "Ask ChatGPT to group your sales by week using the date and amount columns."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Upload sheet: clear columns, 1 row/sale",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Group sales by week: date + amount cols",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Ask for a table of totals and a line chart.",
+    "Then ask how it handled blank dates and refunds."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Give me a table of totals + line chart",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "ChatGPT can make tables and charts",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "How did you handle blank dates, refunds?",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Compare one weekly total with your original sheet before you share the chart."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Share the chart without checking a total",
+     "beat": 0,
+     "label": "BAD"
+    },
+    "good": {
+     "t": "Check one weekly total against your original sheet first",
+     "beat": 0,
+     "label": "GOOD"
+    }
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "You get a trend you can explain, not just a line that looks convincing."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Trend You Can Explain",
+    "items": [
+     {
+      "t": "Explainable trend",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Not just a convincing line",
+      "beat": 0,
+      "x": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Chart Weekly Sales With ChatGPT",
+ "angle": "how-to",
+ "writer": "dots"
+}

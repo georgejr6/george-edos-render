@@ -1,0 +1,163 @@
+{
+ "id": "gs106",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Practice With ChatGPT Study Mode",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Rereading your notes does not tell you what you forgot."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "REREADING NOTES",
+    "line2": "DOES NOT TELL YOU",
+    "sub": ""
+   },
+   "red": [
+    "forgot"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open Study mode in ChatGPT and upload the notes you want to practice.",
+    "Tell it which section matters and ask for one question at a time."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Upload my notes",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Use this section, quiz me one question at a time",
+      "beat": 1
+     },
+     {
+      "k": "claude",
+      "t": "Question 1 is ready.",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Upload your notes",
+     "beat": 0
+    },
+    {
+     "text": "Choose a section",
+     "beat": 1
+    },
+    {
+     "text": "One question at a time",
+     "beat": 1
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Say not to reveal the answer until you try, and ask for a hint if you get stuck."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Don't reveal the answer until I try",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Give me a hint if I get stuck",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "Okay — no answers until you try.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "If you miss one, explain your reasoning and ask where it went wrong."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "c",
+    "lines": [
+     {
+      "k": "user",
+      "t": "I missed one — here's my reasoning",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Where did it go wrong?",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Now you have a short list of what to review instead of another summary you might never remember."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What To Review",
+    "items": [
+     {
+      "t": "A short list to review",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Not another summary",
+      "beat": 0,
+      "x": true
+     }
+    ]
+   },
+   "red": [
+    "remember"
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Practice With ChatGPT Study Mode",
+ "angle": "how-to",
+ "writer": "dots"
+}

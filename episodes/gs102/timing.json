@@ -1,0 +1,542 @@
+{
+ "id": "gs102",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Stop pasting the same client brief into every new chat.",
+     "file": "gs102/vo/a_b1_el020c043b_mc4b58.mp3",
+     "dur": 3.16,
+     "words": [
+      {
+       "w": "Stop",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "pasting",
+       "t": 0.24,
+       "e": 0.7
+      },
+      {
+       "w": "the",
+       "t": 0.7,
+       "e": 0.78
+      },
+      {
+       "w": "same",
+       "t": 0.78,
+       "e": 0.98
+      },
+      {
+       "w": "client",
+       "t": 0.98,
+       "e": 1.26
+      },
+      {
+       "w": "brief",
+       "t": 1.26,
+       "e": 1.54
+      },
+      {
+       "w": "into",
+       "t": 1.54,
+       "e": 1.78
+      },
+      {
+       "w": "every",
+       "t": 1.78,
+       "e": 2.12
+      },
+      {
+       "w": "new",
+       "t": 2.12,
+       "e": 2.32
+      },
+      {
+       "w": "chat.",
+       "t": 2.32,
+       "e": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Create a project in ChatGPT and upload the brief as a reference file.",
+     "file": "gs102/vo/b_b1_el92caa3a0_mc4b58.mp3",
+     "dur": 4.11,
+     "words": [
+      {
+       "w": "Create",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "a",
+       "t": 0.2,
+       "e": 0.28
+      },
+      {
+       "w": "project",
+       "t": 0.28,
+       "e": 0.62
+      },
+      {
+       "w": "in",
+       "t": 0.62,
+       "e": 0.82
+      },
+      {
+       "w": "ChatGPT",
+       "t": 0.82,
+       "e": 1.48
+      },
+      {
+       "w": "and",
+       "t": 1.48,
+       "e": 1.82
+      },
+      {
+       "w": "upload",
+       "t": 1.82,
+       "e": 2.12
+      },
+      {
+       "w": "the",
+       "t": 2.12,
+       "e": 2.32
+      },
+      {
+       "w": "brief",
+       "t": 2.32,
+       "e": 2.56
+      },
+      {
+       "w": "as",
+       "t": 2.56,
+       "e": 2.78
+      },
+      {
+       "w": "a",
+       "t": 2.78,
+       "e": 2.88
+      },
+      {
+       "w": "reference",
+       "t": 2.88,
+       "e": 3.1
+      },
+      {
+       "w": "file.",
+       "t": 3.1,
+       "e": 3.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Open Project settings and add a rule for how you want drafts written.",
+     "file": "gs102/vo/c_b1_elb5da4da5_mc4b58.mp3",
+     "dur": 3.632,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "project",
+       "t": 0.22,
+       "e": 0.54
+      },
+      {
+       "w": "settings",
+       "t": 0.54,
+       "e": 0.86
+      },
+      {
+       "w": "and",
+       "t": 0.86,
+       "e": 1.24
+      },
+      {
+       "w": "add",
+       "t": 1.24,
+       "e": 1.38
+      },
+      {
+       "w": "a",
+       "t": 1.38,
+       "e": 1.48
+      },
+      {
+       "w": "rule",
+       "t": 1.48,
+       "e": 1.72
+      },
+      {
+       "w": "for",
+       "t": 1.72,
+       "e": 1.92
+      },
+      {
+       "w": "how",
+       "t": 1.92,
+       "e": 2.12
+      },
+      {
+       "w": "you",
+       "t": 2.12,
+       "e": 2.26
+      },
+      {
+       "w": "want",
+       "t": 2.26,
+       "e": 2.44
+      },
+      {
+       "w": "drafts",
+       "t": 2.44,
+       "e": 2.64
+      },
+      {
+       "w": "written.",
+       "t": 2.64,
+       "e": 3.02
+      }
+     ]
+    },
+    {
+     "text": "Try this.",
+     "file": "gs102/vo/c_b2_elae5f91d6_mc4b58.mp3",
+     "dur": 1.212,
+     "words": [
+      {
+       "w": "Try",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "this.",
+       "t": 0.18,
+       "e": 0.42
+      }
+     ]
+    },
+    {
+     "text": "Use plain language and flag anything the brief does not answer.",
+     "file": "gs102/vo/c_b3_el6c37400d_mc4b58.mp3",
+     "dur": 3.27,
+     "words": [
+      {
+       "w": "Use",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "plain",
+       "t": 0.16,
+       "e": 0.34
+      },
+      {
+       "w": "language",
+       "t": 0.34,
+       "e": 0.68
+      },
+      {
+       "w": "and",
+       "t": 0.68,
+       "e": 0.88
+      },
+      {
+       "w": "flag",
+       "t": 0.88,
+       "e": 1.06
+      },
+      {
+       "w": "anything",
+       "t": 1.06,
+       "e": 1.48
+      },
+      {
+       "w": "the",
+       "t": 1.48,
+       "e": 1.8
+      },
+      {
+       "w": "brief",
+       "t": 1.8,
+       "e": 1.98
+      },
+      {
+       "w": "does",
+       "t": 1.98,
+       "e": 2.18
+      },
+      {
+       "w": "not",
+       "t": 2.18,
+       "e": 2.34
+      },
+      {
+       "w": "answer.",
+       "t": 2.34,
+       "e": 2.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Then start a chat inside that project and ask for a first draft of the kickoff email.",
+     "file": "gs102/vo/d_b1_el7def92ef_mc4b58.mp3",
+     "dur": 4.91,
+     "words": [
+      {
+       "w": "Then",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "start",
+       "t": 0.08,
+       "e": 0.24
+      },
+      {
+       "w": "a",
+       "t": 0.24,
+       "e": 0.38
+      },
+      {
+       "w": "chat",
+       "t": 0.38,
+       "e": 0.58
+      },
+      {
+       "w": "inside",
+       "t": 0.58,
+       "e": 0.9
+      },
+      {
+       "w": "that",
+       "t": 0.9,
+       "e": 1.3
+      },
+      {
+       "w": "project",
+       "t": 1.3,
+       "e": 1.76
+      },
+      {
+       "w": "and",
+       "t": 1.76,
+       "e": 2.08
+      },
+      {
+       "w": "ask",
+       "t": 2.08,
+       "e": 2.3
+      },
+      {
+       "w": "for",
+       "t": 2.3,
+       "e": 2.58
+      },
+      {
+       "w": "a",
+       "t": 2.58,
+       "e": 2.68
+      },
+      {
+       "w": "first",
+       "t": 2.68,
+       "e": 2.9
+      },
+      {
+       "w": "draft",
+       "t": 2.9,
+       "e": 3.18
+      },
+      {
+       "w": "of",
+       "t": 3.18,
+       "e": 3.46
+      },
+      {
+       "w": "the",
+       "t": 3.46,
+       "e": 3.56
+      },
+      {
+       "w": "kickoff",
+       "t": 3.56,
+       "e": 3.76
+      },
+      {
+       "w": "email.",
+       "t": 3.76,
+       "e": 4.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "You get one place for the brief, the instructions, and the conversations that build on them.",
+     "file": "gs102/vo/e_b1_el27ddef47_mc4b58.mp3",
+     "dur": 4.349,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.04
+      },
+      {
+       "w": "get",
+       "t": 0.04,
+       "e": 0.16
+      },
+      {
+       "w": "one",
+       "t": 0.16,
+       "e": 0.4
+      },
+      {
+       "w": "place",
+       "t": 0.4,
+       "e": 0.64
+      },
+      {
+       "w": "for",
+       "t": 0.64,
+       "e": 0.86
+      },
+      {
+       "w": "the",
+       "t": 0.86,
+       "e": 0.94
+      },
+      {
+       "w": "brief,",
+       "t": 0.94,
+       "e": 1.2
+      },
+      {
+       "w": "the",
+       "t": 1.52,
+       "e": 1.54
+      },
+      {
+       "w": "instructions,",
+       "t": 1.54,
+       "e": 1.92
+      },
+      {
+       "w": "and",
+       "t": 2.32,
+       "e": 2.38
+      },
+      {
+       "w": "the",
+       "t": 2.38,
+       "e": 2.46
+      },
+      {
+       "w": "conversations",
+       "t": 2.46,
+       "e": 2.88
+      },
+      {
+       "w": "that",
+       "t": 2.88,
+       "e": 3.28
+      },
+      {
+       "w": "build",
+       "t": 3.28,
+       "e": 3.44
+      },
+      {
+       "w": "on",
+       "t": 3.44,
+       "e": 3.64
+      },
+      {
+       "w": "them.",
+       "t": 3.64,
+       "e": 3.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs102/vo/end_b1_el8d07ed04_mc4b58.mp3",
+     "dur": 2.712,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.5
+      },
+      {
+       "w": "new",
+       "t": 0.5,
+       "e": 0.64
+      },
+      {
+       "w": "AI",
+       "t": 0.64,
+       "e": 0.86
+      },
+      {
+       "w": "tutorial",
+       "t": 0.86,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.32,
+       "e": 1.86
+      },
+      {
+       "w": "day.",
+       "t": 1.86,
+       "e": 2.14
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

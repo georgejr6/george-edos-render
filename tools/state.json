@@ -1,5 +1,5 @@
 {
- "next": 102,
+ "next": 107,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -73,7 +73,12 @@
   "Amazon Ergo vs Kimi K3.1 Pro on coding|tips",
   "Share a ChatGPT conversation|how-to",
   "Commit with Claude Code|how-to",
-  "Skills with scripts|how-to"
+  "Skills with scripts|how-to",
+  "Organize Client Work in ChatGPT|how-to",
+  "Map Code With Claude|how-to",
+  "Chart Weekly Sales With ChatGPT|how-to",
+  "Resume Claude Code By Name|how-to",
+  "Practice With ChatGPT Study Mode|how-to"
  ],
  "rot": 1,
  "fails": {
@@ -104,5 +109,32 @@
   "Artifacts in Claude|mistake": 1,
   "Custom slash commands in Claude Code|mistake": 1,
   "Connect tools to Claude Code with MCP|mistake": 1
+ },
+ "queue_done": {
+  "GEO-001": {
+   "title": "Organize Client Work in ChatGPT",
+   "slot": "2026-12-26T13:00:00Z",
+   "ep": "gs102"
+  },
+  "GEO-002": {
+   "title": "Map Code With Claude",
+   "slot": "2026-12-26T16:00:00Z",
+   "ep": "gs103"
+  },
+  "GEO-003": {
+   "title": "Chart Weekly Sales With ChatGPT",
+   "slot": "2026-12-26T19:00:00Z",
+   "ep": "gs104"
+  },
+  "GEO-004": {
+   "title": "Resume Claude Code By Name",
+   "slot": "2026-12-26T22:00:00Z",
+   "ep": "gs105"
+  },
+  "GEO-005": {
+   "title": "Practice With ChatGPT Study Mode",
+   "slot": "2026-12-27T01:00:00Z",
+   "ep": "gs106"
+  }
  }
 }

@@ -77,6 +77,11 @@ import { Video as C_gs093, built as b_gs093 } from "../episodes/gs093/Video";
 import { Video as C_gs094, built as b_gs094 } from "../episodes/gs094/Video";
 import { Video as C_gs095, built as b_gs095 } from "../episodes/gs095/Video";
 import { Video as C_gs096, built as b_gs096 } from "../episodes/gs096/Video";
+import { Video as C_gs102, built as b_gs102 } from "../episodes/gs102/Video";
+import { Video as C_gs103, built as b_gs103 } from "../episodes/gs103/Video";
+import { Video as C_gs104, built as b_gs104 } from "../episodes/gs104/Video";
+import { Video as C_gs105, built as b_gs105 } from "../episodes/gs105/Video";
+import { Video as C_gs106, built as b_gs106 } from "../episodes/gs106/Video";
 import { FPS } from "./kit/timeline";
 
 export const Root: React.FC = () => (
@@ -158,5 +163,10 @@ export const Root: React.FC = () => (
     <Composition id="GS094" component={C_gs094} durationInFrames={b_gs094.total} fps={FPS} width={1080} height={1920} />
     <Composition id="GS095" component={C_gs095} durationInFrames={b_gs095.total} fps={FPS} width={1080} height={1920} />
     <Composition id="GS096" component={C_gs096} durationInFrames={b_gs096.total} fps={FPS} width={1080} height={1920} />
+    <Composition id="GS102" component={C_gs102} durationInFrames={b_gs102.total} fps={FPS} width={1080} height={1920} />
+    <Composition id="GS103" component={C_gs103} durationInFrames={b_gs103.total} fps={FPS} width={1080} height={1920} />
+    <Composition id="GS104" component={C_gs104} durationInFrames={b_gs104.total} fps={FPS} width={1080} height={1920} />
+    <Composition id="GS105" component={C_gs105} durationInFrames={b_gs105.total} fps={FPS} width={1080} height={1920} />
+    <Composition id="GS106" component={C_gs106} durationInFrames={b_gs106.total} fps={FPS} width={1080} height={1920} />
   </>
 );

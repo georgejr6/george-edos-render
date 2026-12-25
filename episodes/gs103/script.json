@@ -1,0 +1,161 @@
+{
+ "id": "gs103",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Map Code With Claude",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Do not let Claude edit a project you cannot explain yet."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE CODE TIP",
+    "line1": "Map The Code",
+    "line2": "Before Editing",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Start Claude Code from the project folder and ask for a high level map of the code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "claude",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Give me a high-level map of the code",
+      "beat": 0
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Start from project root",
+     "beat": 0
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Then choose one feature you actually use, like the booking form.",
+    "Ask which file shows it, where the submitted data goes, and which parts you should read first."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "I use the booking form feature",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Which file shows it?",
+      "beat": 1
+     },
+     {
+      "k": "user",
+      "t": "Where does the submitted data go?",
+      "beat": 1
+     },
+     {
+      "k": "user",
+      "t": "What should I read first?",
+      "beat": 1
+     }
+    ]
+   },
+   "pills": [
+    {
+     "text": "Narrow to one component",
+     "beat": 0
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Tell Claude not to make any changes."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "carry": "c",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Don't make any changes",
+      "beat": 0
+     },
+     {
+      "k": "ok",
+      "t": "No changes made",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "Open the files it names and check the path yourself.",
+    "You get a reading list tied to a real feature instead of a tour of every folder."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Reading List",
+    "items": [
+     {
+      "t": "Open the files named",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Check the path yourself",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Reading list, not a tour",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Map Code With Claude",
+ "angle": "how-to",
+ "writer": "dots"
+}
