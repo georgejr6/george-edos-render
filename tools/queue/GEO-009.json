@@ -1,0 +1,121 @@
+{
+ "id": "GEO-009",
+ "tool": "chatgpt",
+ "topic": "Save Useful Answers in ChatGPT",
+ "angle": "how-to",
+ "facts": [
+  "ChatGPT can save a response as a project source",
+  "Add to project sources is in the response menu in a project chat",
+  "Saved responses can be reused from project sources"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Save a checked decision as a reusable project source.",
+ "script": {
+  "title": "Save Useful Answers in ChatGPT",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Do not make yourself dig through a long chat to find one decision."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CHATGPT TIP",
+     "line1": "Save Answers",
+     "line2": "In ChatGPT",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "In a ChatGPT project, find the answer you want to keep."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "user",
+       "t": "find the answer you want to keep",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Open that answer's message menu and select Add to project sources."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "user",
+       "t": "message menu",
+       "beat": 0
+      },
+      {
+       "k": "claude",
+       "t": "Add to project sources",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "Use this for a decision you have checked, like the approved wording for a recurring customer update."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Decision You Checked",
+     "items": [
+      {
+       "t": "Approved wording",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Recurring customer update",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "When you need it again, look in that project's sources instead of scrolling through the conversation.",
+     "The useful answer becomes a reference for later chats in the same project."
+    ],
+    "card": {
+     "type": "flow",
+     "nodes": [
+      {
+       "t": "The conversation",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Project sources",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Later chats",
+       "s": "",
+       "beat": 1
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
