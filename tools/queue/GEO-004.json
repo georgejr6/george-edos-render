@@ -1,0 +1,132 @@
+{
+ "id": "GEO-004",
+ "tool": "claude",
+ "topic": "Resume Claude Code By Name",
+ "angle": "how-to",
+ "facts": [
+  "The rename command names a session",
+  "The resume command accepts the saved session name",
+  "The resume command without a name opens the session picker"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Name a Claude Code session so you can resume the right conversation.",
+ "script": {
+  "title": "Resume Claude Code By Name",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Stop opening old coding chats just to find the right one."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE CODE TIP",
+     "line1": "Stop Opening",
+     "line2": "Old Chats",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "In the Claude Code session you want to keep, type slash rename followed by a short name",
+     "that says what you were doing, like booking form cleanup."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "/rename booking form cleanup",
+       "beat": 1
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Names your session",
+      "beat": 0,
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Next time you open Claude Code, type slash resume followed by that same name."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "/resume booking form cleanup",
+       "beat": 0
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Resume accepts session name",
+      "beat": 0,
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "beats": [
+     "If you forget the name, type slash resume on its own to open the session picker."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "cmd",
+       "t": "/resume",
+       "beat": 0
+      },
+      {
+       "k": "out",
+       "t": "Session picker",
+       "beat": 0
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "No name opens picker",
+      "beat": 0
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You can get back to the conversation where you left the work instead of explaining the whole project again."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Back To Work",
+     "items": [
+      {
+       "t": "Back to the conversation",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "No re-explaining",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
