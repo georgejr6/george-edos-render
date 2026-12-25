@@ -1,0 +1,146 @@
+{
+ "id": "GEO-006",
+ "tool": "chatgpt",
+ "topic": "Verify Announcements With ChatGPT",
+ "angle": "how-to",
+ "facts": [
+  "Web search can be selected before sending a prompt",
+  "Search answers may include clickable citations",
+  "The help page advises opening citations and checking dates"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Check the official source before repeating a product announcement.",
+ "script": {
+  "title": "Verify Announcements With ChatGPT",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Do not build a plan around a headline you have not opened."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CHATGPT TIP",
+     "line1": "No Plan On",
+     "line2": "Unopened Headline",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "In ChatGPT, select Web search and ask whether a specific product change is live.",
+     "Name the company, the feature, and the date you care about.",
+     "Ask for the official announcement and a help page that describes who can use it."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Web search: is this live?",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Company, feature, date?",
+       "beat": 1
+      },
+      {
+       "k": "user",
+       "t": "Official announcement and help page?",
+       "beat": 2
+      },
+      {
+       "k": "claude",
+       "t": "Shows clickable citations",
+       "beat": 2
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Then open the citations yourself and look for the rollout language."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "help.md",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "file",
+       "t": "Open citations yourself.",
+       "beat": 0
+      },
+      {
+       "k": "file",
+       "t": "Check the dates.",
+       "beat": 0
+      },
+      {
+       "k": "out",
+       "t": "Rollout language found.",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "If it says some users, do not write everyone."
+    ],
+    "card": {
+     "type": "compare",
+     "bad": {
+      "t": "Writes \"everyone\"",
+      "beat": 0,
+      "label": "BAD"
+     },
+     "good": {
+      "t": "Keeps it \"some users\"",
+      "beat": 0,
+      "label": "GOOD"
+     }
+    }
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You end with a claim you can actually defend."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Defendable Claim",
+     "items": [
+      {
+       "t": "Company, feature, date",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Announcement + help page",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Citations opened, checked",
+       "beat": 0,
+       "ok": true
+      },
+      {
+       "t": "Claim you can defend",
+       "beat": 0,
+       "ok": true
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
