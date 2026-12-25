@@ -1,0 +1,128 @@
+{
+ "id": "GEO-014",
+ "tool": "claude",
+ "topic": "Draft Briefs With Claude Artifacts",
+ "angle": "how-to",
+ "facts": [
+  "Claude can make a document as an artifact",
+  "An artifact can open beside the conversation",
+  "Edit with Claude can revise selected text in a document"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Revise one paragraph of a Claude document artifact at a time.",
+ "script": {
+  "title": "Draft Briefs With Claude Artifacts",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "Do not bury a reusable brief under a pile of chat replies."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CLAUDE TIP",
+     "line1": "Stop Burying",
+     "line2": "Project Briefs",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "Ask Claude to make a project brief as a document artifact."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Make a project brief as a document artifact",
+       "beat": 0
+      },
+      {
+       "k": "claude",
+       "t": "Creating project brief artifact...",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "beats": [
+     "Give it a goal, a list of deliverables, and a section for decisions that are still open."
+    ],
+    "card": {
+     "type": "list",
+     "title": "Brief Contents",
+     "items": [
+      {
+       "t": "Goal",
+       "beat": 0
+      },
+      {
+       "t": "List of deliverables",
+       "beat": 0
+      },
+      {
+       "t": "Open decisions section",
+       "beat": 0
+      }
+     ]
+    }
+   },
+   {
+    "id": "d",
+    "beats": [
+     "When it opens beside the conversation, highlight a paragraph that is too vague",
+     "and use Edit with Claude to ask for a tighter version of just that text."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "claude",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "claude",
+       "t": "Artifact opens beside the chat",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Edit with Claude: tighter version of this",
+       "beat": 1
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Too vague paragraph",
+      "beat": 0
+     }
+    ]
+   },
+   {
+    "id": "e",
+    "beats": [
+     "You get a brief you can revise without asking Claude to rewrite every section."
+    ],
+    "card": {
+     "type": "compare",
+     "bad": {
+      "t": "Ask Claude to rewrite every section",
+      "beat": 0,
+      "label": "BAD"
+     },
+     "good": {
+      "t": "You revise just the part that's weak",
+      "beat": 0,
+      "label": "GOOD"
+     }
+    }
+   }
+  ]
+ }
+}
