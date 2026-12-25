@@ -1,0 +1,129 @@
+{
+ "id": "GEO-015",
+ "tool": "chatgpt",
+ "topic": "Talk Through Plans With ChatGPT",
+ "angle": "how-to",
+ "facts": [
+  "ChatGPT offers voice conversations",
+  "The voice conversation transcript is added to the text chat",
+  "Voice transcripts may differ from what was actually said"
+ ],
+ "freshness": "EVERGREEN",
+ "event_date": "",
+ "written": "2026-12-25",
+ "description": "Talk out a plan, then review the transcript.",
+ "script": {
+  "title": "Talk Through Plans With ChatGPT",
+  "scenes": [
+   {
+    "id": "a",
+    "beats": [
+     "When your thoughts are scattered, say them before trying to turn them into an outline."
+    ],
+    "card": {
+     "type": "title",
+     "kicker": "CHATGPT TIP",
+     "line1": "Talk It Out",
+     "line2": "Before Outline",
+     "sub": ""
+    }
+   },
+   {
+    "id": "b",
+    "beats": [
+     "Start a voice conversation in ChatGPT and talk through a project you want to finish.",
+     "Explain what is done, what is stuck, and what has to happen next.",
+     "Ask for the next actions in plain language."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Talk through a project I want to finish",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "What's done, what's stuck, what's next",
+       "beat": 1
+      },
+      {
+       "k": "user",
+       "t": "What are the next actions, in plain language?",
+       "beat": 2
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "ChatGPT offers voice chat",
+      "beat": 0
+     }
+    ]
+   },
+   {
+    "id": "c",
+    "beats": [
+     "When you leave voice, go back to the text chat and review the transcript before copying the list.",
+     "Correct any names or details it heard wrong."
+    ],
+    "card": {
+     "type": "terminal",
+     "title": "chatgpt",
+     "carry": "b",
+     "lines": [
+      {
+       "k": "user",
+       "t": "Back to text chat: review the transcript",
+       "beat": 0
+      },
+      {
+       "k": "user",
+       "t": "Correct names/details it heard wrong",
+       "beat": 1
+      },
+      {
+       "k": "ok",
+       "t": "Transcript corrected",
+       "beat": 1
+      }
+     ]
+    },
+    "pills": [
+     {
+      "text": "Transcripts may differ",
+      "beat": 0
+     }
+    ]
+   },
+   {
+    "id": "d",
+    "beats": [
+     "You get something you can use after you stop talking."
+    ],
+    "card": {
+     "type": "flow",
+     "nodes": [
+      {
+       "t": "Talk",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Review",
+       "s": "",
+       "beat": 0
+      },
+      {
+       "t": "Use it",
+       "s": "",
+       "beat": 0
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
