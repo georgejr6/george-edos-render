@@ -248,11 +248,29 @@ def factcheck(d, item):
             for x in bad if isinstance(x.get("n"), int) and 0 < x["n"] <= len(lines)][:8]
 
 
+QUEUE = os.path.join(TOOLS, "queue")
+
+
+def queued(n):
+    """Scripts from the writer's queue (owner 2026-12-25: DOTS writes, laid out + checked before they land here). Fresh news first, then oldest first."""
+    out, today = [], dt.date.today()
+    for f in sorted(os.listdir(QUEUE)) if os.path.isdir(QUEUE) else []:
+        if not f.endswith(".json"):
+            continue
+        d = json.load(open(os.path.join(QUEUE, f), encoding="utf-8"))
+        news = d.get("freshness") in ("BREAKING", "NEWS")
+        age = (today - dt.date.fromisoformat(d["event_date"])).days if news and d.get("event_date") else 0
+        if news and age > 7:
+            continue
+        out.append(((0 if news and age <= 3 else 1, age if news else 0, f), dict(d, file=f)))
+    return [d for _, d in sorted(out, key=lambda x: x[0])][:n]
+
+
 def write(ep, item, music):
     msgs = [{"role": "system", "content": STYLE + "\n" + SCHEMA},
             {"role": "user", "content": f"Tool: {NAME[item['tool']]}\nTopic: {item['topic']}\n{ANGLE[item['angle']]}\nFacts (the only facts you may use):\n- "
              + "\n- ".join(item["facts"]) + "\n\nReturn the JSON object only."}]
-    for attempt in range(5):
+    for attempt in range(0 if item.get("script") else 5):
         raw, model = chat(msgs)
         try:
             d = json.loads(raw)
@@ -268,7 +286,12 @@ def write(ep, item, music):
         print(ep, "retry", attempt + 1, err[:6], flush=True)
         msgs += [{"role": "assistant", "content": raw}, {"role": "user", "content": "Fix these problems and return the full JSON again:\n- " + "\n- ".join(err)}]
     else:
-        raise RuntimeError(f"{ep}: writer failed validation: {err}")
+        if not item.get("script"):
+            raise RuntimeError(f"{ep}: writer failed validation: {err}")
+        d, model = item["script"], "dots"
+        err = validate(d, item)
+        if err:
+            raise RuntimeError(f"{ep}: queued script {item.get('id')} failed validation: {err}")
     for i, sc in enumerate(d["scenes"]):
         sc["id"] = "abcdef"[i]
         sc.pop("hold", None)
@@ -357,7 +380,13 @@ def prepare(n):
         n = max(1, min(n, len(slots(n))))
     state = load_state()
     state.setdefault("fails", {})
-    items = plan(n, state)
+    items = queued(n)
+    if len(items) < n:
+        try:
+            items += plan(n - len(items), state)
+        except SystemExit:
+            if not items:
+                raise
     left = eleven_left()
     print("elevenlabs chars left:", left, flush=True)
     made, when, taken = [], slots(n), {it["topic"] for it in items}
@@ -372,7 +401,7 @@ def prepare(n):
                 except RuntimeError as e:
                     key = f"{item['topic']}|{item['angle']}"
                     state["fails"][key] = state["fails"].get(key, 0) + 1
-                    spare = next_topic(item["tool"], state, taken) if attempt == 0 else None
+                    spare = None if item.get("script") else next_topic(item["tool"], state, taken) if attempt == 0 else None
                     if not spare:
                         raise
                     print("SPARE", ep, "replacing", item["topic"], "->", spare["topic"], "|", str(e)[:200], flush=True)
@@ -391,6 +420,9 @@ def prepare(n):
                 left -= 2 * sum(len(b) for sc in json.load(open(os.path.join(ROOT, "episodes", ep, "script.json"), encoding="utf-8"))["scenes"] for b in sc["beats"])  # x2: retakes
             made.append({"ep": ep, "slot": when[i], "voice": "narrator" if narr else "openai"})
             state["done"].append(f"{item['topic']}|{item['angle']}")
+            if item.get("script"):
+                state.setdefault("queue_done", {})[item["id"]] = {"title": item["topic"], "slot": when[i], "ep": ep}
+                os.remove(os.path.join(QUEUE, item["file"]))
         except Exception as e:  # noqa: BLE001  one bad Short never blocks the other four
             print("SKIP", ep, str(e)[:300], flush=True)
         state["next"] += 1

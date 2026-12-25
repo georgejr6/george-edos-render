@@ -69,7 +69,7 @@ jobs:
           EPS=$(python -c "import json;print(' '.join(x['ep'] for x in json.load(open('out_batch.json'))))")
           # commit state FIRST (so a failure later never re-plans and re-pays for the same Shorts), rebase on any concurrent push
           git config user.name "george-edos-bot" && git config user.email "actions@users.noreply.github.com"
-          git add episodes src/Root.tsx tools/state.json
+          git add -A episodes src/Root.tsx tools/state.json tools/queue
           git commit -qm "daily: ${EPS:-none made}"
           for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           git fetch -q && [ "$(git rev-parse HEAD)" = "$(git rev-parse @{u})" ] || { echo "push failed"; exit 1; }
