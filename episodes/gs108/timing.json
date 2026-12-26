@@ -1,0 +1,552 @@
+{
+ "id": "gs108",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "A fresh chat is useful when you want a second opinion without the first draft conversation shaping it.",
+     "file": "gs108/vo/a_b1_el64293f52_mc4b58.mp3",
+     "dur": 5.25,
+     "words": [
+      {
+       "w": "A",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "fresh",
+       "t": 0.06,
+       "e": 0.24
+      },
+      {
+       "w": "chat",
+       "t": 0.24,
+       "e": 0.58
+      },
+      {
+       "w": "is",
+       "t": 0.58,
+       "e": 0.84
+      },
+      {
+       "w": "useful",
+       "t": 0.84,
+       "e": 1.12
+      },
+      {
+       "w": "when",
+       "t": 1.12,
+       "e": 1.38
+      },
+      {
+       "w": "you",
+       "t": 1.38,
+       "e": 1.48
+      },
+      {
+       "w": "want",
+       "t": 1.48,
+       "e": 1.62
+      },
+      {
+       "w": "a",
+       "t": 1.62,
+       "e": 1.72
+      },
+      {
+       "w": "second",
+       "t": 1.72,
+       "e": 1.96
+      },
+      {
+       "w": "opinion",
+       "t": 1.96,
+       "e": 2.32
+      },
+      {
+       "w": "without",
+       "t": 2.32,
+       "e": 2.62
+      },
+      {
+       "w": "the",
+       "t": 2.62,
+       "e": 2.86
+      },
+      {
+       "w": "first",
+       "t": 2.86,
+       "e": 3.06
+      },
+      {
+       "w": "draft",
+       "t": 3.06,
+       "e": 3.32
+      },
+      {
+       "w": "conversation",
+       "t": 3.32,
+       "e": 3.78
+      },
+      {
+       "w": "shaping",
+       "t": 3.78,
+       "e": 4.32
+      },
+      {
+       "w": "it.",
+       "t": 4.32,
+       "e": 4.64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Start an Unpersonalized temporary chat in ChatGPT.",
+     "file": "gs108/vo/b_b1_elee6333da_mc4b58.mp3",
+     "dur": 3.633,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "an",
+       "t": 0.22,
+       "e": 0.32
+      },
+      {
+       "w": "unpersonalized",
+       "t": 0.32,
+       "e": 1.1
+      },
+      {
+       "w": "temporary",
+       "t": 1.1,
+       "e": 1.48
+      },
+      {
+       "w": "chat",
+       "t": 1.48,
+       "e": 1.96
+      },
+      {
+       "w": "in",
+       "t": 1.96,
+       "e": 2.22
+      },
+      {
+       "w": "chat",
+       "t": 2.22,
+       "e": 2.42
+      },
+      {
+       "w": "GPT.",
+       "t": 2.42,
+       "e": 2.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Paste two made up versions of the same short email and give it a rule for judging them.",
+     "file": "gs108/vo/c_b1_elbb51bc35_mc4b58.mp3",
+     "dur": 4.475,
+     "words": [
+      {
+       "w": "Paste",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "2",
+       "t": 0.14,
+       "e": 0.48
+      },
+      {
+       "w": "made",
+       "t": 0.48,
+       "e": 0.78
+      },
+      {
+       "w": "up",
+       "t": 0.78,
+       "e": 0.92
+      },
+      {
+       "w": "versions",
+       "t": 0.92,
+       "e": 1.2
+      },
+      {
+       "w": "of",
+       "t": 1.2,
+       "e": 1.44
+      },
+      {
+       "w": "the",
+       "t": 1.44,
+       "e": 1.54
+      },
+      {
+       "w": "same",
+       "t": 1.54,
+       "e": 1.76
+      },
+      {
+       "w": "short",
+       "t": 1.76,
+       "e": 2.02
+      },
+      {
+       "w": "email",
+       "t": 2.02,
+       "e": 2.32
+      },
+      {
+       "w": "and",
+       "t": 2.32,
+       "e": 2.7
+      },
+      {
+       "w": "give",
+       "t": 2.7,
+       "e": 2.86
+      },
+      {
+       "w": "it",
+       "t": 2.86,
+       "e": 3.0
+      },
+      {
+       "w": "a",
+       "t": 3.0,
+       "e": 3.04
+      },
+      {
+       "w": "rule",
+       "t": 3.04,
+       "e": 3.22
+      },
+      {
+       "w": "for",
+       "t": 3.22,
+       "e": 3.4
+      },
+      {
+       "w": "judging",
+       "t": 3.4,
+       "e": 3.62
+      },
+      {
+       "w": "them.",
+       "t": 3.62,
+       "e": 3.92
+      }
+     ]
+    },
+    {
+     "text": "Ask which one makes the next step clearer and why.",
+     "file": "gs108/vo/c_b2_el37ace7fa_mc4b58.mp3",
+     "dur": 2.849,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "which",
+       "t": 0.16,
+       "e": 0.34
+      },
+      {
+       "w": "one",
+       "t": 0.34,
+       "e": 0.58
+      },
+      {
+       "w": "makes",
+       "t": 0.58,
+       "e": 0.76
+      },
+      {
+       "w": "the",
+       "t": 0.76,
+       "e": 0.92
+      },
+      {
+       "w": "next",
+       "t": 0.92,
+       "e": 1.08
+      },
+      {
+       "w": "step",
+       "t": 1.08,
+       "e": 1.36
+      },
+      {
+       "w": "clearer",
+       "t": 1.36,
+       "e": 1.6
+      },
+      {
+       "w": "and",
+       "t": 1.6,
+       "e": 1.94
+      },
+      {
+       "w": "why.",
+       "t": 1.94,
+       "e": 2.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Then revise the weaker line yourself.",
+     "file": "gs108/vo/d_b1_eld55887db_mc4b58.mp3",
+     "dur": 2.081,
+     "words": [
+      {
+       "w": "then",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "revise",
+       "t": 0.08,
+       "e": 0.3
+      },
+      {
+       "w": "the",
+       "t": 0.3,
+       "e": 0.62
+      },
+      {
+       "w": "weaker",
+       "t": 0.62,
+       "e": 0.78
+      },
+      {
+       "w": "line",
+       "t": 0.78,
+       "e": 1.1
+      },
+      {
+       "w": "yourself.",
+       "t": 1.1,
+       "e": 1.38
+      }
+     ]
+    },
+    {
+     "text": "Keep names and real customer details out of the example.",
+     "file": "gs108/vo/d_b2_el0bb599c0_mc4b58.mp3",
+     "dur": 3.328,
+     "words": [
+      {
+       "w": "Keep",
+       "t": 0.0,
+       "e": 0.14
+      },
+      {
+       "w": "names",
+       "t": 0.14,
+       "e": 0.4
+      },
+      {
+       "w": "and",
+       "t": 0.4,
+       "e": 0.68
+      },
+      {
+       "w": "real",
+       "t": 0.68,
+       "e": 0.86
+      },
+      {
+       "w": "customer",
+       "t": 0.86,
+       "e": 1.26
+      },
+      {
+       "w": "details",
+       "t": 1.26,
+       "e": 1.7
+      },
+      {
+       "w": "out",
+       "t": 1.7,
+       "e": 2.08
+      },
+      {
+       "w": "of",
+       "t": 2.08,
+       "e": 2.18
+      },
+      {
+       "w": "the",
+       "t": 2.18,
+       "e": 2.3
+      },
+      {
+       "w": "example.",
+       "t": 2.3,
+       "e": 2.62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "You get a fresh comparison without adding that temporary chat to your regular history.",
+     "file": "gs108/vo/e_b1_elabacaf77_mc4b58.mp3",
+     "dur": 4.497,
+     "words": [
+      {
+       "w": "you",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.16
+      },
+      {
+       "w": "a",
+       "t": 0.16,
+       "e": 0.24
+      },
+      {
+       "w": "fresh",
+       "t": 0.24,
+       "e": 0.44
+      },
+      {
+       "w": "comparison",
+       "t": 0.44,
+       "e": 0.98
+      },
+      {
+       "w": "without",
+       "t": 0.98,
+       "e": 1.28
+      },
+      {
+       "w": "adding",
+       "t": 1.28,
+       "e": 1.7
+      },
+      {
+       "w": "that",
+       "t": 1.7,
+       "e": 1.94
+      },
+      {
+       "w": "temporary",
+       "t": 1.94,
+       "e": 2.28
+      },
+      {
+       "w": "chat",
+       "t": 2.28,
+       "e": 2.66
+      },
+      {
+       "w": "to",
+       "t": 2.66,
+       "e": 2.92
+      },
+      {
+       "w": "your",
+       "t": 2.92,
+       "e": 3.02
+      },
+      {
+       "w": "regular",
+       "t": 3.02,
+       "e": 3.3
+      },
+      {
+       "w": "history.",
+       "t": 3.3,
+       "e": 3.62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs108/vo/end_b1_el8d07ed04_mc4b58.mp3",
+     "dur": 2.67,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "for",
+       "t": 0.22,
+       "e": 0.44
+      },
+      {
+       "w": "a",
+       "t": 0.44,
+       "e": 0.52
+      },
+      {
+       "w": "new",
+       "t": 0.52,
+       "e": 0.66
+      },
+      {
+       "w": "AI",
+       "t": 0.66,
+       "e": 0.92
+      },
+      {
+       "w": "tutorial",
+       "t": 0.92,
+       "e": 1.32
+      },
+      {
+       "w": "every",
+       "t": 1.32,
+       "e": 1.84
+      },
+      {
+       "w": "day.",
+       "t": 1.84,
+       "e": 2.08
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

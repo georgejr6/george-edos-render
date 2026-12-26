@@ -1,0 +1,130 @@
+{
+ "id": "gs110",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Save Useful Answers in ChatGPT",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Do not make yourself dig through a long chat to find one decision."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Save Answers",
+    "line2": "In ChatGPT",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "In a ChatGPT project, find the answer you want to keep."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "find the answer you want to keep",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Open that answer's message menu and select Add to project sources."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "message menu",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "Add to project sources",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Use this for a decision you have checked, like the approved wording for a recurring customer update."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Decision You Checked",
+    "items": [
+     {
+      "t": "Approved wording",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Recurring customer update",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "When you need it again, look in that project's sources instead of scrolling through the conversation.",
+    "The useful answer becomes a reference for later chats in the same project."
+   ],
+   "card": {
+    "type": "flow",
+    "nodes": [
+     {
+      "t": "The conversation",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Project sources",
+      "s": "",
+      "beat": 0
+     },
+     {
+      "t": "Later chats",
+      "s": "",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Save Useful Answers in ChatGPT",
+ "angle": "how-to",
+ "writer": "dots"
+}

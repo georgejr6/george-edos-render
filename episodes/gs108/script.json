@@ -1,0 +1,133 @@
+{
+ "id": "gs108",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Compare Drafts in ChatGPT",
+ "music": "music/investigation_beginning.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "A fresh chat is useful when you want a second opinion without the first draft conversation shaping it."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Second Opinion",
+    "line2": "Without Bias",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Start an Unpersonalized temporary chat in ChatGPT."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Start an unpersonalized temporary chat",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "Won't use saved memories",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Paste two made up versions of the same short email and give it a rule for judging them.",
+    "Ask which one makes the next step clearer and why."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "carry": "b",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Paste two made up email versions + rule",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Which makes next step clearer, and why?",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Then revise the weaker line yourself.",
+    "Keep names and real customer details out of the example."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Your Next Steps",
+    "items": [
+     {
+      "t": "Revise the weaker line",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No real names/details",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "You get a fresh comparison without adding that temporary chat to your regular history."
+   ],
+   "card": {
+    "type": "list",
+    "title": "The Payoff",
+    "items": [
+     {
+      "t": "Fresh comparison",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Not saved to history",
+      "beat": 0,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Compare Drafts in ChatGPT",
+ "angle": "how-to",
+ "writer": "dots"
+}

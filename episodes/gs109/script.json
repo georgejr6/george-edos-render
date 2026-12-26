@@ -1,0 +1,126 @@
+{
+ "id": "gs109",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Audit a Chart in ChatGPT",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "A chart can hide a bad total behind a clean picture."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Clean Picture",
+    "line2": "Hides Bad Total",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Upload your sheet and ask ChatGPT to chart how many support requests arrived each day."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Upload sheet, chart requests by day",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "Chart created from your data",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "On the web, open Chart options for the interactive chart and select View as table."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Chart options",
+    "items": [
+     {
+      "t": "Open Chart options",
+      "beat": 0
+     },
+     {
+      "t": "Select View as table",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Pick a day and compare the count against the rows dated that day in your source."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Chart's count for that day",
+     "beat": 0,
+     "label": "BAD"
+    },
+    "good": {
+     "t": "Rows dated that day in your source",
+     "beat": 0,
+     "label": "GOOD"
+    }
+   }
+  },
+  {
+   "id": "e",
+   "beats": [
+    "If it differs, ask how blank dates and duplicate rows were handled.",
+    "Now you have a place to check what the chart actually counted."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "How were blank dates & duplicates handled?",
+      "beat": 0
+     },
+     {
+      "k": "claude",
+      "t": "Now you can check what it counted",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Audit a Chart in ChatGPT",
+ "angle": "how-to",
+ "writer": "dots"
+}
