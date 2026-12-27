@@ -1,5 +1,5 @@
 {
- "next": 112,
+ "next": 117,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -83,7 +83,12 @@
   "Compare Drafts in ChatGPT|how-to",
   "Audit a Chart in ChatGPT|how-to",
   "Save Useful Answers in ChatGPT|how-to",
-  "Undo Edits With Claude Code|how-to"
+  "Undo Edits With Claude Code|how-to",
+  "Plan Before Editing With Claude|how-to",
+  "Reuse Checklists With Claude Skills|how-to",
+  "Queue Followups in Claude Code|how-to",
+  "Draft Briefs With Claude Artifacts|how-to",
+  "Talk Through Plans With ChatGPT|how-to"
  ],
  "rot": 1,
  "fails": {
@@ -165,6 +170,31 @@
    "title": "Undo Edits With Claude Code",
    "slot": "2026-12-28T01:00:00Z",
    "ep": "gs111"
+  },
+  "GEO-011": {
+   "title": "Plan Before Editing With Claude",
+   "slot": "2026-12-28T13:00:00Z",
+   "ep": "gs112"
+  },
+  "GEO-012": {
+   "title": "Reuse Checklists With Claude Skills",
+   "slot": "2026-12-28T16:00:00Z",
+   "ep": "gs113"
+  },
+  "GEO-013": {
+   "title": "Queue Followups in Claude Code",
+   "slot": "2026-12-28T19:00:00Z",
+   "ep": "gs114"
+  },
+  "GEO-014": {
+   "title": "Draft Briefs With Claude Artifacts",
+   "slot": "2026-12-28T22:00:00Z",
+   "ep": "gs115"
+  },
+  "GEO-015": {
+   "title": "Talk Through Plans With ChatGPT",
+   "slot": "2026-12-29T01:00:00Z",
+   "ep": "gs116"
   }
  }
 }

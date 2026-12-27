@@ -1,0 +1,567 @@
+{
+ "id": "gs116",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "When your thoughts are scattered, say them before trying to turn them into an outline.",
+     "file": "gs116/vo/a_b1_elbca7fd4a_mc4b58.mp3",
+     "dur": 4.042,
+     "words": [
+      {
+       "w": "When",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "your",
+       "t": 0.06,
+       "e": 0.16
+      },
+      {
+       "w": "thoughts",
+       "t": 0.16,
+       "e": 0.38
+      },
+      {
+       "w": "are",
+       "t": 0.38,
+       "e": 0.54
+      },
+      {
+       "w": "scattered,",
+       "t": 0.54,
+       "e": 0.92
+      },
+      {
+       "w": "say",
+       "t": 1.16,
+       "e": 1.32
+      },
+      {
+       "w": "them",
+       "t": 1.32,
+       "e": 1.5
+      },
+      {
+       "w": "before",
+       "t": 1.5,
+       "e": 1.72
+      },
+      {
+       "w": "trying",
+       "t": 1.72,
+       "e": 2.06
+      },
+      {
+       "w": "to",
+       "t": 2.06,
+       "e": 2.22
+      },
+      {
+       "w": "turn",
+       "t": 2.22,
+       "e": 2.42
+      },
+      {
+       "w": "them",
+       "t": 2.42,
+       "e": 2.58
+      },
+      {
+       "w": "into",
+       "t": 2.58,
+       "e": 2.82
+      },
+      {
+       "w": "an",
+       "t": 2.82,
+       "e": 2.98
+      },
+      {
+       "w": "outline.",
+       "t": 2.98,
+       "e": 3.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Start a voice conversation in ChatGPT and talk through a project you want to finish.",
+     "file": "gs116/vo/b_b1_el80c44bef_mc4b58.mp3",
+     "dur": 4.603,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.16
+      },
+      {
+       "w": "a",
+       "t": 0.16,
+       "e": 0.24
+      },
+      {
+       "w": "voice",
+       "t": 0.24,
+       "e": 0.46
+      },
+      {
+       "w": "conversation",
+       "t": 0.46,
+       "e": 0.98
+      },
+      {
+       "w": "in",
+       "t": 0.98,
+       "e": 1.3
+      },
+      {
+       "w": "chat",
+       "t": 1.3,
+       "e": 1.48
+      },
+      {
+       "w": "GPT",
+       "t": 1.48,
+       "e": 2.0
+      },
+      {
+       "w": "and",
+       "t": 2.0,
+       "e": 2.4
+      },
+      {
+       "w": "talk",
+       "t": 2.4,
+       "e": 2.58
+      },
+      {
+       "w": "through",
+       "t": 2.58,
+       "e": 2.8
+      },
+      {
+       "w": "a",
+       "t": 2.8,
+       "e": 2.9
+      },
+      {
+       "w": "project",
+       "t": 2.9,
+       "e": 3.24
+      },
+      {
+       "w": "you",
+       "t": 3.24,
+       "e": 3.44
+      },
+      {
+       "w": "want",
+       "t": 3.44,
+       "e": 3.58
+      },
+      {
+       "w": "to",
+       "t": 3.58,
+       "e": 3.66
+      },
+      {
+       "w": "finish.",
+       "t": 3.66,
+       "e": 3.94
+      }
+     ]
+    },
+    {
+     "text": "Explain what is done, what is stuck, and what has to happen next.",
+     "file": "gs116/vo/b_b2_el8fff7de9_mc4b58.mp3",
+     "dur": 3.606,
+     "words": [
+      {
+       "w": "Explain",
+       "t": 0.0,
+       "e": 0.26
+      },
+      {
+       "w": "what",
+       "t": 0.26,
+       "e": 0.5
+      },
+      {
+       "w": "is",
+       "t": 0.5,
+       "e": 0.58
+      },
+      {
+       "w": "done,",
+       "t": 0.58,
+       "e": 0.86
+      },
+      {
+       "w": "what",
+       "t": 1.12,
+       "e": 1.24
+      },
+      {
+       "w": "is",
+       "t": 1.24,
+       "e": 1.32
+      },
+      {
+       "w": "stuck,",
+       "t": 1.32,
+       "e": 1.62
+      },
+      {
+       "w": "and",
+       "t": 1.86,
+       "e": 1.92
+      },
+      {
+       "w": "what",
+       "t": 1.92,
+       "e": 2.06
+      },
+      {
+       "w": "has",
+       "t": 2.06,
+       "e": 2.26
+      },
+      {
+       "w": "to",
+       "t": 2.26,
+       "e": 2.42
+      },
+      {
+       "w": "happen",
+       "t": 2.42,
+       "e": 2.66
+      },
+      {
+       "w": "next.",
+       "t": 2.66,
+       "e": 2.94
+      }
+     ]
+    },
+    {
+     "text": "Ask for the next actions in plain language.",
+     "file": "gs116/vo/b_b3_elbdfbec6b_mc4b58.mp3",
+     "dur": 2.379,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "for",
+       "t": 0.22,
+       "e": 0.36
+      },
+      {
+       "w": "the",
+       "t": 0.36,
+       "e": 0.46
+      },
+      {
+       "w": "next",
+       "t": 0.46,
+       "e": 0.62
+      },
+      {
+       "w": "actions",
+       "t": 0.62,
+       "e": 0.92
+      },
+      {
+       "w": "in",
+       "t": 0.92,
+       "e": 1.22
+      },
+      {
+       "w": "plain",
+       "t": 1.22,
+       "e": 1.38
+      },
+      {
+       "w": "language.",
+       "t": 1.38,
+       "e": 1.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "When you leave voice, go back to the text chat and review the transcript before copying the list.",
+     "file": "gs116/vo/c_b1_elaf450f17_mc4b58.mp3",
+     "dur": 5.075,
+     "words": [
+      {
+       "w": "When",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "you",
+       "t": 0.08,
+       "e": 0.16
+      },
+      {
+       "w": "leave",
+       "t": 0.16,
+       "e": 0.32
+      },
+      {
+       "w": "Voice,",
+       "t": 0.32,
+       "e": 0.64
+      },
+      {
+       "w": "go",
+       "t": 0.98,
+       "e": 1.06
+      },
+      {
+       "w": "back",
+       "t": 1.06,
+       "e": 1.26
+      },
+      {
+       "w": "to",
+       "t": 1.26,
+       "e": 1.42
+      },
+      {
+       "w": "the",
+       "t": 1.42,
+       "e": 1.52
+      },
+      {
+       "w": "text",
+       "t": 1.52,
+       "e": 1.7
+      },
+      {
+       "w": "chat",
+       "t": 1.7,
+       "e": 2.06
+      },
+      {
+       "w": "and",
+       "t": 2.06,
+       "e": 2.32
+      },
+      {
+       "w": "review",
+       "t": 2.32,
+       "e": 2.54
+      },
+      {
+       "w": "the",
+       "t": 2.54,
+       "e": 2.74
+      },
+      {
+       "w": "transcript",
+       "t": 2.74,
+       "e": 3.12
+      },
+      {
+       "w": "before",
+       "t": 3.12,
+       "e": 3.54
+      },
+      {
+       "w": "copying",
+       "t": 3.54,
+       "e": 3.98
+      },
+      {
+       "w": "the",
+       "t": 3.98,
+       "e": 4.16
+      },
+      {
+       "w": "list.",
+       "t": 4.16,
+       "e": 4.36
+      }
+     ]
+    },
+    {
+     "text": "Correct any names or details it heard wrong.",
+     "file": "gs116/vo/c_b2_el2d99c3e3_mc4b58.mp3",
+     "dur": 2.623,
+     "words": [
+      {
+       "w": "Correct",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "any",
+       "t": 0.18,
+       "e": 0.42
+      },
+      {
+       "w": "names",
+       "t": 0.42,
+       "e": 0.78
+      },
+      {
+       "w": "or",
+       "t": 0.78,
+       "e": 0.94
+      },
+      {
+       "w": "details",
+       "t": 0.94,
+       "e": 1.24
+      },
+      {
+       "w": "that",
+       "t": 1.24,
+       "e": 1.54
+      },
+      {
+       "w": "heard",
+       "t": 1.54,
+       "e": 1.7
+      },
+      {
+       "w": "wrong.",
+       "t": 1.7,
+       "e": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "You get something you can use after you stop talking.",
+     "file": "gs116/vo/d_b1_el193ba887_mc4b58.mp3",
+     "dur": 2.844,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.18
+      },
+      {
+       "w": "something",
+       "t": 0.18,
+       "e": 0.44
+      },
+      {
+       "w": "you",
+       "t": 0.44,
+       "e": 0.66
+      },
+      {
+       "w": "can",
+       "t": 0.66,
+       "e": 0.8
+      },
+      {
+       "w": "use",
+       "t": 0.8,
+       "e": 1.04
+      },
+      {
+       "w": "after",
+       "t": 1.04,
+       "e": 1.42
+      },
+      {
+       "w": "you",
+       "t": 1.42,
+       "e": 1.58
+      },
+      {
+       "w": "stop",
+       "t": 1.58,
+       "e": 1.8
+      },
+      {
+       "w": "talking.",
+       "t": 1.8,
+       "e": 2.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs116/vo/end_b1_el8d07ed04_mc4b58.mp3",
+     "dur": 2.624,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "a",
+       "t": 0.38,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.62
+      },
+      {
+       "w": "AI",
+       "t": 0.62,
+       "e": 0.84
+      },
+      {
+       "w": "tutorial",
+       "t": 0.84,
+       "e": 1.2
+      },
+      {
+       "w": "every",
+       "t": 1.2,
+       "e": 1.78
+      },
+      {
+       "w": "day.",
+       "t": 1.78,
+       "e": 2.04
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

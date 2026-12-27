@@ -1,0 +1,545 @@
+{
+ "id": "gs112",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Do not approve an edit before you know what will change.",
+     "file": "gs112/vo/a_b1_el8ab13cca_mc4b58.mp3",
+     "dur": 2.888,
+     "words": [
+      {
+       "w": "Do",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "not",
+       "t": 0.06,
+       "e": 0.18
+      },
+      {
+       "w": "approve",
+       "t": 0.18,
+       "e": 0.44
+      },
+      {
+       "w": "and",
+       "t": 0.44,
+       "e": 0.6
+      },
+      {
+       "w": "edit",
+       "t": 0.6,
+       "e": 0.84
+      },
+      {
+       "w": "before",
+       "t": 0.84,
+       "e": 1.18
+      },
+      {
+       "w": "you",
+       "t": 1.18,
+       "e": 1.38
+      },
+      {
+       "w": "know",
+       "t": 1.38,
+       "e": 1.52
+      },
+      {
+       "w": "what",
+       "t": 1.52,
+       "e": 1.68
+      },
+      {
+       "w": "will",
+       "t": 1.68,
+       "e": 1.78
+      },
+      {
+       "w": "change.",
+       "t": 1.78,
+       "e": 2.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Start a Claude Code session in Plan mode and describe one small change, like adding a confirmation after a form submits.",
+     "file": "gs112/vo/b_b1_el49682d30_mc4b58.mp3",
+     "dur": 6.779,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "a",
+       "t": 0.2,
+       "e": 0.28
+      },
+      {
+       "w": "Claude",
+       "t": 0.28,
+       "e": 0.52
+      },
+      {
+       "w": "Code",
+       "t": 0.52,
+       "e": 0.8
+      },
+      {
+       "w": "session",
+       "t": 0.8,
+       "e": 1.02
+      },
+      {
+       "w": "in",
+       "t": 1.02,
+       "e": 1.28
+      },
+      {
+       "w": "plan",
+       "t": 1.28,
+       "e": 1.5
+      },
+      {
+       "w": "mode",
+       "t": 1.5,
+       "e": 1.84
+      },
+      {
+       "w": "and",
+       "t": 1.84,
+       "e": 2.08
+      },
+      {
+       "w": "describe",
+       "t": 2.08,
+       "e": 2.32
+      },
+      {
+       "w": "one",
+       "t": 2.32,
+       "e": 2.66
+      },
+      {
+       "w": "small",
+       "t": 2.66,
+       "e": 2.98
+      },
+      {
+       "w": "change,",
+       "t": 2.98,
+       "e": 3.32
+      },
+      {
+       "w": "like",
+       "t": 3.6,
+       "e": 3.68
+      },
+      {
+       "w": "adding",
+       "t": 3.68,
+       "e": 3.98
+      },
+      {
+       "w": "a",
+       "t": 3.98,
+       "e": 4.16
+      },
+      {
+       "w": "confirmation",
+       "t": 4.16,
+       "e": 4.46
+      },
+      {
+       "w": "after",
+       "t": 4.46,
+       "e": 5.2
+      },
+      {
+       "w": "a",
+       "t": 5.2,
+       "e": 5.36
+      },
+      {
+       "w": "form",
+       "t": 5.36,
+       "e": 5.58
+      },
+      {
+       "w": "submits.",
+       "t": 5.58,
+       "e": 6.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Ask which files it expects to touch and how it will check the result.",
+     "file": "gs112/vo/c_b1_el9705c053_mc4b58.mp3",
+     "dur": 3.698,
+     "words": [
+      {
+       "w": "Ask",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "which",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "files",
+       "t": 0.38,
+       "e": 0.68
+      },
+      {
+       "w": "it",
+       "t": 0.68,
+       "e": 0.94
+      },
+      {
+       "w": "expects",
+       "t": 0.94,
+       "e": 1.14
+      },
+      {
+       "w": "to",
+       "t": 1.14,
+       "e": 1.48
+      },
+      {
+       "w": "touch",
+       "t": 1.48,
+       "e": 1.72
+      },
+      {
+       "w": "and",
+       "t": 1.72,
+       "e": 2.0
+      },
+      {
+       "w": "how",
+       "t": 2.0,
+       "e": 2.2
+      },
+      {
+       "w": "it",
+       "t": 2.2,
+       "e": 2.36
+      },
+      {
+       "w": "will",
+       "t": 2.36,
+       "e": 2.48
+      },
+      {
+       "w": "check",
+       "t": 2.48,
+       "e": 2.66
+      },
+      {
+       "w": "the",
+       "t": 2.66,
+       "e": 2.84
+      },
+      {
+       "w": "result.",
+       "t": 2.84,
+       "e": 3.12
+      }
+     ]
+    },
+    {
+     "text": "Read the proposed plan and tell it what to narrow.",
+     "file": "gs112/vo/c_b2_elc75d3666_mc4b58.mp3",
+     "dur": 2.69,
+     "words": [
+      {
+       "w": "Read",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "the",
+       "t": 0.12,
+       "e": 0.24
+      },
+      {
+       "w": "proposed",
+       "t": 0.24,
+       "e": 0.48
+      },
+      {
+       "w": "plan",
+       "t": 0.48,
+       "e": 0.92
+      },
+      {
+       "w": "and",
+       "t": 0.92,
+       "e": 1.26
+      },
+      {
+       "w": "tell",
+       "t": 1.26,
+       "e": 1.44
+      },
+      {
+       "w": "it",
+       "t": 1.44,
+       "e": 1.52
+      },
+      {
+       "w": "what",
+       "t": 1.52,
+       "e": 1.68
+      },
+      {
+       "w": "to",
+       "t": 1.68,
+       "e": 1.82
+      },
+      {
+       "w": "narrow.",
+       "t": 1.82,
+       "e": 2.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "When it is right, approve the plan with manual edit approval if you want to review each change.",
+     "file": "gs112/vo/d_b1_el2e549ff9_mc4b58.mp3",
+     "dur": 5.057,
+     "words": [
+      {
+       "w": "When",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "it",
+       "t": 0.08,
+       "e": 0.16
+      },
+      {
+       "w": "is",
+       "t": 0.16,
+       "e": 0.26
+      },
+      {
+       "w": "right,",
+       "t": 0.26,
+       "e": 0.52
+      },
+      {
+       "w": "approve",
+       "t": 0.76,
+       "e": 0.96
+      },
+      {
+       "w": "the",
+       "t": 0.96,
+       "e": 1.2
+      },
+      {
+       "w": "plan",
+       "t": 1.2,
+       "e": 1.4
+      },
+      {
+       "w": "with",
+       "t": 1.4,
+       "e": 1.6
+      },
+      {
+       "w": "manual",
+       "t": 1.6,
+       "e": 1.88
+      },
+      {
+       "w": "edit",
+       "t": 1.88,
+       "e": 2.22
+      },
+      {
+       "w": "approval",
+       "t": 2.22,
+       "e": 2.6
+      },
+      {
+       "w": "if",
+       "t": 2.6,
+       "e": 3.06
+      },
+      {
+       "w": "you",
+       "t": 3.06,
+       "e": 3.16
+      },
+      {
+       "w": "want",
+       "t": 3.16,
+       "e": 3.32
+      },
+      {
+       "w": "to",
+       "t": 3.32,
+       "e": 3.48
+      },
+      {
+       "w": "review",
+       "t": 3.48,
+       "e": 3.74
+      },
+      {
+       "w": "each",
+       "t": 3.74,
+       "e": 3.98
+      },
+      {
+       "w": "change.",
+       "t": 3.98,
+       "e": 4.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "You separate deciding what to build from editing the files.",
+     "file": "gs112/vo/e_b1_el7a9f4cc4_mc4b58.mp3",
+     "dur": 3.169,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "separate",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "deciding",
+       "t": 0.28,
+       "e": 0.66
+      },
+      {
+       "w": "what",
+       "t": 0.66,
+       "e": 1.14
+      },
+      {
+       "w": "to",
+       "t": 1.14,
+       "e": 1.28
+      },
+      {
+       "w": "build",
+       "t": 1.28,
+       "e": 1.46
+      },
+      {
+       "w": "from",
+       "t": 1.46,
+       "e": 1.68
+      },
+      {
+       "w": "editing",
+       "t": 1.68,
+       "e": 1.92
+      },
+      {
+       "w": "the",
+       "t": 1.92,
+       "e": 2.2
+      },
+      {
+       "w": "files.",
+       "t": 2.2,
+       "e": 2.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs112/vo/end_b1_el45358d64_mc4b58.mp3",
+     "dur": 2.623,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.22
+      },
+      {
+       "w": "for",
+       "t": 0.22,
+       "e": 0.46
+      },
+      {
+       "w": "a",
+       "t": 0.46,
+       "e": 0.56
+      },
+      {
+       "w": "new",
+       "t": 0.56,
+       "e": 0.7
+      },
+      {
+       "w": "cloud",
+       "t": 0.7,
+       "e": 0.94
+      },
+      {
+       "w": "tutorial",
+       "t": 0.94,
+       "e": 1.42
+      },
+      {
+       "w": "every",
+       "t": 1.42,
+       "e": 1.8
+      },
+      {
+       "w": "day.",
+       "t": 1.8,
+       "e": 2.06
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

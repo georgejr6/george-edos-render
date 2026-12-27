@@ -1,0 +1,545 @@
+{
+ "id": "gs113",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "If you paste the same review checklist into every coding session, turn it into a Claude Code skill.",
+     "file": "gs113/vo/a_b1_el0cbc3ec7_mc4b58.mp3",
+     "dur": 5.221,
+     "words": [
+      {
+       "w": "If",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "you",
+       "t": 0.1,
+       "e": 0.2
+      },
+      {
+       "w": "paste",
+       "t": 0.2,
+       "e": 0.4
+      },
+      {
+       "w": "the",
+       "t": 0.4,
+       "e": 0.58
+      },
+      {
+       "w": "same",
+       "t": 0.58,
+       "e": 0.8
+      },
+      {
+       "w": "review",
+       "t": 0.8,
+       "e": 1.0
+      },
+      {
+       "w": "checklist",
+       "t": 1.0,
+       "e": 1.46
+      },
+      {
+       "w": "into",
+       "t": 1.46,
+       "e": 1.86
+      },
+      {
+       "w": "every",
+       "t": 1.86,
+       "e": 2.18
+      },
+      {
+       "w": "coding",
+       "t": 2.18,
+       "e": 2.46
+      },
+      {
+       "w": "session,",
+       "t": 2.46,
+       "e": 2.82
+      },
+      {
+       "w": "turn",
+       "t": 3.16,
+       "e": 3.3
+      },
+      {
+       "w": "it",
+       "t": 3.3,
+       "e": 3.4
+      },
+      {
+       "w": "into",
+       "t": 3.4,
+       "e": 3.64
+      },
+      {
+       "w": "a",
+       "t": 3.64,
+       "e": 3.76
+      },
+      {
+       "w": "cloud",
+       "t": 3.76,
+       "e": 3.98
+      },
+      {
+       "w": "code",
+       "t": 3.98,
+       "e": 4.3
+      },
+      {
+       "w": "skill.",
+       "t": 4.3,
+       "e": 4.58
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "In your project, make a skill folder inside the project skills directory.",
+     "file": "gs113/vo/b_b1_el0b90dc0b_mc4b58.mp3",
+     "dur": 3.916,
+     "words": [
+      {
+       "w": "In",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "your",
+       "t": 0.06,
+       "e": 0.12
+      },
+      {
+       "w": "project,",
+       "t": 0.12,
+       "e": 0.56
+      },
+      {
+       "w": "make",
+       "t": 0.78,
+       "e": 0.86
+      },
+      {
+       "w": "a",
+       "t": 0.86,
+       "e": 0.98
+      },
+      {
+       "w": "skill",
+       "t": 0.98,
+       "e": 1.18
+      },
+      {
+       "w": "folder",
+       "t": 1.18,
+       "e": 1.5
+      },
+      {
+       "w": "inside",
+       "t": 1.5,
+       "e": 1.82
+      },
+      {
+       "w": "the",
+       "t": 1.82,
+       "e": 2.14
+      },
+      {
+       "w": "Project",
+       "t": 2.14,
+       "e": 2.4
+      },
+      {
+       "w": "Skills",
+       "t": 2.4,
+       "e": 2.74
+      },
+      {
+       "w": "Directory.",
+       "t": 2.74,
+       "e": 3.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Add a skill file with a short description at the top and the actual checklist below it.",
+     "file": "gs113/vo/c_b1_el445c4a99_mc4b58.mp3",
+     "dur": 4.69,
+     "words": [
+      {
+       "w": "Add",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "a",
+       "t": 0.08,
+       "e": 0.16
+      },
+      {
+       "w": "skill",
+       "t": 0.16,
+       "e": 0.38
+      },
+      {
+       "w": "file",
+       "t": 0.38,
+       "e": 0.7
+      },
+      {
+       "w": "with",
+       "t": 0.7,
+       "e": 0.94
+      },
+      {
+       "w": "a",
+       "t": 0.94,
+       "e": 1.04
+      },
+      {
+       "w": "short",
+       "t": 1.04,
+       "e": 1.26
+      },
+      {
+       "w": "description",
+       "t": 1.26,
+       "e": 1.6
+      },
+      {
+       "w": "at",
+       "t": 1.6,
+       "e": 1.98
+      },
+      {
+       "w": "the",
+       "t": 1.98,
+       "e": 2.08
+      },
+      {
+       "w": "top",
+       "t": 2.08,
+       "e": 2.34
+      },
+      {
+       "w": "and",
+       "t": 2.34,
+       "e": 2.62
+      },
+      {
+       "w": "the",
+       "t": 2.62,
+       "e": 2.7
+      },
+      {
+       "w": "actual",
+       "t": 2.7,
+       "e": 2.96
+      },
+      {
+       "w": "checklist",
+       "t": 2.96,
+       "e": 3.3
+      },
+      {
+       "w": "below",
+       "t": 3.3,
+       "e": 3.82
+      },
+      {
+       "w": "it.",
+       "t": 3.82,
+       "e": 4.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Start with a simple job like checking an export for blank column names.",
+     "file": "gs113/vo/d_b1_el1947c46b_mc4b58.mp3",
+     "dur": 4.175,
+     "words": [
+      {
+       "w": "Start",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "with",
+       "t": 0.18,
+       "e": 0.34
+      },
+      {
+       "w": "a",
+       "t": 0.34,
+       "e": 0.44
+      },
+      {
+       "w": "simple",
+       "t": 0.44,
+       "e": 0.66
+      },
+      {
+       "w": "job,",
+       "t": 0.66,
+       "e": 1.0
+      },
+      {
+       "w": "like",
+       "t": 1.26,
+       "e": 1.34
+      },
+      {
+       "w": "checking",
+       "t": 1.34,
+       "e": 1.58
+      },
+      {
+       "w": "an",
+       "t": 1.58,
+       "e": 1.8
+      },
+      {
+       "w": "export",
+       "t": 1.8,
+       "e": 2.1
+      },
+      {
+       "w": "for",
+       "t": 2.1,
+       "e": 2.5
+      },
+      {
+       "w": "blank",
+       "t": 2.5,
+       "e": 2.72
+      },
+      {
+       "w": "column",
+       "t": 2.72,
+       "e": 3.04
+      },
+      {
+       "w": "names.",
+       "t": 3.04,
+       "e": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "beats": [
+    {
+     "text": "Run the skill by its slash command.",
+     "file": "gs113/vo/e_b1_ele167ec7b_mc4b58.mp3",
+     "dur": 2.15,
+     "words": [
+      {
+       "w": "Run",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "the",
+       "t": 0.1,
+       "e": 0.22
+      },
+      {
+       "w": "skill",
+       "t": 0.22,
+       "e": 0.4
+      },
+      {
+       "w": "by",
+       "t": 0.4,
+       "e": 0.66
+      },
+      {
+       "w": "its",
+       "t": 0.66,
+       "e": 0.76
+      },
+      {
+       "w": "slash",
+       "t": 0.76,
+       "e": 1.06
+      },
+      {
+       "w": "command.",
+       "t": 1.06,
+       "e": 1.44
+      }
+     ]
+    },
+    {
+     "text": "You get one checklist you can improve in one place instead of rewriting it for each chat.",
+     "file": "gs113/vo/e_b2_elf082d74c_mc4b58.mp3",
+     "dur": 4.466,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "get",
+       "t": 0.06,
+       "e": 0.16
+      },
+      {
+       "w": "one",
+       "t": 0.16,
+       "e": 0.4
+      },
+      {
+       "w": "checklist",
+       "t": 0.4,
+       "e": 0.7
+      },
+      {
+       "w": "you",
+       "t": 0.7,
+       "e": 1.02
+      },
+      {
+       "w": "can",
+       "t": 1.02,
+       "e": 1.12
+      },
+      {
+       "w": "improve",
+       "t": 1.12,
+       "e": 1.38
+      },
+      {
+       "w": "in",
+       "t": 1.38,
+       "e": 1.6
+      },
+      {
+       "w": "one",
+       "t": 1.6,
+       "e": 1.78
+      },
+      {
+       "w": "place",
+       "t": 1.78,
+       "e": 2.08
+      },
+      {
+       "w": "instead",
+       "t": 2.08,
+       "e": 2.48
+      },
+      {
+       "w": "of",
+       "t": 2.48,
+       "e": 2.68
+      },
+      {
+       "w": "rewriting",
+       "t": 2.68,
+       "e": 2.98
+      },
+      {
+       "w": "it",
+       "t": 2.98,
+       "e": 3.26
+      },
+      {
+       "w": "for",
+       "t": 3.26,
+       "e": 3.4
+      },
+      {
+       "w": "each",
+       "t": 3.4,
+       "e": 3.58
+      },
+      {
+       "w": "chat.",
+       "t": 3.58,
+       "e": 3.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs113/vo/end_b1_el45358d64_mc4b58.mp3",
+     "dur": 2.501,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.62
+      },
+      {
+       "w": "cloud",
+       "t": 0.62,
+       "e": 0.84
+      },
+      {
+       "w": "tutorial",
+       "t": 0.84,
+       "e": 1.14
+      },
+      {
+       "w": "every",
+       "t": 1.14,
+       "e": 1.66
+      },
+      {
+       "w": "day.",
+       "t": 1.66,
+       "e": 1.92
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
