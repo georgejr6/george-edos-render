@@ -1,0 +1,102 @@
+{
+ "id": "gs118",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "grok",
+ "title": "Get Grok API Key Fast",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "You need a Grok API key to build anything.",
+    "Here’s how to get one in seconds."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "GROK TIP",
+    "line1": "Get Your",
+    "line2": "Grok API Key",
+    "sub": ""
+   }
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Go to console dot x dot ai.",
+    "Create a new API key in your account."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "open console.x.ai",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "create key",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Store your API key as an environment variable.",
+    "Never put it directly in your code."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "export XAI_API_KEY=your_key_here",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Send requests to api dot x dot ai using your environment key.",
+    "Now you’re ready to access Grok’s API."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "terminal",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "curl api.x.ai with header XAI_API_KEY",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Grok tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Get a Grok API key",
+ "angle": "how-to",
+ "writer": "gpt-4.1"
+}

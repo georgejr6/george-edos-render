@@ -1,0 +1,126 @@
+{
+ "id": "gs120",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Use ChatGPT Projects Right",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Most people use ChatGPT wrong for complex work.",
+    "They open a new chat for every single task.",
+    "This scatters your files and context everywhere."
+   ],
+   "card": {
+    "type": "compare",
+    "bad": {
+     "t": "Start a new chat for every task. Files get lost.",
+     "beat": 1,
+     "label": "BAD"
+    },
+    "good": {
+     "t": "Group chats and files in a Project. Add instructions once.",
+     "beat": 2,
+     "label": "GOOD"
+    }
+   },
+   "red": [
+    "wrong",
+    "scatters"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Instead, create a Project for your topic or ongoing work.",
+    "This keeps all related chats together in one place.",
+    "Upload every file you need to that Project."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Create new Project: Marketing Campaign",
+      "beat": 0
+     },
+     {
+      "k": "user",
+      "t": "Upload: Q2_Report.pdf",
+      "beat": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Add project instructions that will apply automatically to every chat inside.",
+    "For example, set: Focus on Q2 goals only.",
+    "You only have to add these instructions once."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "Add instructions: Focus on Q2 goals only.",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Now, every chat in that Project shares your files and always follows the instructions.",
+    "You never have to repeat yourself or re-upload files.",
+    "Your workflow stays organized and consistent."
+   ],
+   "card": {
+    "type": "list",
+    "title": "What You Gain",
+    "items": [
+     {
+      "t": "One place for all materials.",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "Instructions apply to every chat.",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No more lost context.",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Projects in ChatGPT",
+ "angle": "mistake",
+ "writer": "gpt-4.1"
+}

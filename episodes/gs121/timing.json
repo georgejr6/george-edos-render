@@ -1,0 +1,680 @@
+{
+ "id": "gs121",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Most people paste the same background into every Claude chat.",
+     "file": "gs121/vo/a_b1_elb6eb3499_mc4b58.mp3",
+     "dur": 3.321,
+     "words": [
+      {
+       "w": "Most",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "people",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "pace",
+       "t": 0.38,
+       "e": 0.64
+      },
+      {
+       "w": "the",
+       "t": 0.64,
+       "e": 0.84
+      },
+      {
+       "w": "same",
+       "t": 0.84,
+       "e": 1.04
+      },
+      {
+       "w": "background",
+       "t": 1.04,
+       "e": 1.38
+      },
+      {
+       "w": "into",
+       "t": 1.38,
+       "e": 1.8
+      },
+      {
+       "w": "every",
+       "t": 1.8,
+       "e": 2.2
+      },
+      {
+       "w": "claw",
+       "t": 2.2,
+       "e": 2.46
+      },
+      {
+       "w": "chat.",
+       "t": 2.46,
+       "e": 2.74
+      }
+     ]
+    },
+    {
+     "text": "They miss why Projects exist on claude dot ai.",
+     "file": "gs121/vo/a_b2_elf926f88c_mc4b58.mp3",
+     "dur": 3.082,
+     "words": [
+      {
+       "w": "They",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "mis",
+       "t": 0.06,
+       "e": 0.22
+      },
+      {
+       "w": "-white",
+       "t": 0.22,
+       "e": 0.42
+      },
+      {
+       "w": "projects",
+       "t": 0.42,
+       "e": 0.8
+      },
+      {
+       "w": "exist",
+       "t": 0.8,
+       "e": 1.2
+      },
+      {
+       "w": "on",
+       "t": 1.2,
+       "e": 1.48
+      },
+      {
+       "w": "cloud",
+       "t": 1.48,
+       "e": 1.7
+      },
+      {
+       "w": ".ai.",
+       "t": 1.7,
+       "e": 2.34
+      }
+     ]
+    },
+    {
+     "text": "Projects are designed to group chats, files, and instructions together.",
+     "file": "gs121/vo/a_b3_elb82e0d70_mc4b58.mp3",
+     "dur": 4.115,
+     "words": [
+      {
+       "w": "Projects",
+       "t": 0.0,
+       "e": 0.32
+      },
+      {
+       "w": "are",
+       "t": 0.32,
+       "e": 0.54
+      },
+      {
+       "w": "designed",
+       "t": 0.54,
+       "e": 0.8
+      },
+      {
+       "w": "to",
+       "t": 0.8,
+       "e": 1.04
+      },
+      {
+       "w": "group",
+       "t": 1.04,
+       "e": 1.26
+      },
+      {
+       "w": "chats,",
+       "t": 1.26,
+       "e": 1.52
+      },
+      {
+       "w": "files,",
+       "t": 1.92,
+       "e": 2.1
+      },
+      {
+       "w": "and",
+       "t": 2.52,
+       "e": 2.54
+      },
+      {
+       "w": "instructions",
+       "t": 2.54,
+       "e": 2.86
+      },
+      {
+       "w": "together.",
+       "t": 2.86,
+       "e": 3.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Open a Project instead of starting a regular chat.",
+     "file": "gs121/vo/b_b1_el07161c39_mc4b58.mp3",
+     "dur": 2.854,
+     "words": [
+      {
+       "w": "Open",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "a",
+       "t": 0.2,
+       "e": 0.28
+      },
+      {
+       "w": "project",
+       "t": 0.28,
+       "e": 0.7
+      },
+      {
+       "w": "instead",
+       "t": 0.7,
+       "e": 1.06
+      },
+      {
+       "w": "of",
+       "t": 1.06,
+       "e": 1.22
+      },
+      {
+       "w": "starting",
+       "t": 1.22,
+       "e": 1.5
+      },
+      {
+       "w": "a",
+       "t": 1.5,
+       "e": 1.7
+      },
+      {
+       "w": "regular",
+       "t": 1.7,
+       "e": 1.98
+      },
+      {
+       "w": "chat.",
+       "t": 1.98,
+       "e": 2.28
+      }
+     ]
+    },
+    {
+     "text": "Upload your documents to the Project knowledge area.",
+     "file": "gs121/vo/b_b2_elddb8a3a0_mc4b58.mp3",
+     "dur": 2.87,
+     "words": [
+      {
+       "w": "Upload",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "your",
+       "t": 0.24,
+       "e": 0.4
+      },
+      {
+       "w": "documents",
+       "t": 0.4,
+       "e": 0.8
+      },
+      {
+       "w": "to",
+       "t": 0.8,
+       "e": 1.14
+      },
+      {
+       "w": "the",
+       "t": 1.14,
+       "e": 1.22
+      },
+      {
+       "w": "project",
+       "t": 1.22,
+       "e": 1.5
+      },
+      {
+       "w": "knowledge",
+       "t": 1.5,
+       "e": 1.8
+      },
+      {
+       "w": "area.",
+       "t": 1.8,
+       "e": 2.14
+      }
+     ]
+    },
+    {
+     "text": "These files become available in every chat inside that Project.",
+     "file": "gs121/vo/b_b3_el8ea53b6c_mc4b58.mp3",
+     "dur": 3.621,
+     "words": [
+      {
+       "w": "These",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "files",
+       "t": 0.08,
+       "e": 0.28
+      },
+      {
+       "w": "become",
+       "t": 0.28,
+       "e": 0.64
+      },
+      {
+       "w": "available",
+       "t": 0.64,
+       "e": 1.0
+      },
+      {
+       "w": "in",
+       "t": 1.0,
+       "e": 1.4
+      },
+      {
+       "w": "every",
+       "t": 1.4,
+       "e": 1.68
+      },
+      {
+       "w": "chat",
+       "t": 1.68,
+       "e": 2.02
+      },
+      {
+       "w": "inside",
+       "t": 2.02,
+       "e": 2.34
+      },
+      {
+       "w": "that",
+       "t": 2.34,
+       "e": 2.68
+      },
+      {
+       "w": "project.",
+       "t": 2.68,
+       "e": 3.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Add your main instructions once for the entire Project.",
+     "file": "gs121/vo/c_b1_ele5f7557e_mc4b58.mp3",
+     "dur": 3.079,
+     "words": [
+      {
+       "w": "Add",
+       "t": 0.0,
+       "e": 0.1
+      },
+      {
+       "w": "your",
+       "t": 0.1,
+       "e": 0.22
+      },
+      {
+       "w": "main",
+       "t": 0.22,
+       "e": 0.38
+      },
+      {
+       "w": "instructions",
+       "t": 0.38,
+       "e": 0.74
+      },
+      {
+       "w": "once",
+       "t": 0.74,
+       "e": 1.18
+      },
+      {
+       "w": "for",
+       "t": 1.18,
+       "e": 1.44
+      },
+      {
+       "w": "the",
+       "t": 1.44,
+       "e": 1.54
+      },
+      {
+       "w": "entire",
+       "t": 1.54,
+       "e": 1.72
+      },
+      {
+       "w": "project.",
+       "t": 1.72,
+       "e": 2.36
+      }
+     ]
+    },
+    {
+     "text": "No need to paste the same context into every prompt.",
+     "file": "gs121/vo/c_b2_el133a15c6_mc4b58.mp3",
+     "dur": 3.026,
+     "words": [
+      {
+       "w": "No",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "need",
+       "t": 0.08,
+       "e": 0.24
+      },
+      {
+       "w": "to",
+       "t": 0.24,
+       "e": 0.38
+      },
+      {
+       "w": "paste",
+       "t": 0.38,
+       "e": 0.56
+      },
+      {
+       "w": "the",
+       "t": 0.56,
+       "e": 0.78
+      },
+      {
+       "w": "same",
+       "t": 0.78,
+       "e": 0.96
+      },
+      {
+       "w": "context",
+       "t": 0.96,
+       "e": 1.4
+      },
+      {
+       "w": "into",
+       "t": 1.4,
+       "e": 1.84
+      },
+      {
+       "w": "every",
+       "t": 1.84,
+       "e": 2.1
+      },
+      {
+       "w": "prompt.",
+       "t": 2.1,
+       "e": 2.4
+      }
+     ]
+    },
+    {
+     "text": "For example: always answer as a product manager.",
+     "file": "gs121/vo/c_b3_el768571f8_mc4b58.mp3",
+     "dur": 3.166,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "example,",
+       "t": 0.08,
+       "e": 0.38
+      },
+      {
+       "w": "always",
+       "t": 0.78,
+       "e": 1.02
+      },
+      {
+       "w": "answer",
+       "t": 1.02,
+       "e": 1.3
+      },
+      {
+       "w": "as",
+       "t": 1.3,
+       "e": 1.66
+      },
+      {
+       "w": "a",
+       "t": 1.66,
+       "e": 1.74
+      },
+      {
+       "w": "product",
+       "t": 1.74,
+       "e": 1.98
+      },
+      {
+       "w": "manager.",
+       "t": 1.98,
+       "e": 2.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Now, every chat in your Project automatically uses your files and instructions.",
+     "file": "gs121/vo/d_b1_el78917c68_mc4b58.mp3",
+     "dur": 4.255,
+     "words": [
+      {
+       "w": "Now",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "every",
+       "t": 0.08,
+       "e": 0.34
+      },
+      {
+       "w": "chat",
+       "t": 0.34,
+       "e": 0.6
+      },
+      {
+       "w": "in",
+       "t": 0.6,
+       "e": 0.78
+      },
+      {
+       "w": "your",
+       "t": 0.78,
+       "e": 0.86
+      },
+      {
+       "w": "project",
+       "t": 0.86,
+       "e": 1.22
+      },
+      {
+       "w": "automatically",
+       "t": 1.22,
+       "e": 1.74
+      },
+      {
+       "w": "uses",
+       "t": 1.74,
+       "e": 2.26
+      },
+      {
+       "w": "your",
+       "t": 2.26,
+       "e": 2.5
+      },
+      {
+       "w": "files",
+       "t": 2.5,
+       "e": 2.78
+      },
+      {
+       "w": "and",
+       "t": 2.78,
+       "e": 3.06
+      },
+      {
+       "w": "instructions.",
+       "t": 3.06,
+       "e": 3.42
+      }
+     ]
+    },
+    {
+     "text": "You save time and keep your context consistent, chat after chat.",
+     "file": "gs121/vo/d_b2_elfc4c7004_mc4b58.mp3",
+     "dur": 4.06,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "save",
+       "t": 0.12,
+       "e": 0.34
+      },
+      {
+       "w": "time",
+       "t": 0.34,
+       "e": 0.7
+      },
+      {
+       "w": "and",
+       "t": 0.7,
+       "e": 0.98
+      },
+      {
+       "w": "keep",
+       "t": 0.98,
+       "e": 1.16
+      },
+      {
+       "w": "your",
+       "t": 1.16,
+       "e": 1.32
+      },
+      {
+       "w": "context",
+       "t": 1.32,
+       "e": 1.66
+      },
+      {
+       "w": "consistent",
+       "t": 1.66,
+       "e": 2.32
+      },
+      {
+       "w": "chat",
+       "t": 2.32,
+       "e": 2.68
+      },
+      {
+       "w": "after",
+       "t": 2.68,
+       "e": 3.22
+      },
+      {
+       "w": "chat.",
+       "t": 3.22,
+       "e": 3.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new Claude tutorial every day.",
+     "file": "gs121/vo/end_b1_el45358d64_mc4b58.mp3",
+     "dur": 2.609,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "for",
+       "t": 0.18,
+       "e": 0.4
+      },
+      {
+       "w": "a",
+       "t": 0.4,
+       "e": 0.48
+      },
+      {
+       "w": "new",
+       "t": 0.48,
+       "e": 0.62
+      },
+      {
+       "w": "cloud",
+       "t": 0.62,
+       "e": 0.84
+      },
+      {
+       "w": "tutorial",
+       "t": 0.84,
+       "e": 1.3
+      },
+      {
+       "w": "every",
+       "t": 1.3,
+       "e": 1.76
+      },
+      {
+       "w": "day.",
+       "t": 1.76,
+       "e": 2.02
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

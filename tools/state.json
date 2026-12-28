@@ -1,5 +1,5 @@
 {
- "next": 117,
+ "next": 122,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -88,7 +88,12 @@
   "Reuse Checklists With Claude Skills|how-to",
   "Queue Followups in Claude Code|how-to",
   "Draft Briefs With Claude Artifacts|how-to",
-  "Talk Through Plans With ChatGPT|how-to"
+  "Talk Through Plans With ChatGPT|how-to",
+  "ChatGPT memory|mistake",
+  "Get a Grok API key|how-to",
+  "Custom slash commands in Claude Code|mistake",
+  "Projects in ChatGPT|mistake",
+  "Claude Projects|mistake"
  ],
  "rot": 1,
  "fails": {

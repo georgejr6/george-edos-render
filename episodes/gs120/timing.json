@@ -1,0 +1,707 @@
+{
+ "id": "gs120",
+ "engine": "eleven",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    {
+     "text": "Most people use ChatGPT wrong for complex work.",
+     "file": "gs120/vo/a_b1_elb79ad847_mc4b58.mp3",
+     "dur": 3.284,
+     "words": [
+      {
+       "w": "Most",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "people",
+       "t": 0.18,
+       "e": 0.38
+      },
+      {
+       "w": "use",
+       "t": 0.38,
+       "e": 0.64
+      },
+      {
+       "w": "chat",
+       "t": 0.64,
+       "e": 0.9
+      },
+      {
+       "w": "GPT",
+       "t": 0.9,
+       "e": 1.36
+      },
+      {
+       "w": "wrong",
+       "t": 1.36,
+       "e": 1.74
+      },
+      {
+       "w": "for",
+       "t": 1.74,
+       "e": 1.98
+      },
+      {
+       "w": "complex",
+       "t": 1.98,
+       "e": 2.32
+      },
+      {
+       "w": "work.",
+       "t": 2.32,
+       "e": 2.74
+      }
+     ]
+    },
+    {
+     "text": "They open a new chat for every single task.",
+     "file": "gs120/vo/a_b2_el093bdec0_mc4b58.mp3",
+     "dur": 2.552,
+     "words": [
+      {
+       "w": "They",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "open",
+       "t": 0.06,
+       "e": 0.28
+      },
+      {
+       "w": "a",
+       "t": 0.28,
+       "e": 0.46
+      },
+      {
+       "w": "new",
+       "t": 0.46,
+       "e": 0.58
+      },
+      {
+       "w": "chat",
+       "t": 0.58,
+       "e": 0.82
+      },
+      {
+       "w": "for",
+       "t": 0.82,
+       "e": 1.04
+      },
+      {
+       "w": "every",
+       "t": 1.04,
+       "e": 1.28
+      },
+      {
+       "w": "single",
+       "t": 1.28,
+       "e": 1.58
+      },
+      {
+       "w": "task.",
+       "t": 1.58,
+       "e": 1.92
+      }
+     ]
+    },
+    {
+     "text": "This scatters your files and context everywhere.",
+     "file": "gs120/vo/a_b3_el2bd16dbb_mc4b58.mp3",
+     "dur": 2.673,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "scatters",
+       "t": 0.08,
+       "e": 0.34
+      },
+      {
+       "w": "your",
+       "t": 0.34,
+       "e": 0.54
+      },
+      {
+       "w": "files",
+       "t": 0.54,
+       "e": 0.78
+      },
+      {
+       "w": "in",
+       "t": 0.78,
+       "e": 1.04
+      },
+      {
+       "w": "context",
+       "t": 1.04,
+       "e": 1.42
+      },
+      {
+       "w": "everywhere.",
+       "t": 1.42,
+       "e": 1.98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    {
+     "text": "Instead, create a Project for your topic or ongoing work.",
+     "file": "gs120/vo/b_b1_el332e44d4_mc4b58.mp3",
+     "dur": 3.517,
+     "words": [
+      {
+       "w": "Instead,",
+       "t": 0.0,
+       "e": 0.3
+      },
+      {
+       "w": "create",
+       "t": 0.58,
+       "e": 0.72
+      },
+      {
+       "w": "a",
+       "t": 0.72,
+       "e": 0.86
+      },
+      {
+       "w": "project",
+       "t": 0.86,
+       "e": 1.2
+      },
+      {
+       "w": "for",
+       "t": 1.2,
+       "e": 1.42
+      },
+      {
+       "w": "your",
+       "t": 1.42,
+       "e": 1.5
+      },
+      {
+       "w": "topic",
+       "t": 1.5,
+       "e": 1.88
+      },
+      {
+       "w": "or",
+       "t": 1.88,
+       "e": 2.2
+      },
+      {
+       "w": "ongoing",
+       "t": 2.2,
+       "e": 2.5
+      },
+      {
+       "w": "work.",
+       "t": 2.5,
+       "e": 2.98
+      }
+     ]
+    },
+    {
+     "text": "This keeps all related chats together in one place.",
+     "file": "gs120/vo/b_b2_elb5f043b5_mc4b58.mp3",
+     "dur": 3.013,
+     "words": [
+      {
+       "w": "This",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "keeps",
+       "t": 0.08,
+       "e": 0.24
+      },
+      {
+       "w": "all",
+       "t": 0.24,
+       "e": 0.5
+      },
+      {
+       "w": "related",
+       "t": 0.5,
+       "e": 0.86
+      },
+      {
+       "w": "chats",
+       "t": 0.86,
+       "e": 1.12
+      },
+      {
+       "w": "together",
+       "t": 1.12,
+       "e": 1.58
+      },
+      {
+       "w": "in",
+       "t": 1.58,
+       "e": 1.86
+      },
+      {
+       "w": "one",
+       "t": 1.86,
+       "e": 2.02
+      },
+      {
+       "w": "place.",
+       "t": 2.02,
+       "e": 2.32
+      }
+     ]
+    },
+    {
+     "text": "Upload every file you need to that Project.",
+     "file": "gs120/vo/b_b3_elb4e6ec9e_mc4b58.mp3",
+     "dur": 2.563,
+     "words": [
+      {
+       "w": "upload",
+       "t": 0.0,
+       "e": 0.24
+      },
+      {
+       "w": "every",
+       "t": 0.24,
+       "e": 0.58
+      },
+      {
+       "w": "file",
+       "t": 0.58,
+       "e": 0.92
+      },
+      {
+       "w": "you",
+       "t": 0.92,
+       "e": 1.14
+      },
+      {
+       "w": "need",
+       "t": 1.14,
+       "e": 1.3
+      },
+      {
+       "w": "to",
+       "t": 1.3,
+       "e": 1.48
+      },
+      {
+       "w": "that",
+       "t": 1.48,
+       "e": 1.62
+      },
+      {
+       "w": "project.",
+       "t": 1.62,
+       "e": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "beats": [
+    {
+     "text": "Add project instructions that will apply automatically to every chat inside.",
+     "file": "gs120/vo/c_b1_el8e026e7c_mc4b58.mp3",
+     "dur": 4.064,
+     "words": [
+      {
+       "w": "Add",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "project",
+       "t": 0.12,
+       "e": 0.4
+      },
+      {
+       "w": "instructions",
+       "t": 0.4,
+       "e": 0.7
+      },
+      {
+       "w": "that",
+       "t": 0.7,
+       "e": 1.2
+      },
+      {
+       "w": "will",
+       "t": 1.2,
+       "e": 1.32
+      },
+      {
+       "w": "apply",
+       "t": 1.32,
+       "e": 1.64
+      },
+      {
+       "w": "automatically",
+       "t": 1.64,
+       "e": 2.14
+      },
+      {
+       "w": "to",
+       "t": 2.14,
+       "e": 2.54
+      },
+      {
+       "w": "every",
+       "t": 2.54,
+       "e": 2.8
+      },
+      {
+       "w": "chat",
+       "t": 2.8,
+       "e": 3.04
+      },
+      {
+       "w": "inside.",
+       "t": 3.04,
+       "e": 3.4
+      }
+     ]
+    },
+    {
+     "text": "For example, set: Focus on Q2 goals only.",
+     "file": "gs120/vo/c_b2_elb5f42d6d_mc4b58.mp3",
+     "dur": 3.325,
+     "words": [
+      {
+       "w": "For",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "example,",
+       "t": 0.08,
+       "e": 0.36
+      },
+      {
+       "w": "set",
+       "t": 0.8,
+       "e": 1.04
+      },
+      {
+       "w": "focus",
+       "t": 1.04,
+       "e": 1.52
+      },
+      {
+       "w": "on",
+       "t": 1.52,
+       "e": 1.74
+      },
+      {
+       "w": "Q2",
+       "t": 1.74,
+       "e": 2.18
+      },
+      {
+       "w": "goals",
+       "t": 2.18,
+       "e": 2.38
+      },
+      {
+       "w": "only.",
+       "t": 2.38,
+       "e": 2.74
+      }
+     ]
+    },
+    {
+     "text": "You only have to add these instructions once.",
+     "file": "gs120/vo/c_b3_el4c300ed8_mc4b58.mp3",
+     "dur": 2.492,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.06
+      },
+      {
+       "w": "only",
+       "t": 0.06,
+       "e": 0.22
+      },
+      {
+       "w": "have",
+       "t": 0.22,
+       "e": 0.42
+      },
+      {
+       "w": "to",
+       "t": 0.42,
+       "e": 0.56
+      },
+      {
+       "w": "add",
+       "t": 0.56,
+       "e": 0.74
+      },
+      {
+       "w": "these",
+       "t": 0.74,
+       "e": 0.96
+      },
+      {
+       "w": "instructions",
+       "t": 0.96,
+       "e": 1.3
+      },
+      {
+       "w": "once.",
+       "t": 1.3,
+       "e": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "beats": [
+    {
+     "text": "Now, every chat in that Project shares your files and always follows the instructions.",
+     "file": "gs120/vo/d_b1_el8f8d9eed_mc4b58.mp3",
+     "dur": 4.866,
+     "words": [
+      {
+       "w": "Now,",
+       "t": 0.0,
+       "e": 0.18
+      },
+      {
+       "w": "every",
+       "t": 0.42,
+       "e": 0.6
+      },
+      {
+       "w": "chat",
+       "t": 0.6,
+       "e": 0.84
+      },
+      {
+       "w": "in",
+       "t": 0.84,
+       "e": 1.02
+      },
+      {
+       "w": "that",
+       "t": 1.02,
+       "e": 1.14
+      },
+      {
+       "w": "project",
+       "t": 1.14,
+       "e": 1.44
+      },
+      {
+       "w": "shares",
+       "t": 1.44,
+       "e": 1.88
+      },
+      {
+       "w": "your",
+       "t": 1.88,
+       "e": 2.1
+      },
+      {
+       "w": "files",
+       "t": 2.1,
+       "e": 2.4
+      },
+      {
+       "w": "and",
+       "t": 2.4,
+       "e": 2.8
+      },
+      {
+       "w": "always",
+       "t": 2.8,
+       "e": 3.04
+      },
+      {
+       "w": "follows",
+       "t": 3.04,
+       "e": 3.46
+      },
+      {
+       "w": "the",
+       "t": 3.46,
+       "e": 3.72
+      },
+      {
+       "w": "instructions.",
+       "t": 3.72,
+       "e": 4.06
+      }
+     ]
+    },
+    {
+     "text": "You never have to repeat yourself or re-upload files.",
+     "file": "gs120/vo/d_b2_elc4b35ced_mc4b58.mp3",
+     "dur": 3.339,
+     "words": [
+      {
+       "w": "You",
+       "t": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "never",
+       "t": 0.12,
+       "e": 0.26
+      },
+      {
+       "w": "have",
+       "t": 0.26,
+       "e": 0.5
+      },
+      {
+       "w": "to",
+       "t": 0.5,
+       "e": 0.62
+      },
+      {
+       "w": "repeat",
+       "t": 0.62,
+       "e": 0.84
+      },
+      {
+       "w": "yourself",
+       "t": 0.84,
+       "e": 1.34
+      },
+      {
+       "w": "or",
+       "t": 1.34,
+       "e": 1.68
+      },
+      {
+       "w": "re",
+       "t": 1.68,
+       "e": 1.9
+      },
+      {
+       "w": "-upload",
+       "t": 1.9,
+       "e": 2.12
+      },
+      {
+       "w": "files.",
+       "t": 2.12,
+       "e": 2.62
+      }
+     ]
+    },
+    {
+     "text": "Your workflow stays organized and consistent.",
+     "file": "gs120/vo/d_b3_el68978688_mc4b58.mp3",
+     "dur": 2.946,
+     "words": [
+      {
+       "w": "Your",
+       "t": 0.0,
+       "e": 0.08
+      },
+      {
+       "w": "workflow",
+       "t": 0.08,
+       "e": 0.32
+      },
+      {
+       "w": "stays",
+       "t": 0.32,
+       "e": 0.86
+      },
+      {
+       "w": "organized",
+       "t": 0.86,
+       "e": 1.26
+      },
+      {
+       "w": "and",
+       "t": 1.26,
+       "e": 1.68
+      },
+      {
+       "w": "consistent.",
+       "t": 1.68,
+       "e": 2.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "beats": [
+    {
+     "text": "Follow for a new AI tutorial every day.",
+     "file": "gs120/vo/end_b1_el8d07ed04_mc4b58.mp3",
+     "dur": 2.727,
+     "words": [
+      {
+       "w": "Follow",
+       "t": 0.0,
+       "e": 0.2
+      },
+      {
+       "w": "for",
+       "t": 0.2,
+       "e": 0.44
+      },
+      {
+       "w": "a",
+       "t": 0.44,
+       "e": 0.52
+      },
+      {
+       "w": "new",
+       "t": 0.52,
+       "e": 0.66
+      },
+      {
+       "w": "AI",
+       "t": 0.66,
+       "e": 0.92
+      },
+      {
+       "w": "tutorial",
+       "t": 0.92,
+       "e": 1.38
+      },
+      {
+       "w": "every",
+       "t": 1.38,
+       "e": 1.88
+      },
+      {
+       "w": "day.",
+       "t": 1.88,
+       "e": 2.12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

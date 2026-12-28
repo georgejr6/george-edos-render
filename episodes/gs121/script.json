@@ -1,0 +1,125 @@
+{
+ "id": "gs121",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "claude",
+ "title": "Use Claude Projects Correctly",
+ "music": "music/resolution_dreams.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Most people paste the same background into every Claude chat.",
+    "They miss why Projects exist on claude dot ai.",
+    "Projects are designed to group chats, files, and instructions together."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CLAUDE TIP",
+    "line1": "Stop Repeating",
+    "line2": "Project Context",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Common mistake",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "paste"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Open a Project instead of starting a regular chat.",
+    "Upload your documents to the Project knowledge area.",
+    "These files become available in every chat inside that Project."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "Open Project",
+      "beat": 0
+     },
+     {
+      "k": "cmd",
+      "t": "Upload: Product_Overview.pdf",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Add your main instructions once for the entire Project.",
+    "No need to paste the same context into every prompt.",
+    "For example: always answer as a product manager."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "claude",
+    "lines": [
+     {
+      "k": "cmd",
+      "t": "Add instructions: Always answer as a product manager.",
+      "beat": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Now, every chat in your Project automatically uses your files and instructions.",
+    "You save time and keep your context consistent, chat after chat."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Project Advantages",
+    "items": [
+     {
+      "t": "Files shared in all chats",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "One set of instructions",
+      "beat": 0,
+      "ok": true
+     },
+     {
+      "t": "No repeated pasting needed",
+      "beat": 1,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new Claude tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "Claude Projects",
+ "angle": "mistake",
+ "writer": "gpt-4.1"
+}

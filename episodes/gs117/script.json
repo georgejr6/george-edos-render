@@ -1,0 +1,107 @@
+{
+ "id": "gs117",
+ "format": "tutorial-short",
+ "kind": "short",
+ "tool": "chatgpt",
+ "title": "Use ChatGPT Memory Right",
+ "music": "music/investigation_air.mp3",
+ "musicVol": 0.06,
+ "url": "https://george-edos-skills.vercel.app",
+ "scenes": [
+  {
+   "id": "a",
+   "beats": [
+    "Many people never set up memory in ChatGPT.",
+    "They miss the step that saves facts for later."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Set up memory",
+    "line2": "the right way",
+    "sub": ""
+   },
+   "pills": [
+    {
+     "text": "Common mistake",
+     "beat": 0,
+     "tone": "red"
+    }
+   ],
+   "red": [
+    "never set up memory",
+    "miss the step"
+   ]
+  },
+  {
+   "id": "b",
+   "beats": [
+    "Type: remember that my dog is named Max.",
+    "This command saves the fact to memory."
+   ],
+   "card": {
+    "type": "terminal",
+    "title": "chatgpt",
+    "lines": [
+     {
+      "k": "user",
+      "t": "remember that my dog is named Max.",
+      "beat": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "c",
+   "beats": [
+    "Go to settings and open Personalization.",
+    "Here you can view or delete your memories."
+   ],
+   "card": {
+    "type": "list",
+    "title": "Memory management",
+    "items": [
+     {
+      "t": "View saved memories",
+      "beat": 0
+     },
+     {
+      "t": "Delete memories",
+      "beat": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "d",
+   "beats": [
+    "Saved memories are used in future chats.",
+    "You don't have to repeat important facts again."
+   ],
+   "card": {
+    "type": "title",
+    "kicker": "CHATGPT TIP",
+    "line1": "Memory set once",
+    "line2": "used every time",
+    "sub": ""
+   }
+  },
+  {
+   "id": "end",
+   "beats": [
+    "Follow for a new AI tutorial every day."
+   ],
+   "card": {
+    "type": "cta",
+    "line1": "Daily AI tutorials",
+    "line2": "george-edos-skills.vercel.app",
+    "tag": "FREE SKILL PACK IN THE DESCRIPTION",
+    "items": []
+   },
+   "hold": 0.8
+  }
+ ],
+ "topic": "ChatGPT memory",
+ "angle": "mistake",
+ "writer": "gpt-4.1"
+}
