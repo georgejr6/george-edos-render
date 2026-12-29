@@ -1,5 +1,5 @@
 {
- "next": 122,
+ "next": 127,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -101,7 +101,7 @@
   "The role, goal, format prompt|how-to": 1,
   "Analyze a spreadsheet with ChatGPT|how-to": 1,
   "Get a Grok API key|how-to": 1,
-  "Summarize a long X thread with Grok|how-to": 1,
+  "Summarize a long X thread with Grok|how-to": 2,
   "Claude web search for cited answers|how-to": 2,
   "Extended thinking in Claude|how-to": 1,
   "Make ChatGPT ask questions first|how-to": 1,
@@ -119,11 +119,17 @@
   "Skills with scripts|how-to": 1,
   "/compact and /clear in Claude Code|mistake": 2,
   "Claude Projects|mistake": 1,
-  "Writing styles in Claude|mistake": 1,
+  "Writing styles in Claude|mistake": 2,
   "ChatGPT memory|mistake": 1,
-  "Artifacts in Claude|mistake": 1,
+  "Artifacts in Claude|mistake": 2,
   "Custom slash commands in Claude Code|mistake": 1,
-  "Connect tools to Claude Code with MCP|mistake": 1
+  "Connect tools to Claude Code with MCP|mistake": 2,
+  "Build a custom GPT|mistake": 1,
+  "Deep research in ChatGPT|mistake": 1,
+  "Ask Grok about a PDF|how-to": 1,
+  "Canvas in ChatGPT|mistake": 1,
+  "Temporary chat in ChatGPT|mistake": 1,
+  "Hooks in Claude Code|mistake": 1
  },
  "queue_done": {
   "GEO-001": {
