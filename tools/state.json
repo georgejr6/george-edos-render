@@ -1,5 +1,5 @@
 {
- "next": 132,
+ "next": 137,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -130,10 +130,16 @@
   "Canvas in ChatGPT|mistake": 2,
   "Temporary chat in ChatGPT|mistake": 2,
   "Hooks in Claude Code|mistake": 2,
-  "Make Grok show sources|how-to": 1,
-  "Run Claude Code from scripts with claude -p|mistake": 1,
-  "Subagents in Claude Code|mistake": 1,
-  "Resume a Claude Code session|mistake": 1
+  "Make Grok show sources|how-to": 2,
+  "Run Claude Code from scripts with claude -p|mistake": 2,
+  "Subagents in Claude Code|mistake": 2,
+  "Resume a Claude Code session|mistake": 2,
+  "Edit images by asking in ChatGPT|mistake": 1,
+  "AGENTS.md for Codex|mistake": 1,
+  "Rewrite a post in your voice with Grok|how-to": 1,
+  "Install Codex CLI|mistake": 1,
+  "codex exec for scripts|mistake": 1,
+  "Stop permission prompts in Claude Code|mistake": 1
  },
  "queue_done": {
   "GEO-001": {
