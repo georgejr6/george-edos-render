@@ -1,5 +1,5 @@
 {
- "next": 142,
+ "next": 147,
  "done": [
   "CLAUDE.md project memory in Claude Code|how-to",
   "DeepSearch in Grok|how-to",
@@ -140,10 +140,16 @@
   "Install Codex CLI|mistake": 2,
   "codex exec for scripts|mistake": 2,
   "Stop permission prompts in Claude Code|mistake": 2,
-  "Fact-check a claim with Grok|how-to": 1,
-  "Add files to context with @ in Claude Code|mistake": 1,
-  "Interrupt and rewind Claude Code|mistake": 1,
-  "Claude web search for cited answers|mistake": 1
+  "Fact-check a claim with Grok|how-to": 2,
+  "Add files to context with @ in Claude Code|mistake": 2,
+  "Interrupt and rewind Claude Code|mistake": 2,
+  "Claude web search for cited answers|mistake": 2,
+  "Codex cloud tasks and GitHub|mistake": 1,
+  "The role, goal, format prompt|mistake": 1,
+  "Edit a photo with Grok|how-to": 1,
+  "Codex in VS Code|mistake": 1,
+  "Make ChatGPT ask questions first|mistake": 1,
+  "Connect Google Drive to Claude|mistake": 1
  },
  "queue_done": {
   "GEO-001": {
